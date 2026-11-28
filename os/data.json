@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 25.3,
+    "ouverture": 25.4,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.3,
+    "ouverture": 31.4,
     "clic": 3.8,
     "desabonnements": 20
    },
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-28T18:12-05:00",
+  "releve": "2026-11-28T18:42-05:00",
   "alertes": [],
   "tous": [
    {
@@ -430,7 +430,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 25.3,
+    "ouverture": 25.4,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -454,7 +454,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.3,
+    "ouverture": 31.4,
     "clic": 3.8,
     "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -579,7 +579,7 @@
     "nom": "Expo MTL 6 nov. 2026 (J-6) - Inscrits",
     "categorie": "Expos",
     "envoyes": 1137,
-    "ouverture": 55.8,
+    "ouverture": 55.9,
     "clic": 11.7,
     "desabonnements": 2,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "28 nov. 2026, 18 h 27",
+  "releve": "28 nov. 2026, 18 h 42",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-28T18:27-05:00",
+  "releve": "2026-11-28T18:42-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4262,7 +4262,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-28T18:27-05:00",
+  "releve": "2026-11-28T18:42-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 240,
