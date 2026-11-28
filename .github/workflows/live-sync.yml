@@ -1,0 +1,69 @@
+name: Relevé en continu (aux 15 min)
+# GitHub saute souvent les tâches programmées (« schedule »). Ce relevé tourne donc en boucle :
+# un passage aux 15 minutes pendant environ 5 h 45, puis il se relance lui-même.
+# Pour l'arrêter : créer le fichier os/live-off (ou désactiver ce workflow dans l'onglet Actions).
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: live-sync
+  cancel-in-progress: false
+jobs:
+  boucle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      SHOPIFY_TOKEN: ${{ secrets.SHOPIFY_TOKEN }}
+      SHOPIFY_SHOP: ${{ secrets.SHOPIFY_SHOP }}
+      SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+      SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+      DI_IDKEY: ${{ secrets.DI_IDKEY }}
+      DI_KEY: ${{ secrets.DI_KEY }}
+      GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
+      GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+      GSC_SITE: ${{ secrets.GSC_SITE }}
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Relever aux 15 minutes
+        run: |
+          git config user.name "os-marketing"
+          git config user.email "os-marketing@users.noreply.github.com"
+          if [ -n "$GOOGLE_SA_JSON" ]; then pip install -q google-auth requests; fi
+          fin=$(( $(date +%s) + 340*60 ))
+          n=0
+          while [ $(date +%s) -lt $fin ]; do
+            debut=$(date +%s)
+            git pull -q --rebase origin main || true
+            [ -f os/live-off ] && { echo "Arrêt demandé (os/live-off)"; exit 0; }
+            # Ventes Shopify : à chaque passage
+            python3 scripts/vf_sync.py || true
+            python3 scripts/shopify_sync.py || true
+            python3 scripts/parcours_sync.py || true
+            # Infolettres, Google et Meta : un passage sur deux (aux 30 min)
+            if [ $((n % 2)) -eq 0 ]; then
+              python3 scripts/di_sync.py || true
+              python3 scripts/google_sync.py || true
+              python3 scripts/meta_sync.py || true
+            fi
+            git add os/data.json os/nl os/di_missing.json data/vendredi-fou.json 2>/dev/null || true
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Relevé en continu"
+              for essai in 1 2 3; do
+                git pull -q --rebase -X theirs origin main && git push -q && break
+                sleep 10
+              done
+            fi
+            n=$((n+1))
+            attente=$(( 900 - ($(date +%s) - debut) ))
+            [ $attente -gt 0 ] && sleep $attente
+          done
+      - name: Se relancer
+        if: always()
+        run: |
+          git pull -q origin main || true
+          if [ -f os/live-off ]; then echo "Arrêté, pas de relance."; exit 0; fi
+          gh api -X POST repos/${{ github.repository }}/actions/workflows/live-sync.yml/dispatches -f ref=main
