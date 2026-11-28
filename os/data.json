@@ -302,16 +302,16 @@
    {
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
-    "envoyes": 19628,
-    "ouverture": 24.2,
-    "clic": 1.6,
+    "envoyes": 19630,
+    "ouverture": 25.2,
+    "clic": 1.7,
     "desabonnements": 22
    },
    {
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 27.7,
+    "ouverture": 28.2,
     "clic": 4.1,
     "desabonnements": 24
    },
@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.2,
+    "ouverture": 31.3,
     "clic": 3.8,
     "desabonnements": 20
    },
@@ -327,7 +327,7 @@
     "date": "2026-11-19",
     "nom": "Hebdo Formations – 19 nov. 2026 · Dernières places",
     "envoyes": 19730,
-    "ouverture": 31.6,
+    "ouverture": 31.7,
     "clic": 4.0,
     "desabonnements": 31
    },
@@ -403,9 +403,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 27.7,
+   "ouverture": 28.2,
    "clics": 3.2,
-   "ctor": 11.5,
+   "ctor": 11.3,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-28T02:40-05:00",
+  "releve": "2026-11-28T16:00-05:00",
   "alertes": [],
   "tous": [
    {
@@ -429,9 +429,9 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
-    "envoyes": 19628,
-    "ouverture": 24.2,
-    "clic": 1.6,
+    "envoyes": 19630,
+    "ouverture": 25.2,
+    "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
     "apercu": "nl/730129.html"
@@ -442,7 +442,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Expos",
     "envoyes": 19651,
-    "ouverture": 27.7,
+    "ouverture": 28.2,
     "clic": 4.1,
     "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -454,7 +454,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.2,
+    "ouverture": 31.3,
     "clic": 3.8,
     "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -466,7 +466,7 @@
     "nom": "Hebdo Formations – 19 nov. 2026 · Dernières places",
     "categorie": "Formations",
     "envoyes": 19730,
-    "ouverture": 31.6,
+    "ouverture": 31.7,
     "clic": 4.0,
     "desabonnements": 31,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2697/dQUiXW/hebdo19-entete-anim.gif",
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "28 nov. 2026, 2 h 41",
+  "releve": "28 nov. 2026, 16 h 00",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,21 +2379,21 @@
     "du": "2026-10-29",
     "au": "2026-11-28",
     "total": {
-     "commandes": 178,
-     "ventes": 117265.0
+     "commandes": 174,
+     "ventes": 116035.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 70,
-      "ventes": 45997.5
+      "commandes": 68,
+      "ventes": 45167.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
       "commandes": 37,
-      "ventes": 24355.0
+      "ventes": 24680.0
      },
      {
       "canal": "Sites référents",
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 19592.5
+      "commandes": 33,
+      "ventes": 18867.5
      },
      {
       "canal": "Pubs Meta",
@@ -2428,7 +2428,7 @@
     "au": "2026-11-28",
     "total": {
      "commandes": 115,
-     "ventes": 73065.0
+     "ventes": 72325.0
     },
     "canaux": [
      {
@@ -2438,22 +2438,22 @@
       "ventes": 38432.5
      },
      {
+      "canal": "Recherche (naturelle)",
+      "cle": "Google",
+      "commandes": 24,
+      "ventes": 13720.0
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 20,
       "ventes": 13305.0
      },
      {
-      "canal": "Recherche (naturelle)",
-      "cle": "Google",
-      "commandes": 23,
-      "ventes": 12980.0
-     },
-     {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 7622.5
+      "commandes": 13,
+      "ventes": 6142.5
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2469,8 +2469,8 @@
     "du": "2026-11-27",
     "au": "2026-11-28",
     "total": {
-     "commandes": 91,
-     "ventes": 58795.0
+     "commandes": 92,
+     "ventes": 59535.0
     },
     "canaux": [
      {
@@ -2482,8 +2482,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 17,
-      "ventes": 9700.0
+      "commandes": 18,
+      "ventes": 10440.0
      },
      {
       "canal": "Sites référents",
@@ -3705,16 +3705,10 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-28T02:41-05:00",
+  "releve": "2026-11-28T16:00-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
-   {
-    "date": "2026-09-29",
-    "ht": 3420.0,
-    "ttc": 3932.15,
-    "commandes": 4
-   },
    {
     "date": "2026-09-30",
     "ht": 2050.0,
@@ -3987,9 +3981,9 @@
    },
    {
     "date": "2026-11-28",
-    "ht": 415.0,
-    "ttc": 477.16,
-    "commandes": 1
+    "ht": 1155.0,
+    "ttc": 1327.98,
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4010,10 +4004,6 @@
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-20***Dommages structuraux",
-    "inscriptions": 14
-   },
-   {
     "titre": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 13
    },
@@ -4022,12 +4012,12 @@
     "inscriptions": 12
    },
    {
-    "titre": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 11
+    "titre": "2026-11-20***Dommages structuraux",
+    "inscriptions": 12
    },
    {
-    "titre": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
-    "inscriptions": 10
+    "titre": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 11
    },
    {
     "titre": "2026-11-26***Acoustique et insonorisation",
@@ -4036,6 +4026,10 @@
    {
     "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 10
+   },
+   {
+    "titre": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
+    "inscriptions": 9
    },
    {
     "titre": "2026-11-06***Moyens d’évacuation, CCQ 2020",
@@ -4048,6 +4042,10 @@
    {
     "titre": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 8
+   },
+   {
+    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 7
    },
    {
     "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
@@ -4074,15 +4072,7 @@
     "inscriptions": 6
    },
    {
-    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 6
-   },
-   {
     "titre": "2026-11-19***Gestion de la maintenance",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 6
    },
    {
@@ -4118,6 +4108,10 @@
     "inscriptions": 5
    },
    {
+    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
+    "inscriptions": 5
+   },
+   {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 4
    },
@@ -4150,12 +4144,12 @@
     "inscriptions": 4
    },
    {
-    "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
+    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 4
    },
    {
-    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
-    "inscriptions": 4
+    "titre": "2027-03-18***Gestion de la maintenance",
+    "inscriptions": 3
    },
    {
     "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
@@ -4182,7 +4176,7 @@
     "inscriptions": 3
    },
    {
-    "titre": "2026-10-30***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 3
    },
    {
@@ -4191,10 +4185,6 @@
    },
    {
     "titre": "2027-06-15***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-03-18***Gestion de la maintenance",
     "inscriptions": 2
    },
    {
@@ -4207,6 +4197,10 @@
    },
    {
     "titre": "2026-10-29***Toitures : Matériaux et systèmes",
+    "inscriptions": 2
+   },
+   {
+    "titre": "2026-10-30***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 2
    },
    {
@@ -4268,10 +4262,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-28T02:41-05:00",
+  "releve": "2026-11-28T16:00-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 243,
+  "commandes": 240,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4282,15 +4276,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 79,
-    "inscriptions": 131,
-    "ht": 53992.5
+    "commandes": 78,
+    "inscriptions": 129,
+    "ht": 52852.5
    },
    {
     "canal": "Recherche Google (SEO)",
     "commandes": 66,
-    "inscriptions": 96,
-    "ht": 49675.0
+    "inscriptions": 97,
+    "ht": 49690.0
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4306,15 +4300,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 21,
-    "inscriptions": 28,
-    "ht": 15807.5
+    "commandes": 20,
+    "inscriptions": 27,
+    "ht": 15082.5
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 68,
-    "inscriptions": 96,
-    "ht": 44107.5
+    "commandes": 67,
+    "inscriptions": 94,
+    "ht": 43277.5
    }
   ],
   "derniereVisite": [
@@ -4334,28 +4328,26 @@
     "canal": "Recherche Google (SEO)",
     "commandes": 41,
     "inscriptions": 58,
-    "ht": 29895.0
+    "ht": 29495.0
    },
    {
     "canal": "Sites référents",
-    "commandes": 45,
-    "inscriptions": 70,
-    "ht": 34310.0
+    "commandes": 44,
+    "inscriptions": 69,
+    "ht": 33585.0
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 139,
-    "ht": 66490.0
+    "commandes": 92,
+    "inscriptions": 136,
+    "ht": 64935.0
    }
   ],
   "parMois": [
    {
     "mois": "2026-09",
     "canaux": {
-     "Direct / inconnu": 4,
-     "Sites référents": 1,
-     "Recherche Google (SEO)": 1
+     "Direct / inconnu": 2
     }
    },
    {
@@ -4371,7 +4363,7 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 24,
+     "Recherche Google (SEO)": 25,
      "Meta (pub)": 3,
      "Direct / inconnu": 61,
      "Sites référents": 29,
@@ -4379,8 +4371,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4456,15 +4448,15 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 75
+    "commandes": 76
    },
    {
     "page": "/",
-    "commandes": 47
+    "commandes": 46
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
-    "commandes": 8
+    "commandes": 7
    },
    {
     "page": "/collections/formations/products/2026-11-03-quincaillerie-electrifiee-pour-l-implantation-d-un-controle-d-acces",
@@ -4518,11 +4510,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
@@ -4534,6 +4521,11 @@
    {
     "canal": "Sites référents",
     "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 5
    },
    {
@@ -4565,11 +4557,6 @@
     "canal": "Courriel",
     "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-11-20***Dommages structuraux",
-    "inscriptions": 4
    },
    {
     "canal": "Direct / inconnu",
@@ -4694,6 +4681,11 @@
    {
     "canal": "Courriel",
     "formation": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "inscriptions": 3
+   },
+   {
+    "canal": "Courriel",
+    "formation": "2027-04-14***Maîtriser les projets de cuisines de la conception à l’installation",
     "inscriptions": 3
    }
   ]
