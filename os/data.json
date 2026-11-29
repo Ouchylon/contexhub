@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-28T22:12-05:00",
+  "releve": "2026-11-28T22:27-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "28 nov. 2026, 22 h 12",
+  "releve": "28 nov. 2026, 22 h 27",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-28T22:12-05:00",
+  "releve": "2026-11-28T22:27-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4262,7 +4262,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-28T22:12-05:00",
+  "releve": "2026-11-28T22:27-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 240,
