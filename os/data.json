@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 6 h 43",
+  "releve": "29 nov. 2026, 6 h 57",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2392,8 +2392,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 39,
-      "ventes": 25990.0
+      "commandes": 40,
+      "ventes": 27092.5
      },
      {
       "canal": "Sites référents",
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 34,
-      "ventes": 19970.0
+      "commandes": 33,
+      "ventes": 18867.5
      },
      {
       "canal": "Pubs Meta",
@@ -2440,8 +2440,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 26,
-      "ventes": 15030.0
+      "commandes": 27,
+      "ventes": 16132.5
      },
      {
       "canal": "Sites référents",
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 7245.0
+      "commandes": 13,
+      "ventes": 6142.5
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2482,8 +2482,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 20,
-      "ventes": 11750.0
+      "commandes": 21,
+      "ventes": 12852.5
      },
      {
       "canal": "Sites référents",
@@ -2494,8 +2494,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 9,
-      "ventes": 6520.0
+      "commandes": 8,
+      "ventes": 5417.5
      }
     ]
    }
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T06:42-05:00",
+  "releve": "2026-11-29T06:57-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4272,11 +4272,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T06:43-05:00",
+  "releve": "2026-11-29T06:57-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 243,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4292,9 +4292,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 68,
-    "inscriptions": 101,
-    "ht": 51000.0
+    "commandes": 69,
+    "inscriptions": 104,
+    "ht": 52102.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4316,9 +4316,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 68,
-    "inscriptions": 97,
-    "ht": 44380.0
+    "commandes": 67,
+    "inscriptions": 94,
+    "ht": 43277.5
    }
   ],
   "derniereVisite": [
@@ -4381,8 +4381,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4458,7 +4458,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 77
+    "commandes": 78
    },
    {
     "page": "/",
