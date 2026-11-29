@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T14:28-05:00",
+  "releve": "2026-11-29T14:58-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 14 h 43",
+  "releve": "29 nov. 2026, 14 h 58",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-30",
     "au": "2026-11-29",
     "total": {
-     "commandes": 175,
-     "ventes": 117307.5
+     "commandes": 176,
+     "ventes": 117970.0
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 18867.5
+      "commandes": 34,
+      "ventes": 19530.0
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 117,
-     "ventes": 74322.5
+     "commandes": 118,
+     "ventes": 74985.0
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 6805.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2469,8 +2469,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 95,
-     "ventes": 61947.5
+     "commandes": 96,
+     "ventes": 62610.0
     },
     "canaux": [
      {
@@ -2494,8 +2494,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 6080.0
      }
     ]
    }
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T14:43-05:00",
+  "releve": "2026-11-29T14:58-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -3987,9 +3987,9 @@
    },
    {
     "date": "2026-11-29",
-    "ht": 1102.5,
-    "ttc": 1267.61,
-    "commandes": 1
+    "ht": 1765.0,
+    "ttc": 2029.32,
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4122,6 +4122,10 @@
     "inscriptions": 5
    },
    {
+    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
     "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 4
    },
@@ -4159,10 +4163,6 @@
    },
    {
     "titre": "2027-03-18***Gestion de la maintenance",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 3
    },
    {
@@ -4272,11 +4272,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T14:43-05:00",
+  "releve": "2026-11-29T14:58-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 243,
-  "sansParcours": 10,
+  "commandes": 244,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4316,9 +4316,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 94,
-    "ht": 43277.5
+    "commandes": 68,
+    "inscriptions": 95,
+    "ht": 43940.0
    }
   ],
   "derniereVisite": [
@@ -4348,9 +4348,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 93,
-    "inscriptions": 139,
-    "ht": 66037.5
+    "commandes": 94,
+    "inscriptions": 140,
+    "ht": 66700.0
    }
   ],
   "parMois": [
@@ -4375,7 +4375,7 @@
     "canaux": {
      "Recherche Google (SEO)": 27,
      "Meta (pub)": 3,
-     "Direct / inconnu": 62,
+     "Direct / inconnu": 63,
      "Sites référents": 29,
      "Courriel": 53
     }
