@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-29T15:13-05:00",
+ "releve": "2026-11-29T15:28-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -153,10 +153,10 @@
     },
     {
      "t": "2026-11-29T15:00-05:00",
-     "commandes": 1,
-     "ht": 940.0,
-     "ttc": 1080.78,
-     "qte": 3
+     "commandes": 2,
+     "ht": 1887.5,
+     "ttc": 2170.18,
+     "qte": 6
     }
    ]
   },
@@ -493,8 +493,8 @@
   {
    "titre": "Maintenance des bâtiments - exigences réglementaires",
    "date": "2027-01-19",
-   "inscriptions": 7,
-   "ht": 2590.0
+   "inscriptions": 8,
+   "ht": 2960.0
   },
   {
    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
