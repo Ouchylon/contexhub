@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T16:13-05:00",
+  "releve": "2026-11-29T16:21-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 16 h 13",
+  "releve": "29 nov. 2026, 16 h 27",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3723,15 +3723,15 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T16:13-05:00",
+  "releve": "2026-11-29T16:27-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
    {
     "date": "2026-09-30",
-    "ht": 2050.0,
-    "ttc": 2356.99,
-    "commandes": 2
+    "ht": 1325.0,
+    "ttc": 1523.42,
+    "commandes": 1
    },
    {
     "date": "2026-10-01",
@@ -4084,15 +4084,15 @@
     "inscriptions": 7
    },
    {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
-    "inscriptions": 7
-   },
-   {
     "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 6
    },
    {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 6
+   },
+   {
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
@@ -4290,10 +4290,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T16:13-05:00",
+  "releve": "2026-11-29T16:27-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 246,
+  "commandes": 245,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4334,9 +4334,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 94,
-    "ht": 43277.5
+    "commandes": 66,
+    "inscriptions": 93,
+    "ht": 42552.5
    }
   ],
   "derniereVisite": [
@@ -4366,16 +4366,16 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 142,
-    "ht": 66977.5
+    "commandes": 93,
+    "inscriptions": 141,
+    "ht": 66252.5
    }
   ],
   "parMois": [
    {
     "mois": "2026-09",
     "canaux": {
-     "Direct / inconnu": 2
+     "Direct / inconnu": 1
     }
    },
    {
@@ -4399,8 +4399,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
