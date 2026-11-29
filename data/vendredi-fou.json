@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-28T23:27-05:00",
+ "releve": "2026-11-28T23:42-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -128,6 +128,13 @@
      "commandes": 1,
      "ht": 740.0,
      "ttc": 850.82,
+     "qte": 2
+    },
+    {
+     "t": "2026-11-28T23:00-05:00",
+     "commandes": 1,
+     "ht": 732.5,
+     "ttc": 842.2,
      "qte": 2
     }
    ]
@@ -463,16 +470,16 @@
    "ht": 2960.0
   },
   {
+   "titre": "Maintenance des bâtiments - exigences réglementaires",
+   "date": "2027-01-19",
+   "inscriptions": 7,
+   "ht": 2590.0
+  },
+  {
    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
    "date": "2027-05-20",
    "inscriptions": 7,
    "ht": 1452.5
-  },
-  {
-   "titre": "Maintenance des bâtiments - exigences réglementaires",
-   "date": "2027-01-19",
-   "inscriptions": 6,
-   "ht": 2220.0
   },
   {
    "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",

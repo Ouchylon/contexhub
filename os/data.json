@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "28 nov. 2026, 23 h 27",
+  "releve": "28 nov. 2026, 23 h 42",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-29",
     "au": "2026-11-28",
     "total": {
-     "commandes": 173,
-     "ventes": 115620.0
+     "commandes": 174,
+     "ventes": 116352.5
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 18867.5
+      "commandes": 34,
+      "ventes": 19600.0
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-21",
     "au": "2026-11-28",
     "total": {
-     "commandes": 115,
-     "ventes": 72325.0
+     "commandes": 116,
+     "ventes": 73057.5
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 6875.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2469,8 +2469,8 @@
     "du": "2026-11-27",
     "au": "2026-11-28",
     "total": {
-     "commandes": 92,
-     "ventes": 59535.0
+     "commandes": 93,
+     "ventes": 60267.5
     },
     "canaux": [
      {
@@ -2494,8 +2494,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 6150.0
      }
     ]
    }
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-28T23:27-05:00",
+  "releve": "2026-11-28T23:42-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -3981,9 +3981,9 @@
    },
    {
     "date": "2026-11-28",
-    "ht": 1155.0,
-    "ttc": 1327.98,
-    "commandes": 2
+    "ht": 1887.5,
+    "ttc": 2170.18,
+    "commandes": 3
    }
   ],
   "produits": [
@@ -4040,12 +4040,12 @@
     "inscriptions": 9
    },
    {
-    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 8
    },
    {
-    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 7
+    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 8
    },
    {
     "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
@@ -4078,6 +4078,10 @@
    {
     "titre": "2026-10-20***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
+   },
+   {
+    "titre": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "inscriptions": 5
    },
    {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
@@ -4133,10 +4137,6 @@
    },
    {
     "titre": "2027-04-14***Maîtriser les projets de cuisines de la conception à l’installation",
-    "inscriptions": 4
-   },
-   {
-    "titre": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
     "inscriptions": 4
    },
    {
@@ -4262,11 +4262,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-28T23:27-05:00",
+  "releve": "2026-11-28T23:42-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 240,
-  "sansParcours": 10,
+  "commandes": 241,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4306,9 +4306,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 94,
-    "ht": 43277.5
+    "commandes": 68,
+    "inscriptions": 96,
+    "ht": 44010.0
    }
   ],
   "derniereVisite": [
@@ -4338,9 +4338,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 92,
-    "inscriptions": 136,
-    "ht": 64935.0
+    "commandes": 93,
+    "inscriptions": 138,
+    "ht": 65667.5
    }
   ],
   "parMois": [
@@ -4365,7 +4365,7 @@
     "canaux": {
      "Recherche Google (SEO)": 25,
      "Meta (pub)": 3,
-     "Direct / inconnu": 61,
+     "Direct / inconnu": 62,
      "Sites référents": 29,
      "Courriel": 53
     }
@@ -4674,6 +4674,11 @@
     "inscriptions": 3
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 3
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 3
@@ -4681,11 +4686,6 @@
    {
     "canal": "Courriel",
     "formation": "2027-01-15***Moyens d’évacuation, CCQ 2020",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-04-14***Maîtriser les projets de cuisines de la conception à l’installation",
     "inscriptions": 3
    }
   ]
