@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.4,
+    "ouverture": 31.5,
     "clic": 3.8,
     "desabonnements": 20
    },
@@ -403,7 +403,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 28.5,
+   "ouverture": 28.6,
    "clics": 3.2,
    "ctor": 11.2,
    "desabonnements": 0.1
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T06:13-05:00",
+  "releve": "2026-11-29T06:43-05:00",
   "alertes": [],
   "tous": [
    {
@@ -454,7 +454,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.4,
+    "ouverture": 31.5,
     "clic": 3.8,
     "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 6 h 27",
+  "releve": "29 nov. 2026, 6 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-30",
     "au": "2026-11-29",
     "total": {
-     "commandes": 175,
-     "ventes": 116930.0
+     "commandes": 176,
+     "ventes": 118032.5
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 18867.5
+      "commandes": 34,
+      "ventes": 19970.0
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 117,
-     "ventes": 73635.0
+     "commandes": 118,
+     "ventes": 74737.5
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 7245.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2469,8 +2469,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 94,
-     "ventes": 60845.0
+     "commandes": 95,
+     "ventes": 61947.5
     },
     "canaux": [
      {
@@ -2494,8 +2494,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 6520.0
      }
     ]
    }
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T06:27-05:00",
+  "releve": "2026-11-29T06:42-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -3984,6 +3984,12 @@
     "ht": 2465.0,
     "ttc": 2834.17,
     "commandes": 4
+   },
+   {
+    "date": "2026-11-29",
+    "ht": 1102.5,
+    "ttc": 1267.61,
+    "commandes": 1
    }
   ],
   "produits": [
@@ -4048,6 +4054,14 @@
     "inscriptions": 8
    },
    {
+    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "inscriptions": 7
+   },
+   {
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 7
    },
@@ -4056,19 +4070,11 @@
     "inscriptions": 7
    },
    {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 6
-   },
-   {
     "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 6
    },
    {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 6
    },
    {
@@ -4208,6 +4214,10 @@
     "inscriptions": 2
    },
    {
+    "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
+    "inscriptions": 1
+   },
+   {
     "titre": "2027-04-02***La force du travail collaboratif",
     "inscriptions": 1
    },
@@ -4262,11 +4272,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T06:27-05:00",
+  "releve": "2026-11-29T06:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 242,
-  "sansParcours": 10,
+  "commandes": 243,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4306,9 +4316,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 94,
-    "ht": 43277.5
+    "commandes": 68,
+    "inscriptions": 97,
+    "ht": 44380.0
    }
   ],
   "derniereVisite": [
@@ -4338,9 +4348,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 92,
-    "inscriptions": 136,
-    "ht": 64935.0
+    "commandes": 93,
+    "inscriptions": 139,
+    "ht": 66037.5
    }
   ],
   "parMois": [
@@ -4365,7 +4375,7 @@
     "canaux": {
      "Recherche Google (SEO)": 27,
      "Meta (pub)": 3,
-     "Direct / inconnu": 61,
+     "Direct / inconnu": 62,
      "Sites référents": 29,
      "Courriel": 53
     }
@@ -4545,6 +4555,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-06-07***Art de négocier - Niveau 1",
     "inscriptions": 5
    },
@@ -4589,11 +4604,6 @@
     "inscriptions": 4
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 4
-   },
-   {
     "canal": "Courriel",
     "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 4
@@ -4606,6 +4616,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 4
    },
    {
@@ -4681,11 +4696,6 @@
    {
     "canal": "Courriel",
     "formation": "2027-01-15***Moyens d’évacuation, CCQ 2020",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-04-14***Maîtriser les projets de cuisines de la conception à l’installation",
     "inscriptions": 3
    }
   ]

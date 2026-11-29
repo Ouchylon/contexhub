@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-29T06:27-05:00",
+ "releve": "2026-11-29T06:42-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -136,6 +136,13 @@
      "ht": 1310.0,
      "ttc": 1506.19,
      "qte": 4
+    },
+    {
+     "t": "2026-11-29T06:00-05:00",
+     "commandes": 1,
+     "ht": 1102.5,
+     "ttc": 1267.61,
+     "qte": 3
     }
    ]
   },
@@ -482,22 +489,22 @@
    "ht": 1452.5
   },
   {
+   "titre": "Inspection générale d’un immeuble",
+   "date": "2027-03-16",
+   "inscriptions": 5,
+   "ht": 1850.0
+  },
+  {
    "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
    "date": "2027-03-17",
    "inscriptions": 5,
    "ht": 1850.0
   },
   {
-   "titre": "Mezzanines et aires communicantes, en toute conformité",
-   "date": "2027-02-05",
+   "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+   "date": "2026-12-09",
    "inscriptions": 5,
-   "ht": 1037.5
-  },
-  {
-   "titre": "Moyens d’évacuation, CCQ 2020",
-   "date": "2027-01-15",
-   "inscriptions": 5,
-   "ht": 1037.5
+   "ht": 1812.5
   }
  ]
 }
