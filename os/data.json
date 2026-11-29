@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 14 h 58",
+  "releve": "29 nov. 2026, 15 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2380,7 +2380,7 @@
     "au": "2026-11-29",
     "total": {
      "commandes": 176,
-     "ventes": 117970.0
+     "ventes": 118185.0
     },
     "canaux": [
      {
@@ -2392,8 +2392,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 40,
-      "ventes": 27092.5
+      "commandes": 41,
+      "ventes": 27755.0
      },
      {
       "canal": "Sites référents",
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 34,
-      "ventes": 19530.0
+      "commandes": 33,
+      "ventes": 19082.5
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 118,
-     "ventes": 74985.0
+     "commandes": 119,
+     "ventes": 75925.0
     },
     "canaux": [
      {
@@ -2440,8 +2440,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 26,
-      "ventes": 15717.5
+      "commandes": 27,
+      "ventes": 16380.0
      },
      {
       "canal": "Sites référents",
@@ -2453,7 +2453,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 14,
-      "ventes": 6805.0
+      "ventes": 7082.5
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2469,8 +2469,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 96,
-     "ventes": 62610.0
+     "commandes": 97,
+     "ventes": 63550.0
     },
     "canaux": [
      {
@@ -2482,8 +2482,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 21,
-      "ventes": 12852.5
+      "commandes": 22,
+      "ventes": 13515.0
      },
      {
       "canal": "Sites référents",
@@ -2495,7 +2495,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 9,
-      "ventes": 6080.0
+      "ventes": 6357.5
      }
     ]
    }
@@ -3705,7 +3705,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T14:58-05:00",
+  "releve": "2026-11-29T15:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -3987,9 +3987,9 @@
    },
    {
     "date": "2026-11-29",
-    "ht": 1765.0,
-    "ttc": 2029.32,
-    "commandes": 2
+    "ht": 2705.0,
+    "ttc": 3110.1,
+    "commandes": 3
    }
   ],
   "produits": [
@@ -4034,6 +4034,10 @@
     "inscriptions": 10
    },
    {
+    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 9
+   },
+   {
     "titre": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 9
    },
@@ -4046,16 +4050,12 @@
     "inscriptions": 9
    },
    {
+    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 8
-   },
-   {
-    "titre": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 8
-   },
-   {
-    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "inscriptions": 7
    },
    {
     "titre": "2027-03-16***Inspection générale d’un immeuble",
@@ -4084,6 +4084,10 @@
    {
     "titre": "2026-10-20***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
+   },
+   {
+    "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
+    "inscriptions": 5
    },
    {
     "titre": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
@@ -4123,10 +4127,6 @@
    },
    {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 4
-   },
-   {
-    "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 4
    },
    {
@@ -4272,10 +4272,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T14:58-05:00",
+  "releve": "2026-11-29T15:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 244,
+  "commandes": 245,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4292,9 +4292,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 69,
-    "inscriptions": 104,
-    "ht": 52102.5
+    "commandes": 70,
+    "inscriptions": 105,
+    "ht": 52765.0
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4317,8 +4317,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 68,
-    "inscriptions": 95,
-    "ht": 43940.0
+    "inscriptions": 97,
+    "ht": 44217.5
    }
   ],
   "derniereVisite": [
@@ -4336,9 +4336,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 43,
-    "inscriptions": 62,
-    "ht": 30805.0
+    "commandes": 44,
+    "inscriptions": 63,
+    "ht": 31467.5
    },
    {
     "canal": "Sites référents",
@@ -4349,8 +4349,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 94,
-    "inscriptions": 140,
-    "ht": 66700.0
+    "inscriptions": 142,
+    "ht": 66977.5
    }
   ],
   "parMois": [
@@ -4373,7 +4373,7 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 27,
+     "Recherche Google (SEO)": 28,
      "Meta (pub)": 3,
      "Direct / inconnu": 63,
      "Sites référents": 29,
@@ -4381,8 +4381,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4458,7 +4458,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 78
+    "commandes": 79
    },
    {
     "page": "/",
@@ -4569,8 +4569,18 @@
     "inscriptions": 5
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 5
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 5
    },
    {
@@ -4611,16 +4621,6 @@
    {
     "canal": "Courriel",
     "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 4
    },
    {
