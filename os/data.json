@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.1,
+    "ouverture": 26.2,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -311,7 +311,7 @@
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 28.5,
+    "ouverture": 28.6,
     "clic": 4.1,
     "desabonnements": 24
    },
@@ -403,7 +403,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 28.7,
+   "ouverture": 28.8,
    "clics": 3.2,
    "ctor": 11.2,
    "desabonnements": 0.1
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T16:21-05:00",
+  "releve": "2026-11-29T16:43-05:00",
   "alertes": [],
   "tous": [
    {
@@ -430,7 +430,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.1,
+    "ouverture": 26.2,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -442,7 +442,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Expos",
     "envoyes": 19651,
-    "ouverture": 28.5,
+    "ouverture": 28.6,
     "clic": 4.1,
     "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 16 h 28",
+  "releve": "29 nov. 2026, 16 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T16:28-05:00",
+  "releve": "2026-11-29T16:43-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4290,7 +4290,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T16:28-05:00",
+  "releve": "2026-11-29T16:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 245,
