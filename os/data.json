@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19596,
-    "ouverture": 14.8,
+    "ouverture": 15.2,
     "clic": 0.9,
     "desabonnements": 31
    },
@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 27.1,
+    "ouverture": 27.2,
     "clic": 1.8,
     "desabonnements": 22
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 25.7,
+   "ouverture": 25.8,
    "clics": 2.7,
    "ctor": 10.3,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T11:58-05:00",
+  "releve": "2026-11-30T12:28-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19596,
-    "ouverture": 14.8,
+    "ouverture": 15.2,
     "clic": 0.9,
     "desabonnements": 31,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -434,7 +434,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 27.1,
+    "ouverture": 27.2,
     "clic": 1.8,
     "desabonnements": 22,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 12 h 13",
+  "releve": "30 nov. 2026, 12 h 28",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 224,
-     "ventes": 150075.0
+     "commandes": 226,
+     "ventes": 151762.5
     },
     "canaux": [
      {
@@ -2421,8 +2421,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 20655.0
+      "commandes": 38,
+      "ventes": 22342.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 164,
-     "ventes": 105640.0
+     "commandes": 166,
+     "ventes": 107327.5
     },
     "canaux": [
      {
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 17,
-      "ventes": 8655.0
+      "commandes": 19,
+      "ventes": 10342.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 145,
-     "ventes": 95440.0
+     "commandes": 147,
+     "ventes": 97127.5
     },
     "canaux": [
      {
@@ -2517,8 +2517,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 12,
-      "ventes": 7930.0
+      "commandes": 14,
+      "ventes": 9617.5
      },
      {
       "canal": "Pubs Meta",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T12:13-05:00",
+  "releve": "2026-11-30T12:28-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4028,9 +4028,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 28685.0,
-    "ttc": 32980.85,
-    "commandes": 44
+    "ht": 30372.5,
+    "ttc": 34921.07,
+    "commandes": 46
    }
   ],
   "produits": [
@@ -4095,6 +4095,10 @@
     "inscriptions": 10
    },
    {
+    "titre": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 9
+   },
+   {
     "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 9
    },
@@ -4115,6 +4119,10 @@
     "inscriptions": 9
    },
    {
+    "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-02-04***Devis sur plan",
     "inscriptions": 8
    },
@@ -4127,15 +4135,11 @@
     "inscriptions": 8
    },
    {
-    "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 8
-   },
-   {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 8
    },
    {
-    "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 7
    },
    {
@@ -4144,10 +4148,6 @@
    },
    {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
    },
    {
@@ -4299,6 +4299,14 @@
     "inscriptions": 2
    },
    {
+    "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
+    "inscriptions": 1
+   },
+   {
+    "titre": "2027-05-26***Moisissures : contamination, investigation et réhabilitation",
+    "inscriptions": 1
+   },
+   {
     "titre": "2027-04-06***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 1
    },
@@ -4329,11 +4337,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T12:13-05:00",
+  "releve": "2026-11-30T12:28-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 291,
-  "sansParcours": 10,
+  "commandes": 293,
+  "sansParcours": 12,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4373,9 +4381,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 75,
-    "inscriptions": 110,
-    "ht": 48640.0
+    "commandes": 77,
+    "inscriptions": 115,
+    "ht": 50327.5
    }
   ],
   "derniereVisite": [
@@ -4405,9 +4413,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 111,
-    "inscriptions": 173,
-    "ht": 76407.5
+    "commandes": 113,
+    "inscriptions": 178,
+    "ht": 78095.0
    }
   ],
   "parMois": [
@@ -4426,7 +4434,7 @@
     "canaux": {
      "Recherche Google (SEO)": 36,
      "Meta (pub)": 4,
-     "Direct / inconnu": 82,
+     "Direct / inconnu": 84,
      "Sites référents": 34,
      "Courriel": 68
     }
@@ -4577,7 +4585,7 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 7
+    "inscriptions": 8
    },
    {
     "canal": "Courriel",
