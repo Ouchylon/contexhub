@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T10:13-05:00",
+ "releve": "2026-11-30T10:28-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -209,10 +209,10 @@
     },
     {
      "t": "2026-11-30T10:00-05:00",
-     "commandes": 2,
-     "ht": 2220.0,
-     "ttc": 2552.46,
-     "qte": 6
+     "commandes": 6,
+     "ht": 4615.0,
+     "ttc": 5306.14,
+     "qte": 13
     }
    ]
   },
@@ -531,8 +531,14 @@
   {
    "titre": "Partie 9: les incontournables",
    "date": "2027-01-20",
-   "inscriptions": 12,
-   "ht": 4440.0
+   "inscriptions": 13,
+   "ht": 4810.0
+  },
+  {
+   "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+   "date": "2027-02-10",
+   "inscriptions": 9,
+   "ht": 5962.5
   },
   {
    "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -553,22 +559,16 @@
    "ht": 3262.5
   },
   {
-   "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-   "date": "2027-02-10",
-   "inscriptions": 8,
-   "ht": 5300.0
+   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+   "date": "2027-05-20",
+   "inscriptions": 9,
+   "ht": 1867.5
   },
   {
    "titre": "Inspection générale d’un immeuble",
    "date": "2027-03-16",
    "inscriptions": 8,
    "ht": 2960.0
-  },
-  {
-   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-   "date": "2027-05-20",
-   "inscriptions": 8,
-   "ht": 1660.0
   },
   {
    "titre": "Bâtiment durable, cycle de vie et choix de matériaux",
