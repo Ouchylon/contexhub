@@ -2296,7 +2296,7 @@
     "conversions": 0
    }
   ],
-  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte. Mots-clés et termes de recherche : relevé du 25 nov.",
+  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte. Campagnes : relevé du 30 nov. Annonces, mots-clés et termes de recherche : relevé du 25 nov. (26 oct. au 24 nov.).",
   "roi": {
    "source": "Ventes : Shopify, rapport « Performance par canal marketing » (dernier clic non direct, canal Google Ads), ventes nettes avant taxes. Dépense : compte Google Ads. Marge : fichier Coûts et revenus 2026 (profit ÷ revenus des formations 2026). Attention : une partie des clics Google arrive dans Shopify comme « Recherche naturelle », donc les ventes Google sont probablement sous-comptées.",
    "marge": 0.73,
