@@ -295,9 +295,9 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19596,
-    "ouverture": 15.7,
-    "clic": 0.9,
-    "desabonnements": 33
+    "ouverture": 16.0,
+    "clic": 1.0,
+    "desabonnements": 34
    },
    {
     "date": "2026-11-27",
@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.7,
+    "ouverture": 31.8,
     "clic": 3.8,
     "desabonnements": 20
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 25.9,
+   "ouverture": 26.0,
    "clics": 2.7,
    "ctor": 10.3,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T13:28-05:00",
+  "releve": "2026-11-30T13:58-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,9 +422,9 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19596,
-    "ouverture": 15.7,
-    "clic": 0.9,
-    "desabonnements": 33,
+    "ouverture": 16.0,
+    "clic": 1.0,
+    "desabonnements": 34,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
     "apercu": "nl/730130.html"
    },
@@ -458,7 +458,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.7,
+    "ouverture": 31.8,
     "clic": 3.8,
     "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 13 h 43",
+  "releve": "30 nov. 2026, 13 h 58",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 232,
-     "ventes": 154807.5
+     "commandes": 235,
+     "ventes": 155755.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 92,
-      "ventes": 61145.0
+      "commandes": 94,
+      "ventes": 62177.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2421,8 +2421,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 40,
-      "ventes": 22427.5
+      "commandes": 41,
+      "ventes": 22342.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 172,
-     "ventes": 110372.5
+     "commandes": 175,
+     "ventes": 111320.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 80,
-      "ventes": 53685.0
+      "commandes": 82,
+      "ventes": 54717.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 21,
-      "ventes": 10427.5
+      "commandes": 22,
+      "ventes": 10342.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 153,
-     "ventes": 100172.5
+     "commandes": 156,
+     "ventes": 101120.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 78,
-      "ventes": 51220.0
+      "commandes": 80,
+      "ventes": 52252.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2517,8 +2517,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 16,
-      "ventes": 9702.5
+      "commandes": 17,
+      "ventes": 9617.5
      },
      {
       "canal": "Pubs Meta",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 14,
-    "ventes": 10227.5
+    "commandes": 16,
+    "ventes": 11260.0
    },
    {
     "canal": "Infolettres",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T13:43-05:00",
+  "releve": "2026-11-30T13:58-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4022,9 +4022,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 33625.0,
-    "ttc": 38660.65,
-    "commandes": 53
+    "ht": 34572.5,
+    "ttc": 39750.05,
+    "commandes": 56
    }
   ],
   "produits": [
@@ -4065,6 +4065,14 @@
     "inscriptions": 12
    },
    {
+    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 11
+   },
+   {
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 11
+   },
+   {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 11
    },
@@ -4074,14 +4082,6 @@
    },
    {
     "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 10
-   },
-   {
-    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-    "inscriptions": 10
-   },
-   {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 10
    },
    {
@@ -4193,6 +4193,10 @@
     "inscriptions": 5
    },
    {
+    "titre": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
+    "inscriptions": 4
+   },
+   {
     "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 4
    },
@@ -4242,10 +4246,6 @@
    },
    {
     "titre": "2027-04-28***Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 3
    },
    {
@@ -4327,10 +4327,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T13:43-05:00",
+  "releve": "2026-11-30T13:58-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 298,
+  "commandes": 301,
   "sansParcours": 13,
   "premiereVisite": [
    {
@@ -4341,9 +4341,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 102,
-    "inscriptions": 178,
-    "ht": 69902.5
+    "commandes": 104,
+    "inscriptions": 180,
+    "ht": 70935.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4371,9 +4371,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 79,
-    "inscriptions": 114,
-    "ht": 50412.5
+    "commandes": 80,
+    "inscriptions": 115,
+    "ht": 50327.5
    }
   ],
   "derniereVisite": [
@@ -4385,9 +4385,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 76,
-    "inscriptions": 123,
-    "ht": 47510.0
+    "commandes": 78,
+    "inscriptions": 125,
+    "ht": 48542.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4403,9 +4403,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 116,
-    "inscriptions": 179,
-    "ht": 78920.0
+    "commandes": 117,
+    "inscriptions": 180,
+    "ht": 78835.0
    }
   ],
   "parMois": [
@@ -4424,14 +4424,14 @@
     "canaux": {
      "Recherche Google (SEO)": 37,
      "Meta (pub)": 4,
-     "Direct / inconnu": 87,
+     "Direct / inconnu": 88,
      "Sites référents": 34,
-     "Courriel": 70
+     "Courriel": 72
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4446,7 +4446,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 13
+    "commandes": 15
    },
    {
     "canal": "Sites référents",
@@ -4512,11 +4512,11 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 108
+    "commandes": 110
    },
    {
     "page": "/",
-    "commandes": 49
+    "commandes": 50
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
@@ -4593,6 +4593,21 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Courriel",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 6
+   },
+   {
     "canal": "Sites référents",
     "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 5
@@ -4624,11 +4639,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 5
    },
@@ -4649,17 +4659,12 @@
    },
    {
     "canal": "Courriel",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 5
    },
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 5
    },
    {
@@ -4693,6 +4698,11 @@
     "inscriptions": 4
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
+    "inscriptions": 4
+   },
+   {
     "canal": "Courriel",
     "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 4
@@ -4719,22 +4729,12 @@
    },
    {
     "canal": "Courriel",
-    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Courriel",
     "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 4
    },
    {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 4
    },
    {
