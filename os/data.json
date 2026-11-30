@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T21:13-05:00",
+  "releve": "2026-11-29T21:28-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 21 h 13",
+  "releve": "29 nov. 2026, 21 h 28",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-30",
     "au": "2026-11-29",
     "total": {
-     "commandes": 179,
-     "ventes": 121182.5
+     "commandes": 180,
+     "ventes": 121390.0
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 32,
-      "ventes": 18142.5
+      "commandes": 33,
+      "ventes": 18350.0
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 122,
-     "ventes": 78922.5
+     "commandes": 123,
+     "ventes": 79130.0
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 6350.0
      },
      {
       "canal": "Pubs Meta",
@@ -2475,8 +2475,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 100,
-     "ventes": 66547.5
+     "commandes": 101,
+     "ventes": 66755.0
     },
     "canaux": [
      {
@@ -2500,8 +2500,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 5625.0
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T21:13-05:00",
+  "releve": "2026-11-29T21:28-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4005,9 +4005,9 @@
    },
    {
     "date": "2026-11-29",
-    "ht": 5702.5,
-    "ttc": 6556.51,
-    "commandes": 6
+    "ht": 5910.0,
+    "ttc": 6795.09,
+    "commandes": 7
    }
   ],
   "produits": [
@@ -4108,6 +4108,10 @@
     "inscriptions": 6
    },
    {
+    "titre": "2027-02-04***Devis sur plan",
+    "inscriptions": 5
+   },
+   {
     "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 5
    },
@@ -4149,10 +4153,6 @@
    },
    {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 4
-   },
-   {
-    "titre": "2027-02-04***Devis sur plan",
     "inscriptions": 4
    },
    {
@@ -4290,11 +4290,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T21:13-05:00",
+  "releve": "2026-11-29T21:28-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 247,
-  "sansParcours": 10,
+  "commandes": 248,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4334,9 +4334,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 98,
-    "ht": 44232.5
+    "commandes": 68,
+    "inscriptions": 99,
+    "ht": 44440.0
    }
   ],
   "derniereVisite": [
@@ -4366,9 +4366,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 142,
-    "ht": 66622.5
+    "commandes": 95,
+    "inscriptions": 143,
+    "ht": 66830.0
    }
   ],
   "parMois": [
@@ -4393,7 +4393,7 @@
     "canaux": {
      "Recherche Google (SEO)": 30,
      "Meta (pub)": 3,
-     "Direct / inconnu": 64,
+     "Direct / inconnu": 65,
      "Sites référents": 29,
      "Courriel": 53
     }
