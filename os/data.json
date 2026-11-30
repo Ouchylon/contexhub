@@ -302,16 +302,16 @@
    {
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
-    "envoyes": 18960,
-    "ouverture": 5.5,
-    "clic": 0.5,
-    "desabonnements": 12
+    "envoyes": 19186,
+    "ouverture": 9.0,
+    "clic": 0.7,
+    "desabonnements": 22
    },
    {
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.7,
+    "ouverture": 26.8,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -402,10 +402,10 @@
    "releve": "19 nov., 17 h"
   },
   "sept_jours": {
-   "livraison": 98.8,
-   "ouverture": 23.3,
+   "livraison": 99.1,
+   "ouverture": 24.1,
    "clics": 2.6,
-   "ctor": 11.0,
+   "ctor": 10.7,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T08:13-05:00",
+  "releve": "2026-11-30T08:43-05:00",
   "alertes": [],
   "tous": [
    {
@@ -429,10 +429,10 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Expos",
-    "envoyes": 18960,
-    "ouverture": 5.5,
-    "clic": 0.5,
-    "desabonnements": 12,
+    "envoyes": 19186,
+    "ouverture": 9.0,
+    "clic": 0.7,
+    "desabonnements": 22,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2730/q3pQKc/vf26-formateur-lanthier.png",
     "apercu": "nl/730130.html"
    },
@@ -442,7 +442,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.7,
+    "ouverture": 26.8,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -2382,7 +2382,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 8 h 28",
+  "releve": "30 nov. 2026, 8 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2391,15 +2391,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 185,
-     "ventes": 123655.0
+     "commandes": 189,
+     "ventes": 126582.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 69,
-      "ventes": 45537.5
+      "commandes": 71,
+      "ventes": 46862.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2410,14 +2410,14 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 30,
-      "ventes": 23280.0
+      "commandes": 31,
+      "ventes": 23650.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 19837.5
+      "commandes": 36,
+      "ventes": 21070.0
      },
      {
       "canal": "Pubs Meta",
@@ -2439,15 +2439,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 126,
-     "ventes": 79945.0
+     "commandes": 129,
+     "ventes": 82147.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 57,
-      "ventes": 38077.5
+      "commandes": 59,
+      "ventes": 39402.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2459,13 +2459,13 @@
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 20,
-      "ventes": 13305.0
+      "ventes": 12950.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 16,
-      "ventes": 7837.5
+      "commandes": 17,
+      "ventes": 9070.0
      },
      {
       "canal": "Pubs Meta",
@@ -2487,15 +2487,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 106,
-     "ventes": 69020.0
+     "commandes": 110,
+     "ventes": 71947.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 55,
-      "ventes": 35612.5
+      "commandes": 57,
+      "ventes": 36937.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2506,14 +2506,14 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 12,
-      "ventes": 8435.0
+      "commandes": 13,
+      "ventes": 8805.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 11,
-      "ventes": 7112.5
+      "commandes": 12,
+      "ventes": 8345.0
      },
      {
       "canal": "Pubs Meta",
@@ -2578,6 +2578,12 @@
     "campagne": "hebdo_17_11_26",
     "commandes": 3,
     "ventes": 1517.5
+   },
+   {
+    "canal": "Infolettres",
+    "campagne": "cyber_lundi_30_11_26",
+    "commandes": 2,
+    "ventes": 1325.0
    },
    {
     "canal": "Pubs Meta",
@@ -3735,7 +3741,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T08:28-05:00",
+  "releve": "2026-11-30T08:43-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4017,9 +4023,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 2265.0,
-    "ttc": 2604.2,
-    "commandes": 5
+    "ht": 5192.5,
+    "ttc": 5970.12,
+    "commandes": 9
    }
   ],
   "produits": [
@@ -4088,6 +4094,14 @@
     "inscriptions": 9
    },
    {
+    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "inscriptions": 7
+   },
+   {
+    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 7
+   },
+   {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 7
    },
@@ -4100,15 +4114,15 @@
     "inscriptions": 7
    },
    {
-    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "titre": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 6
+   },
+   {
+    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
     "titre": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 6
    },
    {
@@ -4144,14 +4158,6 @@
     "inscriptions": 5
    },
    {
-    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-    "inscriptions": 5
-   },
-   {
-    "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 5
-   },
-   {
     "titre": "2026-11-24***Moisissures : contamination, investigation et réhabilitation",
     "inscriptions": 5
    },
@@ -4162,6 +4168,14 @@
    {
     "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 5
+   },
+   {
+    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "inscriptions": 4
+   },
+   {
+    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "inscriptions": 4
    },
    {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
@@ -4208,20 +4222,16 @@
     "inscriptions": 3
    },
    {
-    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
-    "inscriptions": 3
-   },
-   {
     "titre": "2027-04-20***Mieux gérer vos priorités",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
     "inscriptions": 3
    },
    {
     "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 3
+   },
+   {
+    "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
+    "inscriptions": 2
    },
    {
     "titre": "2027-04-28***Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
@@ -4252,7 +4262,7 @@
     "inscriptions": 2
    },
    {
-    "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
+    "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 1
    },
    {
@@ -4298,11 +4308,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T08:28-05:00",
+  "releve": "2026-11-30T08:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 252,
-  "sansParcours": 13,
+  "commandes": 256,
+  "sansParcours": 14,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4312,9 +4322,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 79,
-    "inscriptions": 130,
-    "ht": 53222.5
+    "commandes": 82,
+    "inscriptions": 133,
+    "ht": 54917.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4342,9 +4352,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 70,
-    "inscriptions": 101,
-    "ht": 45927.5
+    "commandes": 71,
+    "inscriptions": 106,
+    "ht": 47160.0
    }
   ],
   "derniereVisite": [
@@ -4356,9 +4366,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 59,
-    "inscriptions": 90,
-    "ht": 36055.0
+    "commandes": 61,
+    "inscriptions": 92,
+    "ht": 37380.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4368,15 +4378,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 44,
-    "inscriptions": 69,
-    "ht": 33585.0
+    "commandes": 45,
+    "inscriptions": 70,
+    "ht": 33955.0
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 98,
-    "inscriptions": 146,
-    "ht": 67407.5
+    "commandes": 99,
+    "inscriptions": 151,
+    "ht": 68640.0
    }
   ],
   "parMois": [
@@ -4395,14 +4405,14 @@
     "canaux": {
      "Recherche Google (SEO)": 31,
      "Meta (pub)": 3,
-     "Direct / inconnu": 69,
-     "Sites référents": 29,
-     "Courriel": 53
+     "Direct / inconnu": 70,
+     "Sites référents": 30,
+     "Courriel": 55
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4456,6 +4466,11 @@
    },
    {
     "canal": "Courriel",
+    "campagne": "cyber_lundi_30_11_26",
+    "commandes": 2
+   },
+   {
+    "canal": "Courriel",
     "campagne": "hebdo_13_10_26",
     "commandes": 1
    },
@@ -4478,7 +4493,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 84
+    "commandes": 86
    },
    {
     "page": "/",
@@ -4544,6 +4559,11 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 6
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
@@ -4576,11 +4596,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-06-07***Art de négocier - Niveau 1",
     "inscriptions": 5
    },
    {
@@ -4641,6 +4656,11 @@
    {
     "canal": "Courriel",
     "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Courriel",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 4
    },
    {
@@ -4710,12 +4730,7 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
+    "formation": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 3
    }
   ]
