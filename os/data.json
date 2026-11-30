@@ -295,9 +295,9 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19596,
-    "ouverture": 15.2,
+    "ouverture": 15.4,
     "clic": 0.9,
-    "desabonnements": 31
+    "desabonnements": 32
    },
    {
     "date": "2026-11-27",
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T12:28-05:00",
+  "releve": "2026-11-30T12:58-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,9 +422,9 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19596,
-    "ouverture": 15.2,
+    "ouverture": 15.4,
     "clic": 0.9,
-    "desabonnements": 31,
+    "desabonnements": 32,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
     "apercu": "nl/730130.html"
    },
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 12 h 43",
+  "releve": "30 nov. 2026, 12 h 58",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 225,
-     "ventes": 151555.0
+     "commandes": 226,
+     "ventes": 151925.0
     },
     "canaux": [
      {
@@ -2421,8 +2421,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 20655.0
+      "commandes": 37,
+      "ventes": 21025.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 165,
-     "ventes": 107120.0
+     "commandes": 166,
+     "ventes": 107490.0
     },
     "canaux": [
      {
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 17,
-      "ventes": 8655.0
+      "commandes": 18,
+      "ventes": 9025.0
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 146,
-     "ventes": 96920.0
+     "commandes": 147,
+     "ventes": 97290.0
     },
     "canaux": [
      {
@@ -2517,8 +2517,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 12,
-      "ventes": 7930.0
+      "commandes": 13,
+      "ventes": 8300.0
      },
      {
       "canal": "Pubs Meta",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T12:43-05:00",
+  "releve": "2026-11-30T12:58-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4028,9 +4028,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 30372.5,
-    "ttc": 34921.07,
-    "commandes": 46
+    "ht": 30742.5,
+    "ttc": 35346.48,
+    "commandes": 47
    }
   ],
   "produits": [
@@ -4235,6 +4235,10 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 3
    },
@@ -4256,10 +4260,6 @@
    },
    {
     "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 2
    },
    {
@@ -4333,11 +4333,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T12:43-05:00",
+  "releve": "2026-11-30T12:58-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 292,
-  "sansParcours": 10,
+  "commandes": 293,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4377,9 +4377,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 75,
-    "inscriptions": 110,
-    "ht": 48640.0
+    "commandes": 76,
+    "inscriptions": 111,
+    "ht": 49010.0
    }
   ],
   "derniereVisite": [
@@ -4409,9 +4409,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 112,
-    "inscriptions": 175,
-    "ht": 77147.5
+    "commandes": 113,
+    "inscriptions": 176,
+    "ht": 77517.5
    }
   ],
   "parMois": [
@@ -4430,7 +4430,7 @@
     "canaux": {
      "Recherche Google (SEO)": 36,
      "Meta (pub)": 4,
-     "Direct / inconnu": 83,
+     "Direct / inconnu": 84,
      "Sites référents": 33,
      "Courriel": 69
     }
