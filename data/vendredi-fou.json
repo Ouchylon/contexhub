@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T18:14-05:00",
+ "releve": "2026-11-30T18:29-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -265,10 +265,10 @@
     },
     {
      "t": "2026-11-30T18:00-05:00",
-     "commandes": 1,
-     "ht": 370.0,
-     "ttc": 425.41,
-     "qte": 1
+     "commandes": 2,
+     "ht": 1110.0,
+     "ttc": 1276.23,
+     "qte": 3
     }
    ]
   },
@@ -627,10 +627,10 @@
    "ht": 4440.0
   },
   {
-   "titre": "Devis sur plan",
-   "date": "2027-02-04",
+   "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+   "date": "2027-03-17",
    "inscriptions": 11,
-   "ht": 2282.5
+   "ht": 4070.0
   }
  ]
 }

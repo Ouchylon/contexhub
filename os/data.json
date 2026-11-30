@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 18 h 14",
+  "releve": "30 nov. 2026, 18 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 287,
-     "ventes": 190822.5
+     "commandes": 288,
+     "ventes": 191562.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 106,
-      "ventes": 68850.0
+      "commandes": 107,
+      "ventes": 69220.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2422,7 +2422,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 57,
-      "ventes": 31642.5
+      "ventes": 32012.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 225,
-     "ventes": 145662.5
+     "commandes": 226,
+     "ventes": 146402.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 94,
-      "ventes": 61390.0
+      "commandes": 95,
+      "ventes": 61760.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2470,7 +2470,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 37,
-      "ventes": 19642.5
+      "ventes": 20012.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 208,
-     "ventes": 136187.5
+     "commandes": 209,
+     "ventes": 136927.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 92,
-      "ventes": 58925.0
+      "commandes": 93,
+      "ventes": 59295.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2509,16 +2509,16 @@
       "ventes": 36817.5
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 33,
+      "ventes": 19287.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 24,
       "ventes": 19062.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 33,
-      "ventes": 18917.5
      },
      {
       "canal": "Pubs Meta",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 24,
-    "ventes": 15005.0
+    "commandes": 25,
+    "ventes": 15375.0
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T18:14-05:00",
+  "releve": "2026-11-30T18:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 69640.0,
-    "ttc": 80069.36,
-    "commandes": 108
+    "ht": 70380.0,
+    "ttc": 80920.18,
+    "commandes": 109
    }
   ],
   "produits": [
@@ -4090,16 +4090,16 @@
     "inscriptions": 12
    },
    {
+    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+    "inscriptions": 11
+   },
+   {
     "titre": "2027-02-04***Devis sur plan",
     "inscriptions": 11
    },
    {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 11
-   },
-   {
-    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-    "inscriptions": 10
    },
    {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
@@ -4142,6 +4142,10 @@
     "inscriptions": 9
    },
    {
+    "titre": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 8
    },
@@ -4163,10 +4167,6 @@
    },
    {
     "titre": "2027-05-05***Acoustique et insonorisation",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 7
    },
    {
@@ -4332,10 +4332,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T18:14-05:00",
+  "releve": "2026-11-30T18:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 353,
+  "commandes": 354,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4346,9 +4346,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 117,
-    "inscriptions": 201,
-    "ht": 78347.5
+    "commandes": 118,
+    "inscriptions": 202,
+    "ht": 78717.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4377,8 +4377,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 102,
-    "inscriptions": 154,
-    "ht": 65060.0
+    "inscriptions": 155,
+    "ht": 65430.0
    }
   ],
   "derniereVisite": [
@@ -4390,9 +4390,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 85,
-    "inscriptions": 135,
-    "ht": 51917.5
+    "commandes": 86,
+    "inscriptions": 136,
+    "ht": 52287.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4409,8 +4409,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 148,
-    "inscriptions": 229,
-    "ht": 97267.5
+    "inscriptions": 230,
+    "ht": 97637.5
    }
   ],
   "parMois": [
@@ -4431,12 +4431,12 @@
      "Meta (pub)": 4,
      "Direct / inconnu": 119,
      "Sites référents": 39,
-     "Courriel": 79
+     "Courriel": 80
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4446,7 +4446,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 22
+    "commandes": 23
    },
    {
     "canal": "Courriel",
@@ -4517,7 +4517,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 125
+    "commandes": 126
    },
    {
     "page": "/",
@@ -4668,6 +4668,11 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 6
+   },
+   {
     "canal": "Sites référents",
     "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 5
@@ -4719,11 +4724,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-19***Management humain dans la gestion de projet",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 4
    },
@@ -4753,8 +4753,8 @@
     "inscriptions": 4
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-05***Acoustique et insonorisation",
+    "canal": "Courriel",
+    "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 4
    }
   ]
