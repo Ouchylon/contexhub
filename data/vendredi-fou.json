@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T16:59-05:00",
+ "releve": "2026-11-30T17:14-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -255,6 +255,13 @@
      "ht": 12320.0,
      "ttc": 14165.2,
      "qte": 34
+    },
+    {
+     "t": "2026-11-30T17:00-05:00",
+     "commandes": 2,
+     "ht": 2642.5,
+     "ttc": 3038.23,
+     "qte": 6
     }
    ]
   },
@@ -577,22 +584,22 @@
    "ht": 7400.0
   },
   {
-   "titre": "Inspection générale d’un immeuble",
-   "date": "2027-03-16",
-   "inscriptions": 15,
-   "ht": 5550.0
+   "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+   "date": "2027-02-10",
+   "inscriptions": 16,
+   "ht": 10600.0
   },
   {
    "titre": "Partie 9: les incontournables",
    "date": "2027-01-20",
-   "inscriptions": 15,
-   "ht": 5550.0
+   "inscriptions": 16,
+   "ht": 5920.0
   },
   {
-   "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-   "date": "2027-02-10",
-   "inscriptions": 14,
-   "ht": 9275.0
+   "titre": "Inspection générale d’un immeuble",
+   "date": "2027-03-16",
+   "inscriptions": 15,
+   "ht": 5550.0
   },
   {
    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
