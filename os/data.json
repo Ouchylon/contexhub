@@ -295,9 +295,9 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19596,
-    "ouverture": 15.4,
+    "ouverture": 15.7,
     "clic": 0.9,
-    "desabonnements": 32
+    "desabonnements": 33
    },
    {
     "date": "2026-11-27",
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 25.8,
+   "ouverture": 25.9,
    "clics": 2.7,
    "ctor": 10.3,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T12:58-05:00",
+  "releve": "2026-11-30T13:28-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,9 +422,9 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19596,
-    "ouverture": 15.4,
+    "ouverture": 15.7,
     "clic": 0.9,
-    "desabonnements": 32,
+    "desabonnements": 33,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
     "apercu": "nl/730130.html"
    },
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 13 h 13",
+  "releve": "30 nov. 2026, 13 h 28",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 227,
-     "ventes": 152295.0
+     "commandes": 228,
+     "ventes": 152665.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 91,
-      "ventes": 60775.0
+      "commandes": 92,
+      "ventes": 61145.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 167,
-     "ventes": 107860.0
+     "commandes": 168,
+     "ventes": 108230.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 79,
-      "ventes": 53315.0
+      "commandes": 80,
+      "ventes": 53685.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 148,
-     "ventes": 97660.0
+     "commandes": 149,
+     "ventes": 98030.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 77,
-      "ventes": 50850.0
+      "commandes": 78,
+      "ventes": 51220.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2533,8 +2533,8 @@
    {
     "canal": "Infolettres",
     "campagne": "vendredi_fou_27_11_26",
-    "commandes": 30,
-    "ventes": 17842.5
+    "commandes": 31,
+    "ventes": 18212.5
    },
    {
     "canal": "Infolettres",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T13:13-05:00",
+  "releve": "2026-11-30T13:28-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4028,9 +4028,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 31112.5,
-    "ttc": 35771.89,
-    "commandes": 48
+    "ht": 31482.5,
+    "ttc": 36197.3,
+    "commandes": 49
    }
   ],
   "produits": [
@@ -4059,12 +4059,12 @@
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "titre": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 13
    },
    {
-    "titre": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 12
+    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "inscriptions": 13
    },
    {
     "titre": "2026-11-20***Dommages structuraux",
@@ -4333,10 +4333,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T13:13-05:00",
+  "releve": "2026-11-30T13:28-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 294,
+  "commandes": 295,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4347,9 +4347,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 101,
-    "inscriptions": 177,
-    "ht": 69532.5
+    "commandes": 102,
+    "inscriptions": 178,
+    "ht": 69902.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4391,9 +4391,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 75,
-    "inscriptions": 122,
-    "ht": 47140.0
+    "commandes": 76,
+    "inscriptions": 123,
+    "ht": 47510.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4432,17 +4432,17 @@
      "Meta (pub)": 4,
      "Direct / inconnu": 84,
      "Sites référents": 33,
-     "Courriel": 69
+     "Courriel": 70
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
     "campagne": "vendredi_fou_27_11_26",
-    "commandes": 24
+    "commandes": 25
    },
    {
     "canal": "Courriel",
@@ -4533,6 +4533,10 @@
     "commandes": 6
    },
    {
+    "page": "/products/2027-01-14-enveloppe-du-batiment-notions-fondamentales-et-criteres-de-performance",
+    "commandes": 6
+   },
+   {
     "page": "/collections/formations/products/2026-11-03-quincaillerie-electrifiee-pour-l-implantation-d-un-controle-d-acces",
     "commandes": 5
    },
@@ -4542,10 +4546,6 @@
    },
    {
     "page": "/collections/formations/products/2026-11-18-systemes-de-murs-massifs-et-parement-de-maconnerie",
-    "commandes": 5
-   },
-   {
-    "page": "/products/2027-01-14-enveloppe-du-batiment-notions-fondamentales-et-criteres-de-performance",
     "commandes": 5
    },
    {
@@ -4585,17 +4585,17 @@
    },
    {
     "canal": "Courriel",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Courriel",
     "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 7
    },
    {
     "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
    },
    {
@@ -4635,12 +4635,12 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 5
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 5
    },
    {
@@ -4699,11 +4699,6 @@
     "inscriptions": 4
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 4
-   },
-   {
     "canal": "Courriel",
     "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 4
@@ -4716,6 +4711,11 @@
    {
     "canal": "Courriel",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 4
    },
    {

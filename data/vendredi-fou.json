@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T13:13-05:00",
+ "releve": "2026-11-30T13:28-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -230,10 +230,10 @@
     },
     {
      "t": "2026-11-30T13:00-05:00",
-     "commandes": 1,
-     "ht": 370.0,
-     "ttc": 425.41,
-     "qte": 1
+     "commandes": 2,
+     "ht": 740.0,
+     "ttc": 850.82,
+     "qte": 2
     }
    ]
   },
@@ -556,16 +556,16 @@
    "ht": 5180.0
   },
   {
+   "titre": "Estimation et planification budgétaire",
+   "date": "2027-02-18",
+   "inscriptions": 11,
+   "ht": 4070.0
+  },
+  {
    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
    "date": "2027-02-10",
    "inscriptions": 10,
    "ht": 6625.0
-  },
-  {
-   "titre": "Estimation et planification budgétaire",
-   "date": "2027-02-18",
-   "inscriptions": 10,
-   "ht": 3700.0
   },
   {
    "titre": "Maintenance des bâtiments - exigences réglementaires",
