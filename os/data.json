@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19597,
-    "ouverture": 16.2,
+    "ouverture": 16.4,
     "clic": 1.0,
     "desabonnements": 34
    },
@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 27.2,
+    "ouverture": 27.3,
     "clic": 1.8,
     "desabonnements": 22
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.0,
+   "ouverture": 26.1,
    "clics": 2.7,
    "ctor": 10.2,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T14:28-05:00",
+  "releve": "2026-11-30T14:44-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19597,
-    "ouverture": 16.2,
+    "ouverture": 16.4,
     "clic": 1.0,
     "desabonnements": 34,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -434,7 +434,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 27.2,
+    "ouverture": 27.3,
     "clic": 1.8,
     "desabonnements": 22,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 14 h 28",
+  "releve": "30 nov. 2026, 14 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 238,
-     "ventes": 159452.5
+     "commandes": 242,
+     "ventes": 160932.5
     },
     "canaux": [
      {
@@ -2413,16 +2413,16 @@
       "ventes": 39175.0
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 48,
+      "ventes": 27520.0
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 35,
       "ventes": 26695.0
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 44,
-      "ventes": 26040.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 178,
-     "ventes": 115017.5
+     "commandes": 182,
+     "ventes": 116497.5
     },
     "canaux": [
      {
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 25,
-      "ventes": 14040.0
+      "commandes": 29,
+      "ventes": 15520.0
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 159,
-     "ventes": 104817.5
+     "commandes": 163,
+     "ventes": 106297.5
     },
     "canaux": [
      {
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 20,
-      "ventes": 13315.0
+      "commandes": 24,
+      "ventes": 14795.0
      },
      {
       "canal": "Sites référents",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T14:28-05:00",
+  "releve": "2026-11-30T14:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4022,9 +4022,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 38270.0,
-    "ttc": 44001.28,
-    "commandes": 59
+    "ht": 39750.0,
+    "ttc": 45702.92,
+    "commandes": 63
    }
   ],
   "produits": [
@@ -4034,11 +4034,11 @@
    },
    {
     "titre": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 18
+    "inscriptions": 19
    },
    {
     "titre": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 16
+    "inscriptions": 17
    },
    {
     "titre": "2027-01-20***Partie 9: les incontournables",
@@ -4061,6 +4061,10 @@
     "inscriptions": 13
    },
    {
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 12
+   },
+   {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 12
    },
@@ -4071,10 +4075,6 @@
    {
     "titre": "2026-11-20***Dommages structuraux",
     "inscriptions": 12
-   },
-   {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 11
    },
    {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
@@ -4257,6 +4257,10 @@
     "inscriptions": 3
    },
    {
+    "titre": "2027-05-05***Acoustique et insonorisation",
+    "inscriptions": 2
+   },
+   {
     "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
     "inscriptions": 2
    },
@@ -4313,10 +4317,6 @@
     "inscriptions": 1
    },
    {
-    "titre": "2027-05-05***Acoustique et insonorisation",
-    "inscriptions": 1
-   },
-   {
     "titre": "2026-11-25***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 1
    },
@@ -4327,11 +4327,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T14:28-05:00",
+  "releve": "2026-11-30T14:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 304,
-  "sansParcours": 12,
+  "commandes": 308,
+  "sansParcours": 14,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4371,9 +4371,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 83,
-    "inscriptions": 126,
-    "ht": 54025.0
+    "commandes": 87,
+    "inscriptions": 130,
+    "ht": 55505.0
    }
   ],
   "derniereVisite": [
@@ -4403,9 +4403,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 120,
-    "inscriptions": 191,
-    "ht": 82532.5
+    "commandes": 124,
+    "inscriptions": 195,
+    "ht": 84012.5
    }
   ],
   "parMois": [
@@ -4424,7 +4424,7 @@
     "canaux": {
      "Recherche Google (SEO)": 37,
      "Meta (pub)": 4,
-     "Direct / inconnu": 91,
+     "Direct / inconnu": 95,
      "Sites référents": 34,
      "Courriel": 72
     }
@@ -4574,13 +4574,18 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-02-18***Estimation et planification budgétaire",
+    "inscriptions": 9
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-06-07***Art de négocier - Niveau 1",
     "inscriptions": 8
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 8
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 7
    },
    {
     "canal": "Courriel",
@@ -4605,11 +4610,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
    {
@@ -4650,6 +4650,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 5
    },
    {
@@ -4720,11 +4725,6 @@
    {
     "canal": "Courriel",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 4
    },
    {
