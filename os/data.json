@@ -167,7 +167,7 @@
      "TOF Québec Advantage+",
      "BOF reciblage (visiteurs, paniers, acheteurs, liste courriel)"
     ],
-    "pubs": "Vidéos 4:5 et 9:16 Vendredi fou, bouton « Acheter »",
+    "pubs": "Vidéos 4:5 et 9:16 Vendredi fou, bouton « Acheter ». Résultats au 30 nov., 10 h (selon Meta) : 1 924 $ dépensés sur 2 500 $, 28 614 personnes rejointes, 507 visites, 160 ajouts au panier, 21 achats (18 089 $).",
     "utm": "utm_campaign=vendredi_fou_nov26",
     "calendrier": "Vendredi fou",
     "note": "Budget de 2 500 $ approuvé par Lita (27 nov.)."
@@ -1703,8 +1703,8 @@
   },
   "pubs": {
    "mode": "manuel",
-   "quand": "2026-11-27T17:30",
-   "source": "Meta Ads Manager"
+   "quand": "2026-11-30T10:05",
+   "source": "Meta Ads Manager · Google Ads · LinkedIn Campaign Manager"
   },
   "infolettres": {
    "mode": "auto",
@@ -1956,17 +1956,17 @@
   ]
  },
  "googleAds": {
-  "releve": "25 nov. 2026, 14 h",
-  "periode": "26 oct. au 24 nov. 2026 (30 jours)",
+  "releve": "30 nov. 2026, 10 h",
+  "periode": "31 oct. au 29 nov. 2026 (30 jours)",
   "source": "Google Ads, compte Contech Bâtiment (relevé dans l'interface)",
   "geree": "Hamak",
   "conversion": "Achat formation",
   "totaux": {
-   "impressions": 12445,
-   "clics": 721,
-   "cout": 1578.31,
-   "conversions": 15,
-   "valeur": 8370
+   "impressions": 22801,
+   "clics": 984,
+   "cout": 2038.8,
+   "conversions": 24,
+   "valeur": 12203.5
   },
   "campagnes": [
    {
@@ -1974,48 +1974,60 @@
     "code": "SPE_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Diffusion limitée (volume de recherche)",
-    "budget": "19 $/j (budget partagé de 38 $/j)",
-    "impressions": 1240,
-    "clics": 267,
-    "cout": 942.65,
-    "conversions": 4.67,
-    "valeur": 4501.67
+    "budget": "105 $/j en moyenne (budget partagé de 210 $/j)",
+    "impressions": 1483,
+    "clics": 272,
+    "cout": 1182.43,
+    "conversions": 8.17,
+    "valeur": 6301.67
    },
    {
     "nom": "Générique (formation bâtiment)",
     "code": "Generique_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Diffusion limitée (volume de recherche)",
-    "budget": "19 $/j (budget partagé de 38 $/j)",
-    "impressions": 918,
-    "clics": 110,
-    "cout": 374.85,
-    "conversions": 2.33,
-    "valeur": 1278.33
+    "budget": "105 $/j en moyenne (budget partagé de 210 $/j)",
+    "impressions": 1162,
+    "clics": 123,
+    "cout": 387.36,
+    "conversions": 1.33,
+    "valeur": 863.33
    },
    {
     "nom": "Marque (Contech Bâtiment)",
     "code": "Brand_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Éligible",
-    "budget": "6 $/j",
-    "impressions": 434,
-    "clics": 162,
-    "cout": 96.67,
-    "conversions": 8,
-    "valeur": 2590.0
+    "budget": "47 $/j",
+    "impressions": 486,
+    "clics": 182,
+    "cout": 112.03,
+    "conversions": 13.5,
+    "valeur": 5037.5
    },
    {
     "nom": "Display (bannières)",
     "code": "Display_NA_FR_DISP_LGEN_GG_CTX_HAMAK",
     "type": "Display",
     "statut": "Éligible · certaines annonces refusées",
-    "budget": "5 $/j",
-    "impressions": 9853,
-    "clics": 182,
-    "cout": 164.13,
+    "budget": "41 $/j",
+    "impressions": 14804,
+    "clics": 341,
+    "cout": 335.67,
     "conversions": 0,
     "valeur": 0
+   },
+   {
+    "nom": "Demand Gen (nouvelle)",
+    "code": "Demand-Gen_QC_FR_DGEN_LGEN_GG_CTX_HAMAK",
+    "type": "Demand Gen",
+    "statut": "Éligible (apprentissage)",
+    "budget": "7 $/j",
+    "impressions": 4866,
+    "clics": 66,
+    "cout": 21.3,
+    "conversions": 1,
+    "valeur": 1
    }
   ],
   "annonces": [
@@ -2284,9 +2296,9 @@
     "conversions": 0
    }
   ],
-  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte.",
+  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte. Mots-clés et termes de recherche : relevé du 25 nov.",
   "roi": {
-   "source": "Ventes : Shopify, rapport « Performance par canal marketing » (dernier clic non direct, canal Google Ads), ventes nettes avant taxes. Dépense : compte Google Ads. Marge : fichier Coûts et revenus 2026 (profit ÷ revenus des formations 2026).",
+   "source": "Ventes : Shopify, rapport « Performance par canal marketing » (dernier clic non direct, canal Google Ads), ventes nettes avant taxes. Dépense : compte Google Ads. Marge : fichier Coûts et revenus 2026 (profit ÷ revenus des formations 2026). Attention : une partie des clics Google arrive dans Shopify comme « Recherche naturelle », donc les ventes Google sont probablement sous-comptées.",
    "marge": 0.73,
    "fraisHamak": null,
    "periodes": [
@@ -2375,8 +2387,8 @@
     },
     {
      "quoi": "Écart Google vs ventes réelles",
-     "chiffre": "11 conversions vs 5 ventes",
-     "detail": "Google compte 2 fois plus d'achats que Shopify sur 30 jours (526 vs 37 depuis janvier) : les décisions doivent se prendre sur les ventes Shopify."
+     "chiffre": "à vérifier",
+     "detail": "Google compte plus d'achats que Shopify n'en attribue à Google. Mais Shopify ne reconnaît pas encore tous les clics Google (une partie tombe dans « Recherche naturelle ») : l'écart réel n'est pas connu tant que ce suivi n'est pas réglé."
     }
    ]
   }
