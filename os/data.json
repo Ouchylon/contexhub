@@ -2395,7 +2395,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 10 h 58",
+  "releve": "30 nov. 2026, 11 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2404,15 +2404,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 212,
-     "ventes": 143812.5
+     "commandes": 214,
+     "ventes": 144760.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 83,
-      "ventes": 55467.5
+      "commandes": 86,
+      "ventes": 57155.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2423,14 +2423,14 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 33,
-      "ventes": 25422.5
+      "commandes": 34,
+      "ventes": 25792.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 39,
-      "ventes": 22135.0
+      "commandes": 37,
+      "ventes": 21025.0
      },
      {
       "canal": "Pubs Meta",
@@ -2452,15 +2452,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 152,
-     "ventes": 99377.5
+     "commandes": 154,
+     "ventes": 100325.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 71,
-      "ventes": 48007.5
+      "commandes": 74,
+      "ventes": 49695.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2471,14 +2471,14 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 22,
-      "ventes": 14722.5
+      "commandes": 23,
+      "ventes": 15092.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 20,
-      "ventes": 10135.0
+      "commandes": 18,
+      "ventes": 9025.0
      },
      {
       "canal": "Pubs Meta",
@@ -2500,15 +2500,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 133,
-     "ventes": 89177.5
+     "commandes": 135,
+     "ventes": 90125.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 69,
-      "ventes": 45542.5
+      "commandes": 72,
+      "ventes": 47230.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2519,14 +2519,14 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 15,
-      "ventes": 10577.5
+      "commandes": 16,
+      "ventes": 10947.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 15,
-      "ventes": 9410.0
+      "commandes": 13,
+      "ventes": 8300.0
      },
      {
       "canal": "Pubs Meta",
@@ -2553,8 +2553,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 10,
-    "ventes": 7710.0
+    "commandes": 12,
+    "ventes": 8657.5
    },
    {
     "canal": "Infolettres",
@@ -2576,6 +2576,12 @@
    },
    {
     "canal": "Infolettres",
+    "campagne": "hebdo_17_11_26",
+    "commandes": 5,
+    "ventes": 2627.5
+   },
+   {
+    "canal": "Infolettres",
     "campagne": "hebdo_24_11_26",
     "commandes": 4,
     "ventes": 2427.5
@@ -2591,12 +2597,6 @@
     "campagne": "formation05112026",
     "commandes": 3,
     "ventes": 2175.0
-   },
-   {
-    "canal": "Infolettres",
-    "campagne": "hebdo_17_11_26",
-    "commandes": 4,
-    "ventes": 1887.5
    },
    {
     "canal": "Infolettres",
@@ -3754,7 +3754,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T10:58-05:00",
+  "releve": "2026-11-30T11:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4036,9 +4036,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 22422.5,
-    "ttc": 25780.47,
-    "commandes": 32
+    "ht": 23370.0,
+    "ttc": 26869.87,
+    "commandes": 34
    }
   ],
   "produits": [
@@ -4075,12 +4075,12 @@
     "inscriptions": 12
    },
    {
-    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "titre": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 11
    },
    {
-    "titre": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 10
+    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 11
    },
    {
     "titre": "2027-03-16***Inspection générale d’un immeuble",
@@ -4171,6 +4171,10 @@
     "inscriptions": 6
    },
    {
+    "titre": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 5
+   },
+   {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 5
    },
@@ -4200,10 +4204,6 @@
    },
    {
     "titre": "2027-04-20***Mieux gérer vos priorités",
-    "inscriptions": 4
-   },
-   {
-    "titre": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 4
    },
    {
@@ -4259,6 +4259,10 @@
     "inscriptions": 3
    },
    {
+    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
+    "inscriptions": 2
+   },
+   {
     "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 2
    },
@@ -4307,10 +4311,6 @@
     "inscriptions": 1
    },
    {
-    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
-    "inscriptions": 1
-   },
-   {
     "titre": "2027-06-11***Cuisines institutionnelles et commerciales – principes de conception",
     "inscriptions": 1
    },
@@ -4329,11 +4329,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T10:58-05:00",
+  "releve": "2026-11-30T11:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 279,
-  "sansParcours": 13,
+  "commandes": 281,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4343,9 +4343,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 94,
-    "inscriptions": 163,
-    "ht": 65172.5
+    "commandes": 95,
+    "inscriptions": 164,
+    "ht": 65542.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4373,9 +4373,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 75,
-    "inscriptions": 109,
-    "ht": 48432.5
+    "commandes": 76,
+    "inscriptions": 111,
+    "ht": 49010.0
    }
   ],
   "derniereVisite": [
@@ -4387,9 +4387,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 71,
-    "inscriptions": 114,
-    "ht": 44505.0
+    "commandes": 74,
+    "inscriptions": 119,
+    "ht": 46192.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4399,15 +4399,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 47,
-    "inscriptions": 74,
-    "ht": 35727.5
+    "commandes": 48,
+    "inscriptions": 75,
+    "ht": 36097.5
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 107,
-    "inscriptions": 165,
-    "ht": 73975.0
+    "commandes": 105,
+    "inscriptions": 162,
+    "ht": 72865.0
    }
   ],
   "parMois": [
@@ -4426,9 +4426,9 @@
     "canaux": {
      "Recherche Google (SEO)": 33,
      "Meta (pub)": 4,
-     "Direct / inconnu": 78,
-     "Sites référents": 32,
-     "Courriel": 65
+     "Direct / inconnu": 76,
+     "Sites référents": 33,
+     "Courriel": 68
     }
    }
   ],
@@ -4448,7 +4448,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 10
+    "commandes": 12
    },
    {
     "canal": "Sites référents",
@@ -4458,6 +4458,11 @@
    {
     "canal": "Courriel",
     "campagne": "hebdo_11_11_26",
+    "commandes": 4
+   },
+   {
+    "canal": "Courriel",
+    "campagne": "hebdo_17_11_26",
     "commandes": 4
    },
    {
@@ -4478,11 +4483,6 @@
    {
     "canal": "Courriel",
     "campagne": "hebdo_03_11_26",
-    "commandes": 3
-   },
-   {
-    "canal": "Courriel",
-    "campagne": "hebdo_17_11_26",
     "commandes": 3
    },
    {
@@ -4514,11 +4514,11 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 99
+    "commandes": 100
    },
    {
     "page": "/",
-    "commandes": 47
+    "commandes": 48
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
@@ -4580,23 +4580,18 @@
     "inscriptions": 7
    },
    {
+    "canal": "Courriel",
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 7
+   },
+   {
     "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 6
-   },
-   {
     "canal": "Courriel",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 6
    },
    {
@@ -4622,6 +4617,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-11-26***Acoustique et insonorisation",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 5
    },
    {
@@ -4701,6 +4701,11 @@
    },
    {
     "canal": "Courriel",
+    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Courriel",
     "formation": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 4
    },
@@ -4712,6 +4717,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Courriel",
+    "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 4
    },
    {
@@ -4742,16 +4752,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-11-24***Moisissures : contamination, investigation et réhabilitation",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Recherche Google (SEO)",
-    "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-11-09***Art de négocier - Niveau 1",
     "inscriptions": 3
    }
   ]

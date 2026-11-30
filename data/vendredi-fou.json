@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T10:58-05:00",
+ "releve": "2026-11-30T11:13-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -209,10 +209,17 @@
     },
     {
      "t": "2026-11-30T10:00-05:00",
-     "commandes": 15,
-     "ht": 10527.5,
-     "ttc": 12104.08,
-     "qte": 29
+     "commandes": 16,
+     "ht": 11105.0,
+     "ttc": 12768.07,
+     "qte": 31
+    },
+    {
+     "t": "2026-11-30T11:00-05:00",
+     "commandes": 1,
+     "ht": 370.0,
+     "ttc": 425.41,
+     "qte": 1
     }
    ]
   },
@@ -547,6 +554,12 @@
    "ht": 5962.5
   },
   {
+   "titre": "Estimation et planification budgétaire",
+   "date": "2027-02-18",
+   "inscriptions": 9,
+   "ht": 3330.0
+  },
+  {
    "titre": "Introduction à la structure de bâtiments",
    "date": "2027-02-02",
    "inscriptions": 9,
@@ -563,12 +576,6 @@
    "date": "2027-05-20",
    "inscriptions": 9,
    "ht": 1867.5
-  },
-  {
-   "titre": "Estimation et planification budgétaire",
-   "date": "2027-02-18",
-   "inscriptions": 8,
-   "ht": 2960.0
   },
   {
    "titre": "Inspection générale d’un immeuble",
