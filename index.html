@@ -637,7 +637,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
           (GA.analyse?'<div class="gan"><div><span class="k ok">Ce qui fonctionne</span>'+GA.analyse.fonctionne.map(function(x){return '<div class="gan-i"><b>'+esc(x.quoi)+'</b><em>'+esc(x.chiffre)+'</em><span>'+esc(x.detail)+'</span></div>';}).join('')+'</div>'+
           '<div><span class="k ko">À optimiser</span>'+GA.analyse.optimiser.map(function(x){return '<div class="gan-i"><b>'+esc(x.quoi)+'</b><em>'+esc(x.chiffre)+'</em><span>'+esc(x.detail)+'</span></div>';}).join('')+'</div></div><p class="gnote">'+esc(GA.analyse.note)+'</p>':'')+
           '<p class="gnote">'+esc(RO.source)+'</p></div>';}
-      html+='<details class="more"><summary>Voir le détail Google Ads (campagnes, annonces, mots-clés)</summary>';
+      html+='<details class="more" open><summary>Détail Google Ads : campagnes, annonces telles qu’affichées sur Google, mots-clés</summary>';
       html+='<div class="card pc-l"><table class="cr-t pc-f"><tr><th>Campagne</th><th>Type</th><th>Statut</th><th>Impr.</th><th>Clics</th><th>CTR</th><th>Coût</th><th>Conv.</th><th>Coût / conv.</th></tr>'+
         GA.campagnes.map(function(c){return '<tr><td><b>'+esc(c.nom)+'</b>'+(c.budget?'<br><small>'+esc(c.budget)+'</small>':'')+'</td><td>'+esc(c.type||'')+'</td><td>'+esc(c.statut||'')+'</td><td>'+int(c.impressions)+'</td><td>'+int(c.clics)+'</td><td>'+(c.impressions?(100*c.clics/c.impressions).toFixed(1).replace('.',',')+' %':'—')+'</td><td>'+money(c.cout)+'</td><td><b>'+(c.conversions==null?'—':String(c.conversions).replace('.',','))+'</b></td><td>'+(c.conversions?money(c.cout/c.conversions):'—')+'</td></tr>';}).join('')+'</table></div>';
       if(GA.annonces&&GA.annonces.length)html+='<div class="gad-g">'+GA.annonces.map(function(a){var u=(a.url||'').replace(/^https?:\/\//,'').replace(/\/$/,'');
@@ -677,7 +677,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     var gcard=function(x){
       var view;
       if(x.capture) view='<img src=\"'+esc(rp(x.capture))+'" alt="'+esc(x.nom)+'" loading="lazy">';
-      else if(x.apercu) view='<iframe src=\"'+esc(rp(x.apercu))+'" title="'+esc(x.nom)+'" loading="lazy"></iframe>';
+      else if(x.apercu) view='<iframe src=\"'+esc(rp(x.apercu))+'?v='+encodeURIComponent(D.updated||'')+'" title="'+esc(x.nom)+'" loading="lazy"></iframe>';
       else if(x.vignette) view='<img src=\"'+esc(rp(x.vignette))+'" alt="'+esc(x.nom)+'" loading="lazy"><p class="nlwait">Version complète affichée dès la prochaine synchronisation.</p>';
       else view='<p class="nlwait">Version complète affichée dès la prochaine synchronisation.</p>';
       var big=x.capture||x.apercu;
