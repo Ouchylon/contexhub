@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19597,
-    "ouverture": 17.6,
+    "ouverture": 17.9,
     "clic": 1.0,
     "desabonnements": 35
    },
@@ -397,7 +397,7 @@
    "livraison": 99.6,
    "ouverture": 26.5,
    "clics": 2.7,
-   "ctor": 10.2,
+   "ctor": 10.1,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T17:44-05:00",
+  "releve": "2026-11-30T18:14-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19597,
-    "ouverture": 17.6,
+    "ouverture": 17.9,
     "clic": 1.0,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 17 h 59",
+  "releve": "30 nov. 2026, 18 h 14",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,21 +2396,21 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 286,
-     "ventes": 190452.5
+     "commandes": 287,
+     "ventes": 190822.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 105,
-      "ventes": 68642.5
+      "commandes": 106,
+      "ventes": 68850.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 74,
-      "ventes": 50687.5
+      "commandes": 75,
+      "ventes": 51057.5
      },
      {
       "canal": "Sites référents",
@@ -2421,8 +2421,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 58,
-      "ventes": 31850.0
+      "commandes": 57,
+      "ventes": 31642.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,21 +2444,21 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 224,
-     "ventes": 145292.5
+     "commandes": 225,
+     "ventes": 145662.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 93,
-      "ventes": 61182.5
+      "commandes": 94,
+      "ventes": 61390.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 58,
-      "ventes": 37862.5
+      "commandes": 59,
+      "ventes": 38232.5
      },
      {
       "canal": "Sites référents",
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 19850.0
+      "commandes": 37,
+      "ventes": 19642.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,33 +2492,33 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 207,
-     "ventes": 135817.5
+     "commandes": 208,
+     "ventes": 136187.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 91,
-      "ventes": 58717.5
+      "commandes": 92,
+      "ventes": 58925.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 55,
-      "ventes": 36447.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 34,
-      "ventes": 19125.0
+      "commandes": 56,
+      "ventes": 36817.5
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 24,
       "ventes": 19062.5
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 33,
+      "ventes": 18917.5
      },
      {
       "canal": "Pubs Meta",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 23,
-    "ventes": 14797.5
+    "commandes": 24,
+    "ventes": 15005.0
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T17:59-05:00",
+  "releve": "2026-11-30T18:14-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 69270.0,
-    "ttc": 79643.95,
-    "commandes": 107
+    "ht": 69640.0,
+    "ttc": 80069.36,
+    "commandes": 108
    }
   ],
   "produits": [
@@ -4162,6 +4162,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2027-05-05***Acoustique et insonorisation",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 7
    },
@@ -4179,10 +4183,6 @@
    },
    {
     "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2027-05-05***Acoustique et insonorisation",
     "inscriptions": 6
    },
    {
@@ -4332,11 +4332,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T17:59-05:00",
+  "releve": "2026-11-30T18:14-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 352,
-  "sansParcours": 12,
+  "commandes": 353,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4346,15 +4346,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 116,
-    "inscriptions": 200,
-    "ht": 78140.0
+    "commandes": 117,
+    "inscriptions": 201,
+    "ht": 78347.5
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 98,
-    "inscriptions": 159,
-    "ht": 71097.5
+    "commandes": 99,
+    "inscriptions": 160,
+    "ht": 71467.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4376,9 +4376,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 103,
-    "inscriptions": 155,
-    "ht": 65267.5
+    "commandes": 102,
+    "inscriptions": 154,
+    "ht": 65060.0
    }
   ],
   "derniereVisite": [
@@ -4390,15 +4390,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 84,
-    "inscriptions": 134,
-    "ht": 51710.0
+    "commandes": 85,
+    "inscriptions": 135,
+    "ht": 51917.5
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 60,
-    "inscriptions": 102,
-    "ht": 44945.0
+    "commandes": 61,
+    "inscriptions": 103,
+    "ht": 45315.0
    },
    {
     "canal": "Sites référents",
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 149,
-    "inscriptions": 230,
-    "ht": 97475.0
+    "commandes": 148,
+    "inscriptions": 229,
+    "ht": 97267.5
    }
   ],
   "parMois": [
@@ -4427,11 +4427,11 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 45,
+     "Recherche Google (SEO)": 46,
      "Meta (pub)": 4,
-     "Direct / inconnu": 120,
+     "Direct / inconnu": 119,
      "Sites référents": 39,
-     "Courriel": 78
+     "Courriel": 79
     }
    }
   ],
@@ -4446,7 +4446,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 21
+    "commandes": 22
    },
    {
     "canal": "Courriel",
@@ -4517,7 +4517,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 124
+    "commandes": 125
    },
    {
     "page": "/",
@@ -4619,11 +4619,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
@@ -4660,6 +4655,11 @@
    {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
    },
    {
@@ -4753,8 +4753,8 @@
     "inscriptions": 4
    },
    {
-    "canal": "Courriel",
-    "formation": "2026-12-17***Mécanique des sols",
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-05***Acoustique et insonorisation",
     "inscriptions": 4
    }
   ]

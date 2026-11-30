@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T17:59-05:00",
+ "releve": "2026-11-30T18:14-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -262,6 +262,13 @@
      "ht": 5070.0,
      "ttc": 5829.27,
      "qte": 13
+    },
+    {
+     "t": "2026-11-30T18:00-05:00",
+     "commandes": 1,
+     "ht": 370.0,
+     "ttc": 425.41,
+     "qte": 1
     }
    ]
   },
