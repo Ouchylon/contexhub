@@ -295,9 +295,9 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19597,
-    "ouverture": 17.4,
+    "ouverture": 17.6,
     "clic": 1.0,
-    "desabonnements": 34
+    "desabonnements": 35
    },
    {
     "date": "2026-11-27",
@@ -305,7 +305,7 @@
     "envoyes": 19630,
     "ouverture": 27.4,
     "clic": 1.8,
-    "desabonnements": 22
+    "desabonnements": 23
    },
    {
     "date": "2026-11-26",
@@ -313,7 +313,7 @@
     "envoyes": 19651,
     "ouverture": 29.0,
     "clic": 4.1,
-    "desabonnements": 24
+    "desabonnements": 25
    },
    {
     "date": "2026-11-24",
@@ -321,7 +321,7 @@
     "envoyes": 19682,
     "ouverture": 31.8,
     "clic": 3.8,
-    "desabonnements": 20
+    "desabonnements": 21
    },
    {
     "date": "2026-11-19",
@@ -329,7 +329,7 @@
     "envoyes": 19730,
     "ouverture": 31.8,
     "clic": 4.0,
-    "desabonnements": 31
+    "desabonnements": 32
    },
    {
     "date": "2026-11-17",
@@ -337,7 +337,7 @@
     "envoyes": 19762,
     "ouverture": 33.3,
     "clic": 4.3,
-    "desabonnements": 30
+    "desabonnements": 31
    },
    {
     "date": "2026-11-11",
@@ -345,7 +345,7 @@
     "envoyes": 19707,
     "ouverture": 30.9,
     "clic": 1.7,
-    "desabonnements": 19
+    "desabonnements": 20
    },
    {
     "date": "2026-11-10",
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.4,
+   "ouverture": 26.5,
    "clics": 2.7,
    "ctor": 10.2,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T17:14-05:00",
+  "releve": "2026-11-30T17:44-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,9 +422,9 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19597,
-    "ouverture": 17.4,
+    "ouverture": 17.6,
     "clic": 1.0,
-    "desabonnements": 34,
+    "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
     "apercu": "nl/730130.html"
    },
@@ -436,7 +436,7 @@
     "envoyes": 19630,
     "ouverture": 27.4,
     "clic": 1.8,
-    "desabonnements": 22,
+    "desabonnements": 23,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
     "apercu": "nl/730129.html"
    },
@@ -448,7 +448,7 @@
     "envoyes": 19651,
     "ouverture": 29.0,
     "clic": 4.1,
-    "desabonnements": 24,
+    "desabonnements": 25,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
     "apercu": "nl/730131.html"
    },
@@ -460,7 +460,7 @@
     "envoyes": 19682,
     "ouverture": 31.8,
     "clic": 3.8,
-    "desabonnements": 20,
+    "desabonnements": 21,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
     "apercu": "nl/730128.html"
    },
@@ -472,7 +472,7 @@
     "envoyes": 19730,
     "ouverture": 31.8,
     "clic": 4.0,
-    "desabonnements": 31,
+    "desabonnements": 32,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2697/dQUiXW/hebdo19-entete-anim.gif",
     "apercu": "nl/730127.html"
    },
@@ -484,7 +484,7 @@
     "envoyes": 19762,
     "ouverture": 33.3,
     "clic": 4.3,
-    "desabonnements": 30,
+    "desabonnements": 31,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2665/IGwG33/lancement-hp2027-entete-v3.gif",
     "apercu": "nl/730126.html"
    },
@@ -496,7 +496,7 @@
     "envoyes": 19707,
     "ouverture": 30.9,
     "clic": 1.7,
-    "desabonnements": 19,
+    "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2645/cXejm5/hebdo11nov-entete-v2.gif",
     "apercu": "nl/730124.html"
    },
@@ -611,7 +611,7 @@
     "envoyes": 19809,
     "ouverture": 31.0,
     "clic": 1.5,
-    "desabonnements": 38,
+    "desabonnements": 39,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2543/3nvMo2/nl27oct-bandeau-art-de-negocier-niv1-9nov-suzanne.png",
     "apercu": "nl/730115.html"
    },
@@ -649,7 +649,7 @@
     "envoyes": 18978,
     "ouverture": 31.5,
     "clic": 1.1,
-    "desabonnements": 21,
+    "desabonnements": 22,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2532/Nj29J4/nl20oct-banniere-inspection-generale-5nov-v4.jpg",
     "apercu": "nl/730109.html"
    },
@@ -687,7 +687,7 @@
     "envoyes": 19058,
     "ouverture": 29.5,
     "clic": 1.2,
-    "desabonnements": 19,
+    "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2532/Nj29J4/nl20oct-banniere-inspection-generale-5nov-v4.jpg",
     "apercu": "nl/730107.html"
    },
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 17 h 29",
+  "releve": "30 nov. 2026, 17 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 283,
-     "ventes": 189135.0
+     "commandes": 284,
+     "ventes": 189875.0
     },
     "canaux": [
      {
@@ -2415,8 +2415,8 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 41,
-      "ventes": 33167.5
+      "commandes": 42,
+      "ventes": 33907.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 221,
-     "ventes": 143975.0
+     "commandes": 222,
+     "ventes": 144715.0
     },
     "canaux": [
      {
@@ -2463,8 +2463,8 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 30,
-      "ventes": 22467.5
+      "commandes": 31,
+      "ventes": 23207.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 204,
-     "ventes": 134500.0
+     "commandes": 205,
+     "ventes": 135240.0
     },
     "canaux": [
      {
@@ -2517,8 +2517,8 @@
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 23,
-      "ventes": 18322.5
+      "commandes": 24,
+      "ventes": 19062.5
      },
      {
       "canal": "Pubs Meta",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T17:29-05:00",
+  "releve": "2026-11-30T17:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 67952.5,
-    "ttc": 78129.14,
-    "commandes": 104
+    "ht": 68692.5,
+    "ttc": 78979.96,
+    "commandes": 105
    }
   ],
   "produits": [
@@ -4074,16 +4074,16 @@
     "inscriptions": 14
    },
    {
+    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 13
+   },
+   {
     "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 13
    },
    {
     "titre": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 13
-   },
-   {
-    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 12
    },
    {
     "titre": "2026-11-20***Dommages structuraux",
@@ -4142,6 +4142,10 @@
     "inscriptions": 9
    },
    {
+    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 8
    },
@@ -4159,10 +4163,6 @@
    },
    {
     "titre": "2027-01-19***Management humain dans la gestion de projet",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 7
    },
    {
@@ -4332,10 +4332,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T17:29-05:00",
+  "releve": "2026-11-30T17:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 349,
+  "commandes": 350,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4346,9 +4346,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 115,
-    "inscriptions": 198,
-    "ht": 77400.0
+    "commandes": 116,
+    "inscriptions": 200,
+    "ht": 78140.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4402,9 +4402,9 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 53,
-    "inscriptions": 89,
-    "ht": 41700.0
+    "commandes": 54,
+    "inscriptions": 91,
+    "ht": 42440.0
    },
    {
     "canal": "Direct / inconnu",
@@ -4430,13 +4430,13 @@
      "Recherche Google (SEO)": 44,
      "Meta (pub)": 4,
      "Direct / inconnu": 119,
-     "Sites référents": 38,
+     "Sites référents": 39,
      "Courriel": 78
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4517,7 +4517,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 122
+    "commandes": 123
    },
    {
     "page": "/",
