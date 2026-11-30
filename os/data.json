@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19597,
-    "ouverture": 16.6,
+    "ouverture": 16.7,
     "clic": 1.0,
     "desabonnements": 34
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T15:14-05:00",
+  "releve": "2026-11-30T15:44-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19597,
-    "ouverture": 16.6,
+    "ouverture": 16.7,
     "clic": 1.0,
     "desabonnements": 34,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 15 h 29",
+  "releve": "30 nov. 2026, 15 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 252,
-     "ventes": 165942.5
+     "commandes": 257,
+     "ventes": 169272.5
     },
     "canaux": [
      {
@@ -2409,14 +2409,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 60,
-      "ventes": 40277.5
+      "commandes": 64,
+      "ventes": 42497.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 52,
-      "ventes": 29370.0
+      "commandes": 53,
+      "ventes": 30480.0
      },
      {
       "canal": "Sites référents",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 191,
-     "ventes": 121507.5
+     "commandes": 196,
+     "ventes": 124837.5
     },
     "canaux": [
      {
@@ -2457,14 +2457,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 45,
-      "ventes": 28177.5
+      "commandes": 49,
+      "ventes": 30397.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 32,
-      "ventes": 17370.0
+      "commandes": 33,
+      "ventes": 18480.0
      },
      {
       "canal": "Sites référents",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 173,
-     "ventes": 111307.5
+     "commandes": 178,
+     "ventes": 114637.5
     },
     "canaux": [
      {
@@ -2505,14 +2505,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 41,
-      "ventes": 26037.5
+      "commandes": 45,
+      "ventes": 28257.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 28,
-      "ventes": 16645.0
+      "commandes": 29,
+      "ventes": 17755.0
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T15:29-05:00",
+  "releve": "2026-11-30T15:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 44760.0,
-    "ttc": 51463.21,
-    "commandes": 73
+    "ht": 48090.0,
+    "ttc": 55291.9,
+    "commandes": 78
    }
   ],
   "produits": [
@@ -4062,12 +4062,12 @@
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 13
    },
    {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 12
+    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "inscriptions": 13
    },
    {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
@@ -4086,6 +4086,10 @@
     "inscriptions": 11
    },
    {
+    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 10
+   },
+   {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 10
    },
@@ -4102,6 +4106,10 @@
     "inscriptions": 10
    },
    {
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 9
+   },
+   {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 9
    },
@@ -4111,10 +4119,6 @@
    },
    {
     "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "inscriptions": 9
-   },
-   {
-    "titre": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 9
    },
    {
@@ -4130,11 +4134,11 @@
     "inscriptions": 9
    },
    {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 8
    },
    {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 8
    },
    {
@@ -4150,12 +4154,12 @@
     "inscriptions": 7
    },
    {
-    "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "titre": "2027-02-12***Toitures : Matériaux et systèmes",
     "inscriptions": 7
    },
    {
-    "titre": "2027-02-12***Toitures : Matériaux et systèmes",
-    "inscriptions": 7
+    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "inscriptions": 6
    },
    {
     "titre": "2027-04-20***Mieux gérer vos priorités",
@@ -4174,7 +4178,11 @@
     "inscriptions": 6
    },
    {
-    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
+    "inscriptions": 5
+   },
+   {
+    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
     "inscriptions": 5
    },
    {
@@ -4206,11 +4214,11 @@
     "inscriptions": 5
    },
    {
-    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
+    "titre": "2027-05-05***Acoustique et insonorisation",
     "inscriptions": 4
    },
    {
-    "titre": "2027-06-03***Mise aux normes des bâtiments existants",
+    "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 4
    },
    {
@@ -4246,15 +4254,7 @@
     "inscriptions": 4
    },
    {
-    "titre": "2027-05-05***Acoustique et insonorisation",
-    "inscriptions": 3
-   },
-   {
     "titre": "2027-04-02***La force du travail collaboratif",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 3
    },
    {
@@ -4332,10 +4332,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T15:29-05:00",
+  "releve": "2026-11-30T15:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 318,
+  "commandes": 323,
   "sansParcours": 13,
   "premiereVisite": [
    {
@@ -4346,15 +4346,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 106,
-    "inscriptions": 182,
-    "ht": 71675.0
+    "commandes": 107,
+    "inscriptions": 183,
+    "ht": 72045.0
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 85,
-    "inscriptions": 130,
-    "ht": 61057.5
+    "commandes": 88,
+    "inscriptions": 135,
+    "ht": 62907.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4376,9 +4376,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 140,
-    "ht": 59035.0
+    "commandes": 95,
+    "inscriptions": 143,
+    "ht": 60145.0
    }
   ],
   "derniereVisite": [
@@ -4396,9 +4396,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 53,
-    "inscriptions": 81,
-    "ht": 37857.5
+    "commandes": 54,
+    "inscriptions": 82,
+    "ht": 38227.5
    },
    {
     "canal": "Sites référents",
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 130,
-    "inscriptions": 203,
-    "ht": 86972.5
+    "commandes": 134,
+    "inscriptions": 211,
+    "ht": 89932.5
    }
   ],
   "parMois": [
@@ -4427,16 +4427,16 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 38,
+     "Recherche Google (SEO)": 39,
      "Meta (pub)": 4,
-     "Direct / inconnu": 101,
+     "Direct / inconnu": 105,
      "Sites référents": 36,
      "Courriel": 73
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4517,11 +4517,11 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 112
+    "commandes": 113
    },
    {
     "page": "/",
-    "commandes": 50
+    "commandes": 51
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
@@ -4584,13 +4584,13 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-06-07***Art de négocier - Niveau 1",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 8
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 7
+    "formation": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 8
    },
    {
     "canal": "Courriel",
@@ -4628,6 +4628,11 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 6
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 6
@@ -4660,16 +4665,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-11-26***Acoustique et insonorisation",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 5
    },
    {
@@ -4723,6 +4718,16 @@
     "inscriptions": 4
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
+    "inscriptions": 4
+   },
+   {
     "canal": "Courriel",
     "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 4
@@ -4748,13 +4753,8 @@
     "inscriptions": 4
    },
    {
-    "canal": "Recherche Google (SEO)",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 4
-   },
-   {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-04***Devis sur plan",
+    "formation": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 4
    }
   ]
