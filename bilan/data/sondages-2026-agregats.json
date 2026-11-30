@@ -1,0 +1,1720 @@
+{
+ "releve": "2026-11-30",
+ "source": "Google Forms, réponses téléchargées le 30 nov. 2026 (totaux seulement)",
+ "forms": {
+  "conf": {
+   "n": 226,
+   "q": {
+    "1": {
+     "t": "Quelle conférence venez-vous de voir?",
+     "type": "s",
+     "n": 226,
+     "c": [
+      [
+       "Montréal 2035 : quels seront les prochains pôles de développement de la métropole?",
+       19
+      ],
+      [
+       "Gestion immobilière : l'implantation des bonnes pratiques en gestion de projets et les défis d’implantation",
+       18
+      ],
+      [
+       "Vers un nouveau modèle d’inspection et de surveillance au Québec",
+       17
+      ],
+      [
+       "Quand l'IA sait créer, quelle est la valeur du concepteur?",
+       11
+      ],
+      [
+       "Fair-play : et si la méfiance était le vrai risque ?",
+       10
+      ],
+      [
+       "Briser le cycle de la vétusté : le vrai coût de vos actifs, de la conception à la fin de vie",
+       10
+      ],
+      [
+       "Conformité au Code du bâtiment : laissez Revit faire le travail grâce à Codex BIM",
+       10
+      ],
+      [
+       "Bâtiments multirésidentiels préfabriqués en bois : approches de conception optimisées pour une construction plus efficace",
+       10
+      ],
+      [
+       "Les leaders de la construction 2026",
+       10
+      ],
+      [
+       "Rapid Bloc – Une solution béton",
+       9
+      ],
+      [
+       "Comment bien évaluer l’impact environnemental d’un mur extérieur?",
+       9
+      ],
+      [
+       "Résilience climatique des bâtiments : mobiliser les acteurs, accélérer l’action",
+       8
+      ],
+      [
+       "Mise en service enveloppe du bâtiment (BECx) - Au-delà des mots : faire performer l’enveloppe du bâtiment",
+       8
+      ],
+      [
+       "Fabrication St-Laurent : l'expertise derrière les projets qui se démarquent",
+       7
+      ],
+      [
+       "Salles de bain sans seuil – conception accessible pour l’environnement bâti",
+       7
+      ],
+      [
+       "Conception d’un parement en maçonnerie : exigences et détails clés pour la durabilité",
+       7
+      ],
+      [
+       "Quelle toiture pour le bâtiment de demain ?",
+       6
+      ],
+      [
+       "La toiture monocouche TPO : évolution, choix et mise en œuvre",
+       6
+      ],
+      [
+       "Les solutions Sika pour l'enveloppe du bâtiment",
+       6
+      ],
+      [
+       "L’IA au cœur de vos outils : transformez votre quotidien avec Revit et Bluebeam Revu Max",
+       6
+      ],
+      [
+       "La technologie et l’IA au service d’une toiture durable",
+       5
+      ],
+      [
+       "Construire plus haut en bois massif : pari technique ou décision d’affaires?",
+       5
+      ],
+      [
+       "Systèmes monolithiques : pour un changement durable",
+       3
+      ],
+      [
+       "NorSeam® : Parlons toit",
+       3
+      ],
+      [
+       "De l’existant à la conception : les livrables de numérisation 3D pour les architectes",
+       2
+      ],
+      [
+       "Au-delà du Code : comment les simulations numériques avancées optimisent la performance thermique et structurale des enveloppes de bâtiment",
+       2
+      ],
+      [
+       "Valorisation des sols et des matériaux existants",
+       2
+      ],
+      [
+       "Décarboner le bâti existant : la rénovation profonde de la Ken Soble Tower",
+       2
+      ],
+      [
+       "Le confort acoustique : principes essentiels pour Architectes et Designers",
+       2
+      ],
+      [
+       "De l’innovation concrète dans la construction",
+       2
+      ],
+      [
+       "Mieux construire",
+       2
+      ],
+      [
+       "Zilux - De l'ombre à la lumière",
+       2
+      ]
+     ]
+    },
+    "2": {
+     "t": "Dans l’ensemble, avez-vous apprécié cette conférence?",
+     "type": "s",
+     "n": 226,
+     "c": [
+      [
+       "5",
+       115
+      ],
+      [
+       "4",
+       69
+      ],
+      [
+       "3",
+       29
+      ],
+      [
+       "2",
+       10
+      ],
+      [
+       "1",
+       3
+      ]
+     ]
+    },
+    "3": {
+     "t": "Le contenu est-il utile pour votre pratique?",
+     "type": "s",
+     "n": 226,
+     "c": [
+      [
+       "5",
+       94
+      ],
+      [
+       "4",
+       73
+      ],
+      [
+       "3",
+       38
+      ],
+      [
+       "2",
+       16
+      ],
+      [
+       "1",
+       5
+      ]
+     ]
+    }
+   }
+  },
+  "expMTL": {
+   "n": 39,
+   "q": {
+    "5": {
+     "t": "Votre satisfaction générale de l'expo / Your satisfaction of the show",
+     "type": "s",
+     "n": 39,
+     "c": [
+      [
+       "5",
+       18
+      ],
+      [
+       "4",
+       17
+      ],
+      [
+       "3",
+       3
+      ],
+      [
+       "2",
+       1
+      ]
+     ]
+    },
+    "6": {
+     "t": "Votre satisfaction dans l'accompagnement reçu avant la réservation de votre kiosque (clarté des informations, conseils, disponibilité) / Your satisfaction with the support you received before booking your booth (clarity of information, advice, availability)",
+     "type": "s",
+     "n": 39,
+     "c": [
+      [
+       "5",
+       24
+      ],
+      [
+       "4",
+       11
+      ],
+      [
+       "3",
+       4
+      ]
+     ]
+    },
+    "7": {
+     "t": "Votre satisfaction de la logistique, le service et l'organisation avant et pendant le salon / Your satisfaction of the logistics, the service and the organization before and during the fair",
+     "type": "s",
+     "n": 39,
+     "c": [
+      [
+       "4",
+       18
+      ],
+      [
+       "5",
+       18
+      ],
+      [
+       "1",
+       1
+      ],
+      [
+       "2",
+       1
+      ],
+      [
+       "3",
+       1
+      ]
+     ]
+    },
+    "8": {
+     "t": "Votre satisfaction des services offerts sur place (restauration, toilettes, Wi-Fi, électricité) / Your satisfaction of on-site services (catering, washrooms, Wi-Fi, electricity)",
+     "type": "s",
+     "n": 39,
+     "c": [
+      [
+       "5",
+       21
+      ],
+      [
+       "4",
+       13
+      ],
+      [
+       "3",
+       5
+      ]
+     ]
+    },
+    "9": {
+     "t": "Avez-vous utilisé l'application EventMaker? / Have you used the EventMaker application?",
+     "type": "s",
+     "n": 39,
+     "c": [
+      [
+       "Oui / Yes",
+       32
+      ],
+      [
+       "Non / No",
+       7
+      ]
+     ]
+    }
+   }
+  },
+  "expQC": {
+   "n": 7,
+   "q": {
+    "5": {
+     "t": "Votre satisfaction générale de l'expo / Your satisfaction of the show",
+     "type": "s",
+     "n": 7,
+     "c": [
+      [
+       "4",
+       3
+      ],
+      [
+       "5",
+       3
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "6": {
+     "t": "Votre satisfaction dans l'accompagnement reçu avant la réservation de votre kiosque (clarté des informations, conseils, disponibilité) / Your satisfaction with the support you received before booking your booth (clarity of information, advice, availability)",
+     "type": "s",
+     "n": 7,
+     "c": [
+      [
+       "4",
+       4
+      ],
+      [
+       "5",
+       3
+      ]
+     ]
+    },
+    "7": {
+     "t": "Votre satisfaction de la logistique, le service et l'organisation avant et pendant le salon / Your satisfaction of the logistics, the service and the organization before and during the fair",
+     "type": "s",
+     "n": 7,
+     "c": [
+      [
+       "5",
+       4
+      ],
+      [
+       "4",
+       3
+      ]
+     ]
+    },
+    "8": {
+     "t": "Votre satisfaction des services offerts sur place (restauration, toilettes, Wi-Fi, électricité) / Your satisfaction of on-site services (catering, washrooms, Wi-Fi, electricity)",
+     "type": "s",
+     "n": 7,
+     "c": [
+      [
+       "4",
+       3
+      ],
+      [
+       "5",
+       3
+      ],
+      [
+       "3",
+       1
+      ]
+     ]
+    },
+    "9": {
+     "t": "Avez-vous utilisé l'application EventMaker? / Have you used the EventMaker application?",
+     "type": "s",
+     "n": 7,
+     "c": [
+      [
+       "Non / No",
+       5
+      ],
+      [
+       "Oui / Yes",
+       2
+      ]
+     ]
+    }
+   }
+  },
+  "visMTL": {
+   "n": 201,
+   "q": {
+    "2": {
+     "t": "Quel est votre titre professionnel",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Autre",
+       51
+      ],
+      [
+       "Architecte",
+       45
+      ],
+      [
+       "Ingénieur",
+       25
+      ],
+      [
+       "Technologue",
+       24
+      ],
+      [
+       "Entrepreneur général",
+       17
+      ],
+      [
+       "Entrepreneur spécialisé",
+       12
+      ],
+      [
+       "Gestionnaire immobilier – secteur public",
+       9
+      ],
+      [
+       "Designer",
+       8
+      ],
+      [
+       "Chef de service / chargé de projet",
+       6
+      ],
+      [
+       "Gestionnaire immobilier – secteur privé",
+       4
+      ]
+     ]
+    },
+    "3": {
+     "t": "Dans quelle catégorie appartenez-vous?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Bureau des professionnels",
+       86
+      ],
+      [
+       "Gestionnaires de bâtiments",
+       41
+      ],
+      [
+       "Entrepreneurs",
+       35
+      ],
+      [
+       "Services à l'industrie",
+       27
+      ],
+      [
+       "Enseignement",
+       12
+      ]
+     ]
+    },
+    "4": {
+     "t": "Est-ce que c'était votre première visite à l'Expo Contech Bâtiment Montréal",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Non",
+       118
+      ],
+      [
+       "Oui",
+       83
+      ]
+     ]
+    },
+    "5": {
+     "t": "Quel est votre niveau de satisfaction global par rapport à l’événement cette année?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Satisfait",
+       116
+      ],
+      [
+       "Très satisfait",
+       76
+      ],
+      [
+       "Peu satisfait",
+       8
+      ],
+      [
+       "Pas du tout satisfait",
+       1
+      ]
+     ]
+    },
+    "7": {
+     "t": "De façon plus spécifique, comment avez-vous entendu parler de l'Expo Contech Bâtiment?",
+     "type": "m",
+     "n": 201,
+     "c": [
+      [
+       "Par des infolettres",
+       78
+      ],
+      [
+       "Par les réseaux sociaux",
+       48
+      ],
+      [
+       "Par le bouche-à-oreille (collègues, amis)",
+       39
+      ],
+      [
+       "Contenu partenaires/commanditaires",
+       7
+      ],
+      [
+       "Par votre ordre professionnel",
+       4
+      ],
+      [
+       "Autre (réponses libres)",
+       25
+      ]
+     ]
+    },
+    "8": {
+     "t": "Avez-vous téléchargé l’application Eventmaker KeepTrack?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Non",
+       132
+      ],
+      [
+       "Oui",
+       69
+      ]
+     ]
+    },
+    "9": {
+     "t": "Avez-vous trouvé que l’application était une valeur ajoutée?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Non",
+       131
+      ],
+      [
+       "Oui",
+       70
+      ]
+     ]
+    },
+    "10": {
+     "t": "Vous avez utilisé l’application pour (cochez tout ce qui s’applique) :",
+     "type": "m",
+     "n": 201,
+     "c": [
+      [
+       "Aucune de ces réponses",
+       105
+      ],
+      [
+       "Je ne savais pas qu’il y avait une application",
+       45
+      ],
+      [
+       "Bâtir mon horaire de la journée",
+       28
+      ],
+      [
+       "Créer une liste de contacts",
+       10
+      ],
+      [
+       "Bâtir mon horaire de la journée;Créer une liste de contacts",
+       7
+      ],
+      [
+       "Je ne savais pas qu’il y avait une application;Aucune de ces réponses",
+       5
+      ],
+      [
+       "Autre (réponses libres)",
+       1
+      ]
+     ]
+    },
+    "11": {
+     "t": "Pour quelle(s) raison(s) avez-vous participé à l'Expo Contech?",
+     "type": "m",
+     "n": 201,
+     "c": [
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Assister à des conférences",
+       15
+      ],
+      [
+       "Pour découvrir de nouveaux produits",
+       10
+      ],
+      [
+       "Faire des rencontres d'affaires",
+       10
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       9
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires",
+       8
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Assister à des conférences",
+       8
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit",
+       8
+      ],
+      [
+       "S'informer sur les tendances de l'industrie",
+       7
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences;Assister à des démos techniques",
+       7
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie",
+       6
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       5
+      ],
+      [
+       "Parfaire vos connaissances sur un produit",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;Assister à des conférences",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Assister à des conférences",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       4
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Assister à des conférences;Assister à des démos techniques",
+       4
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Revoir vos collègues;Assister à des conférences",
+       4
+      ],
+      [
+       "S'informer sur les tendances de l'industrie;Assister à des conférences",
+       4
+      ],
+      [
+       "Assister à des conférences",
+       4
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences;Assister à des démos techniques",
+       4
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Revoir vos collègues",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Parfaire vos connaissances sur un produit",
+       3
+      ],
+      [
+       "S'informer sur les tendances de l'industrie;Revoir vos collègues;Assister à des conférences",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;Parfaire vos connaissances sur un produit",
+       3
+      ],
+      [
+       "Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie",
+       2
+      ],
+      [
+       "S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Assister à des conférences;Assister à des démos techniques",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Parfaire vos connaissances sur un produit;Assister à des conférences;Assister à des démos techniques",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Revoir vos collègues;Assister à des conférences;Assister à des démos techniques",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Revoir vos collègues",
+       2
+      ],
+      [
+       "Faire des rencontres d'affaires;Assister à des conférences;Assister à des démos techniques",
+       2
+      ],
+      [
+       "Autre (réponses libres)",
+       32
+      ]
+     ]
+    },
+    "13": {
+     "t": "Est-ce que la visite des kiosques de l’exposition vous a permis de (cocher tout ce qui s’applique) :",
+     "type": "m",
+     "n": 201,
+     "c": [
+      [
+       "Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       27
+      ],
+      [
+       "Découvrir de nouveaux produits ou services",
+       21
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       17
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       16
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Consulter et discuter avec les exposants",
+       14
+      ],
+      [
+       "Établir des nouvelles relations d’affaires",
+       11
+      ],
+      [
+       "Consulter et discuter avec les exposants",
+       10
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Consulter et discuter avec les exposants",
+       10
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services",
+       10
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       9
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Consulter et discuter avec les exposants",
+       8
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Consulter et discuter avec les exposants",
+       7
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit",
+       6
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Consulter et discuter avec les exposants",
+       6
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit",
+       5
+      ],
+      [
+       "Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       5
+      ],
+      [
+       "Parfaire vos connaissances sur un produit",
+       4
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Parfaire vos connaissances sur un produit",
+       3
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie",
+       3
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Parfaire vos connaissances sur un produit",
+       2
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Revoir des collègues de l’industrie",
+       2
+      ],
+      [
+       "Autre (réponses libres)",
+       5
+      ]
+     ]
+    },
+    "14": {
+     "t": "Comment évalueriez-vous la diversité et la qualité des exposants ?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "4",
+       89
+      ],
+      [
+       "5",
+       72
+      ],
+      [
+       "3",
+       33
+      ],
+      [
+       "2",
+       5
+      ],
+      [
+       "1",
+       2
+      ]
+     ]
+    },
+    "18": {
+     "t": "Pensez-vous participer l'an prochain à l'Expo Contech de Montréal?",
+     "type": "s",
+     "n": 201,
+     "c": [
+      [
+       "Oui",
+       154
+      ],
+      [
+       "Je ne sais pas",
+       43
+      ],
+      [
+       "Non",
+       4
+      ]
+     ]
+    }
+   }
+  },
+  "visQC": {
+   "n": 75,
+   "q": {
+    "2": {
+     "t": "Quel est votre titre professionnel",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Architecte",
+       21
+      ],
+      [
+       "Autre",
+       13
+      ],
+      [
+       "Ingénieur",
+       13
+      ],
+      [
+       "Technologue",
+       10
+      ],
+      [
+       "Gestionnaire immobilier – secteur public",
+       6
+      ],
+      [
+       "Entrepreneur général",
+       4
+      ],
+      [
+       "Chef de service / chargé de projet",
+       4
+      ],
+      [
+       "Designer",
+       3
+      ],
+      [
+       "Entrepreneur spécialisé",
+       1
+      ]
+     ]
+    },
+    "3": {
+     "t": "Dans quelle catégorie appartenez-vous?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Gestionnaires de bâtiments",
+       30
+      ],
+      [
+       "Bureau des professionnels",
+       24
+      ],
+      [
+       "Services à l'industrie",
+       10
+      ],
+      [
+       "Entrepreneurs",
+       8
+      ],
+      [
+       "Enseignement",
+       3
+      ]
+     ]
+    },
+    "4": {
+     "t": "Est-ce que c'était votre première visite à l'Expo Contech Bâtiment Québec",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Non",
+       57
+      ],
+      [
+       "Oui",
+       18
+      ]
+     ]
+    },
+    "5": {
+     "t": "Quel est votre niveau de satisfaction global par rapport à l’événement cette année?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Satisfait",
+       40
+      ],
+      [
+       "Très satisfait",
+       30
+      ],
+      [
+       "Peu satisfait",
+       4
+      ],
+      [
+       "Pas du tout satisfait",
+       1
+      ]
+     ]
+    },
+    "7": {
+     "t": "De façon plus spécifique, comment avez-vous entendu parler de l'Expo Contech Bâtiment?",
+     "type": "m",
+     "n": 75,
+     "c": [
+      [
+       "Par des infolettres",
+       40
+      ],
+      [
+       "Par le bouche-à-oreille (collègues, amis)",
+       12
+      ],
+      [
+       "Par les réseaux sociaux",
+       10
+      ],
+      [
+       "Contenu partenaires/commanditaires",
+       4
+      ],
+      [
+       "Par votre ordre professionnel",
+       3
+      ],
+      [
+       "Autre (réponses libres)",
+       6
+      ]
+     ]
+    },
+    "8": {
+     "t": "Avez-vous téléchargé l’application Eventmaker KeepTrack?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Non",
+       54
+      ],
+      [
+       "Oui",
+       21
+      ]
+     ]
+    },
+    "9": {
+     "t": "Avez-vous trouvé que l’application était une valeur ajoutée?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Non",
+       53
+      ],
+      [
+       "Oui",
+       22
+      ]
+     ]
+    },
+    "10": {
+     "t": "Vous avez utilisé l’application pour (cochez tout ce qui s’applique) :",
+     "type": "m",
+     "n": 75,
+     "c": [
+      [
+       "Aucune de ces réponses",
+       39
+      ],
+      [
+       "Je ne savais pas qu’il y avait une application",
+       17
+      ],
+      [
+       "Bâtir mon horaire de la journée",
+       13
+      ],
+      [
+       "Bâtir mon horaire de la journée;Créer une liste de contacts",
+       3
+      ],
+      [
+       "Créer une liste de contacts",
+       3
+      ]
+     ]
+    },
+    "11": {
+     "t": "Pour quelle(s) raison(s) avez-vous participé à l'Expo Contech?",
+     "type": "m",
+     "n": 75,
+     "c": [
+      [
+       "Assister à des conférences",
+       7
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Assister à des conférences",
+       6
+      ],
+      [
+       "S'informer sur les tendances de l'industrie;Assister à des conférences",
+       6
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Assister à des conférences",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Assister à des conférences",
+       5
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       4
+      ],
+      [
+       "Pour découvrir de nouveaux produits;S'informer sur les tendances de l'industrie;Assister à des conférences;Assister à des démos techniques",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Revoir vos collègues;Assister à des conférences;Assister à des démos techniques",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;Assister à des conférences",
+       3
+      ],
+      [
+       "Faire des rencontres d'affaires",
+       3
+      ],
+      [
+       "Pour découvrir de nouveaux produits",
+       2
+      ],
+      [
+       "S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;Revoir vos collègues;Assister à des conférences",
+       2
+      ],
+      [
+       "Faire des rencontres d'affaires;Assister à des conférences",
+       2
+      ],
+      [
+       "Pour découvrir de nouveaux produits;Faire des rencontres d'affaires;S'informer sur les tendances de l'industrie;Parfaire vos connaissances sur un produit;Assister à des conférences",
+       2
+      ],
+      [
+       "Autre (réponses libres)",
+       20
+      ]
+     ]
+    },
+    "13": {
+     "t": "Est-ce que la visite des kiosques de l’exposition vous a permis de (cocher tout ce qui s’applique) :",
+     "type": "m",
+     "n": 75,
+     "c": [
+      [
+       "Découvrir de nouveaux produits ou services;Consulter et discuter avec les exposants",
+       10
+      ],
+      [
+       "Découvrir de nouveaux produits ou services",
+       9
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       8
+      ],
+      [
+       "Consulter et discuter avec les exposants",
+       6
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       5
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services",
+       5
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       4
+      ],
+      [
+       "Établir des nouvelles relations d’affaires",
+       3
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie",
+       3
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Revoir des collègues de l’industrie;Consulter et discuter avec les exposants",
+       2
+      ],
+      [
+       "Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit",
+       2
+      ],
+      [
+       "Revoir des collègues de l’industrie",
+       2
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       2
+      ],
+      [
+       "Parfaire vos connaissances sur un produit;Consulter et discuter avec les exposants",
+       2
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Découvrir de nouveaux produits ou services;Consulter et discuter avec les exposants",
+       2
+      ],
+      [
+       "Établir des nouvelles relations d’affaires;Consulter et discuter avec les exposants",
+       2
+      ],
+      [
+       "Autre (réponses libres)",
+       8
+      ]
+     ]
+    },
+    "14": {
+     "t": "Comment évalueriez-vous la diversité et la qualité des exposants ?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "4",
+       36
+      ],
+      [
+       "5",
+       19
+      ],
+      [
+       "3",
+       17
+      ],
+      [
+       "2",
+       2
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "16": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Québec 2035 : quels seront les prochains pôles de développement de la Capitale ?]",
+     "type": "s",
+     "n": 40,
+     "c": [
+      [
+       "5",
+       16
+      ],
+      [
+       "3",
+       11
+      ],
+      [
+       "4",
+       9
+      ],
+      [
+       "2",
+       4
+      ]
+     ]
+    },
+    "17": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Décarboner le bâti existant : la rénovation profonde de la Ken Soble Tower]",
+     "type": "s",
+     "n": 22,
+     "c": [
+      [
+       "5",
+       12
+      ],
+      [
+       "4",
+       7
+      ],
+      [
+       "3",
+       2
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "18": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Le confort acoustique : principes essentiels pour Architectes et Designers]",
+     "type": "s",
+     "n": 20,
+     "c": [
+      [
+       "3",
+       10
+      ],
+      [
+       "4",
+       5
+      ],
+      [
+       "2",
+       2
+      ],
+      [
+       "5",
+       2
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "19": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Bâtiments multirésidentiels préfabriqués en bois : approches de conception optimisées pour une construction plus efficace]",
+     "type": "s",
+     "n": 25,
+     "c": [
+      [
+       "4",
+       9
+      ],
+      [
+       "5",
+       6
+      ],
+      [
+       "3",
+       5
+      ],
+      [
+       "2",
+       3
+      ],
+      [
+       "1",
+       2
+      ]
+     ]
+    },
+    "20": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Résilience climatique : concevoir les bâtiments de demain]",
+     "type": "s",
+     "n": 25,
+     "c": [
+      [
+       "4",
+       10
+      ],
+      [
+       "5",
+       10
+      ],
+      [
+       "3",
+       4
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "21": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Rapid Bloc – Une solution béton]",
+     "type": "s",
+     "n": 8,
+     "c": [
+      [
+       "5",
+       5
+      ],
+      [
+       "3",
+       2
+      ],
+      [
+       "4",
+       1
+      ]
+     ]
+    },
+    "22": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Salles de bain sans seuil – conception accessible pour l’environnement bâti]",
+     "type": "s",
+     "n": 25,
+     "c": [
+      [
+       "4",
+       10
+      ],
+      [
+       "5",
+       10
+      ],
+      [
+       "3",
+       3
+      ],
+      [
+       "1",
+       2
+      ]
+     ]
+    },
+    "23": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Fabrication St-Laurent : l'expertise derrière les projets qui se démarquent]",
+     "type": "s",
+     "n": 9,
+     "c": [
+      [
+       "4",
+       5
+      ],
+      [
+       "3",
+       2
+      ],
+      [
+       "5",
+       2
+      ]
+     ]
+    },
+    "24": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Mise en service enveloppe du bâtiment (BECx) - Au-delà des mots : faire performer l’enveloppe du bâtiment]",
+     "type": "s",
+     "n": 21,
+     "c": [
+      [
+       "5",
+       10
+      ],
+      [
+       "4",
+       8
+      ],
+      [
+       "3",
+       2
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "25": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [La toiture monocouche TPO : évolution, choix et mise en œuvre]",
+     "type": "s",
+     "n": 8,
+     "c": [
+      [
+       "4",
+       3
+      ],
+      [
+       "3",
+       2
+      ],
+      [
+       "1",
+       1
+      ],
+      [
+       "2",
+       1
+      ],
+      [
+       "5",
+       1
+      ]
+     ]
+    },
+    "26": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Vers un nouveau modèle d’inspection et de surveillance au Québec]",
+     "type": "s",
+     "n": 36,
+     "c": [
+      [
+       "3",
+       13
+      ],
+      [
+       "4",
+       13
+      ],
+      [
+       "5",
+       7
+      ],
+      [
+       "1",
+       2
+      ],
+      [
+       "2",
+       1
+      ]
+     ]
+    },
+    "27": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Quelle toiture pour le bâtiment de demain ?]",
+     "type": "s",
+     "n": 9,
+     "c": [
+      [
+       "3",
+       3
+      ],
+      [
+       "4",
+       3
+      ],
+      [
+       "1",
+       1
+      ],
+      [
+       "2",
+       1
+      ],
+      [
+       "5",
+       1
+      ]
+     ]
+    },
+    "28": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Les pieux vissés… mille et une applications]",
+     "type": "s",
+     "n": 12,
+     "c": [
+      [
+       "4",
+       5
+      ],
+      [
+       "5",
+       5
+      ],
+      [
+       "3",
+       2
+      ]
+     ]
+    },
+    "29": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Vos questions techniques les plus fréquentes : l’APCHQ y répond]",
+     "type": "s",
+     "n": 28,
+     "c": [
+      [
+       "4",
+       14
+      ],
+      [
+       "5",
+       12
+      ],
+      [
+       "1",
+       1
+      ],
+      [
+       "3",
+       1
+      ]
+     ]
+    },
+    "30": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Construire plus haut en bois massif : pari technique ou décision d’affaires?]",
+     "type": "s",
+     "n": 21,
+     "c": [
+      [
+       "5",
+       9
+      ],
+      [
+       "4",
+       6
+      ],
+      [
+       "3",
+       4
+      ],
+      [
+       "1",
+       1
+      ],
+      [
+       "2",
+       1
+      ]
+     ]
+    },
+    "31": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Les solutions Sika pour l'enveloppe du bâtiment]",
+     "type": "s",
+     "n": 15,
+     "c": [
+      [
+       "4",
+       8
+      ],
+      [
+       "5",
+       4
+      ],
+      [
+       "3",
+       3
+      ]
+     ]
+    },
+    "32": {
+     "t": "Notez les conférences suivantes, de 1 à 5, 1 étant aucunement satisfaits et 5 pleinement satisfaits. Ne répondez que pour les conférences auxquelles vous avez assisté. [Au-delà du Code : comment les simulations numériques avancées optimisent la performance thermique et structurale des enveloppes de bâtiment]",
+     "type": "s",
+     "n": 25,
+     "c": [
+      [
+       "5",
+       10
+      ],
+      [
+       "4",
+       9
+      ],
+      [
+       "3",
+       3
+      ],
+      [
+       "2",
+       2
+      ],
+      [
+       "1",
+       1
+      ]
+     ]
+    },
+    "33": {
+     "t": "Comment évalueriez-vous la pertinence des sujets abordés pour votre pratique professionnelle ?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "4",
+       37
+      ],
+      [
+       "3",
+       17
+      ],
+      [
+       "5",
+       15
+      ],
+      [
+       "2",
+       4
+      ],
+      [
+       "1",
+       2
+      ]
+     ]
+    },
+    "37": {
+     "t": "Pensez-vous participer l'an prochain à l'Expo Contech de Québec?",
+     "type": "s",
+     "n": 75,
+     "c": [
+      [
+       "Oui",
+       46
+      ],
+      [
+       "Je ne sais pas",
+       23
+      ],
+      [
+       "Non",
+       6
+      ]
+     ]
+    }
+   }
+  }
+ }
+}
