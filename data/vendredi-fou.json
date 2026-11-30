@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T18:44-05:00",
+ "releve": "2026-11-30T18:59-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -265,10 +265,10 @@
     },
     {
      "t": "2026-11-30T18:00-05:00",
-     "commandes": 2,
-     "ht": 1110.0,
-     "ttc": 1276.23,
-     "qte": 3
+     "commandes": 8,
+     "ht": 5880.0,
+     "ttc": 6760.98,
+     "qte": 16
     }
    ]
   },
@@ -593,20 +593,20 @@
   {
    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
    "date": "2027-02-10",
-   "inscriptions": 16,
-   "ht": 10600.0
-  },
-  {
-   "titre": "Partie 9: les incontournables",
-   "date": "2027-01-20",
-   "inscriptions": 16,
-   "ht": 5920.0
+   "inscriptions": 17,
+   "ht": 11262.5
   },
   {
    "titre": "Inspection générale d’un immeuble",
    "date": "2027-03-16",
-   "inscriptions": 15,
-   "ht": 5550.0
+   "inscriptions": 17,
+   "ht": 6290.0
+  },
+  {
+   "titre": "Partie 9: les incontournables",
+   "date": "2027-01-20",
+   "inscriptions": 17,
+   "ht": 6290.0
   },
   {
    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
@@ -627,8 +627,8 @@
    "ht": 4440.0
   },
   {
-   "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-   "date": "2027-03-17",
+   "titre": "Introduction à la structure de bâtiments",
+   "date": "2027-02-02",
    "inscriptions": 11,
    "ht": 4070.0
   }

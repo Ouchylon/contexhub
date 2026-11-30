@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 18 h 44",
+  "releve": "30 nov. 2026, 18 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 288,
-     "ventes": 191562.5
+     "commandes": 294,
+     "ventes": 196332.5
     },
     "canaux": [
      {
@@ -2413,16 +2413,16 @@
       "ventes": 51057.5
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 63,
+      "ventes": 36782.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 42,
       "ventes": 33907.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 57,
-      "ventes": 32012.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 226,
-     "ventes": 146402.5
+     "commandes": 232,
+     "ventes": 151172.5
     },
     "canaux": [
      {
@@ -2461,16 +2461,16 @@
       "ventes": 38232.5
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 43,
+      "ventes": 24782.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 31,
       "ventes": 23207.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 37,
-      "ventes": 20012.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 209,
-     "ventes": 136927.5
+     "commandes": 215,
+     "ventes": 141697.5
     },
     "canaux": [
      {
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 19287.5
+      "commandes": 39,
+      "ventes": 24057.5
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T18:44-05:00",
+  "releve": "2026-11-30T18:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 70380.0,
-    "ttc": 80920.18,
-    "commandes": 109
+    "ht": 75150.0,
+    "ttc": 86404.93,
+    "commandes": 115
    }
   ],
   "produits": [
@@ -4046,16 +4046,16 @@
     "inscriptions": 22
    },
    {
-    "titre": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 17
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 19
    },
    {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 17
+    "titre": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 18
    },
    {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 16
+    "inscriptions": 17
    },
    {
     "titre": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
@@ -4090,6 +4090,18 @@
     "inscriptions": 12
    },
    {
+    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "inscriptions": 11
+   },
+   {
+    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "inscriptions": 11
+   },
+   {
+    "titre": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 11
+   },
+   {
     "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 11
    },
@@ -4100,18 +4112,6 @@
    {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 11
-   },
-   {
-    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
-    "inscriptions": 10
-   },
-   {
-    "titre": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 10
-   },
-   {
-    "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 10
    },
    {
     "titre": "2026-11-26***Acoustique et insonorisation",
@@ -4202,6 +4202,10 @@
     "inscriptions": 6
    },
    {
+    "titre": "2026-12-01***Toitures : entretien et maintenance",
+    "inscriptions": 5
+   },
+   {
     "titre": "2027-03-11***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 5
    },
@@ -4238,10 +4242,6 @@
     "inscriptions": 4
    },
    {
-    "titre": "2026-12-01***Toitures : entretien et maintenance",
-    "inscriptions": 4
-   },
-   {
     "titre": "2027-02-24***Rapport d’expertise et témoignage au tribunal",
     "inscriptions": 4
    },
@@ -4266,6 +4266,22 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-03-23***Mécanique des sols",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2027-02-17***Devis – principes fondamentaux (Formation sur 2 jours)",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-01-29***Signalétique : intégration à l'architecture et mise en valeur du lieu",
     "inscriptions": 3
    },
@@ -4282,27 +4298,11 @@
     "inscriptions": 3
    },
    {
-    "titre": "2027-03-23***Mécanique des sols",
-    "inscriptions": 2
-   },
-   {
     "titre": "2027-05-26***Moisissures : contamination, investigation et réhabilitation",
     "inscriptions": 2
    },
    {
-    "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
-    "inscriptions": 2
-   },
-   {
     "titre": "2027-02-09***Art de négocier - Niveau 2",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-02-17***Devis – principes fondamentaux (Formation sur 2 jours)",
     "inscriptions": 2
    },
    {
@@ -4316,6 +4316,10 @@
    {
     "titre": "2026-10-29***Toitures : Matériaux et systèmes",
     "inscriptions": 2
+   },
+   {
+    "titre": "2027-06-10***Estimation et planification budgétaire",
+    "inscriptions": 1
    },
    {
     "titre": "2027-06-11***Cuisines institutionnelles et commerciales – principes de conception",
@@ -4332,11 +4336,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T18:44-05:00",
+  "releve": "2026-11-30T18:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 354,
-  "sansParcours": 10,
+  "commandes": 360,
+  "sansParcours": 16,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4376,9 +4380,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 102,
-    "inscriptions": 155,
-    "ht": 65430.0
+    "commandes": 108,
+    "inscriptions": 168,
+    "ht": 70200.0
    }
   ],
   "derniereVisite": [
@@ -4408,9 +4412,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 148,
-    "inscriptions": 230,
-    "ht": 97637.5
+    "commandes": 154,
+    "inscriptions": 243,
+    "ht": 102407.5
    }
   ],
   "parMois": [
@@ -4429,7 +4433,7 @@
     "canaux": {
      "Recherche Google (SEO)": 46,
      "Meta (pub)": 4,
-     "Direct / inconnu": 119,
+     "Direct / inconnu": 125,
      "Sites référents": 39,
      "Courriel": 80
     }
@@ -4559,6 +4563,11 @@
   "formationsParCanal": [
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 11
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 11
    },
@@ -4584,17 +4593,22 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "formation": "2027-06-07***Art de négocier - Niveau 1",
     "inscriptions": 9
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 8
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 7
    },
    {
     "canal": "Courriel",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 7
    },
    {
@@ -4629,22 +4643,12 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 6
    },
    {
     "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 6
    },
    {
@@ -4665,6 +4669,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-02-04***Devis sur plan",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
@@ -4719,11 +4728,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 4
    },
@@ -4753,8 +4757,8 @@
     "inscriptions": 4
    },
    {
-    "canal": "Courriel",
-    "formation": "2026-12-17***Mécanique des sols",
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-01***Toitures : entretien et maintenance",
     "inscriptions": 4
    }
   ]
