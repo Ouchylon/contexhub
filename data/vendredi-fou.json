@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T16:14-05:00",
+ "releve": "2026-11-30T16:29-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -251,10 +251,10 @@
     },
     {
      "t": "2026-11-30T16:00-05:00",
-     "commandes": 2,
-     "ht": 1695.0,
-     "ttc": 1948.83,
-     "qte": 3
+     "commandes": 8,
+     "ht": 4700.0,
+     "ttc": 5403.86,
+     "qte": 12
     }
    ]
   },
@@ -573,8 +573,8 @@
   {
    "titre": "Estimation et planification budgétaire",
    "date": "2027-02-18",
-   "inscriptions": 16,
-   "ht": 5920.0
+   "inscriptions": 18,
+   "ht": 6660.0
   },
   {
    "titre": "Partie 9: les incontournables",
@@ -597,14 +597,14 @@
   {
    "titre": "Inspection générale d’un immeuble",
    "date": "2027-03-16",
-   "inscriptions": 11,
-   "ht": 4070.0
+   "inscriptions": 13,
+   "ht": 4810.0
   },
   {
    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
    "date": "2027-03-09",
-   "inscriptions": 10,
-   "ht": 3700.0
+   "inscriptions": 11,
+   "ht": 4070.0
   },
   {
    "titre": "Introduction à la structure de bâtiments",
