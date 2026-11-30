@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 14 h 44",
+  "releve": "30 nov. 2026, 14 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 242,
-     "ventes": 160932.5
+     "commandes": 245,
+     "ventes": 162612.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 94,
-      "ventes": 62177.5
+      "commandes": 95,
+      "ventes": 62547.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2415,14 +2415,14 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 48,
-      "ventes": 27520.0
+      "commandes": 49,
+      "ventes": 28460.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 35,
-      "ventes": 26695.0
+      "commandes": 36,
+      "ventes": 27065.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 182,
-     "ventes": 116497.5
+     "commandes": 185,
+     "ventes": 118177.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 82,
-      "ventes": 54717.5
+      "commandes": 83,
+      "ventes": 55087.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 27075.0
      },
      {
-      "canal": "Sites référents",
-      "cle": "siteweb",
-      "commandes": 24,
-      "ventes": 15995.0
-     },
-     {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 29,
-      "ventes": 15520.0
+      "commandes": 30,
+      "ventes": 16460.0
+     },
+     {
+      "canal": "Sites référents",
+      "cle": "siteweb",
+      "commandes": 25,
+      "ventes": 16365.0
      },
      {
       "canal": "Pubs Meta",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 163,
-     "ventes": 106297.5
+     "commandes": 166,
+     "ventes": 107977.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 80,
-      "ventes": 52252.5
+      "commandes": 81,
+      "ventes": 52622.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,14 +2511,14 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 24,
-      "ventes": 14795.0
+      "commandes": 25,
+      "ventes": 15735.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 17,
-      "ventes": 11850.0
+      "commandes": 18,
+      "ventes": 12220.0
      },
      {
       "canal": "Pubs Meta",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 16,
-    "ventes": 11260.0
+    "commandes": 17,
+    "ventes": 11630.0
    },
    {
     "canal": "Infolettres",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T14:44-05:00",
+  "releve": "2026-11-30T14:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4022,9 +4022,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 39750.0,
-    "ttc": 45702.92,
-    "commandes": 63
+    "ht": 41430.0,
+    "ttc": 47634.52,
+    "commandes": 66
    }
   ],
   "produits": [
@@ -4125,6 +4125,14 @@
     "inscriptions": 9
    },
    {
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 8
+   },
+   {
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
     "inscriptions": 8
    },
@@ -4133,20 +4141,12 @@
     "inscriptions": 8
    },
    {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 7
    },
    {
     "titre": "2027-02-12***Toitures : Matériaux et systèmes",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 6
+    "inscriptions": 7
    },
    {
     "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
@@ -4237,6 +4237,10 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-04-02***La force du travail collaboratif",
     "inscriptions": 3
    },
@@ -4278,10 +4282,6 @@
    },
    {
     "titre": "2027-02-17***Devis – principes fondamentaux (Formation sur 2 jours)",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
     "inscriptions": 2
    },
    {
@@ -4327,11 +4327,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T14:44-05:00",
+  "releve": "2026-11-30T14:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 308,
-  "sansParcours": 14,
+  "commandes": 311,
+  "sansParcours": 13,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4341,9 +4341,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 104,
-    "inscriptions": 180,
-    "ht": 70935.0
+    "commandes": 105,
+    "inscriptions": 181,
+    "ht": 71305.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4371,9 +4371,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 87,
-    "inscriptions": 130,
-    "ht": 55505.0
+    "commandes": 89,
+    "inscriptions": 134,
+    "ht": 56815.0
    }
   ],
   "derniereVisite": [
@@ -4397,15 +4397,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 49,
-    "inscriptions": 77,
-    "ht": 37000.0
+    "commandes": 50,
+    "inscriptions": 78,
+    "ht": 37370.0
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 124,
-    "inscriptions": 195,
-    "ht": 84012.5
+    "commandes": 126,
+    "inscriptions": 199,
+    "ht": 85322.5
    }
   ],
   "parMois": [
@@ -4424,8 +4424,8 @@
     "canaux": {
      "Recherche Google (SEO)": 37,
      "Meta (pub)": 4,
-     "Direct / inconnu": 95,
-     "Sites référents": 34,
+     "Direct / inconnu": 97,
+     "Sites référents": 35,
      "Courriel": 72
     }
    }
@@ -4679,6 +4679,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 4
    },
@@ -4733,6 +4738,11 @@
     "inscriptions": 4
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "inscriptions": 4
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 4
@@ -4740,16 +4750,6 @@
    {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-04***Devis sur plan",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Recherche Google (SEO)",
-    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 4
    }
   ]
