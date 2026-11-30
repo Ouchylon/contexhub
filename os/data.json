@@ -66,7 +66,7 @@
     "date": "2026-12-01",
     "titre": "Toitures : entretien et maintenance",
     "formateur": "Guy Lalonde",
-    "inscrits": 3,
+    "inscrits": 4,
     "max": 22
    },
    {
@@ -82,13 +82,6 @@
     "formateur": "Serge Lalancette",
     "inscrits": 5,
     "max": 18
-   },
-   {
-    "date": "2026-12-04",
-    "titre": "Murs végétaux – designs et intégrations",
-    "formateur": "Antoine Trottier",
-    "inscrits": 1,
-    "max": 16
    },
    {
     "date": "2026-12-09",
@@ -180,7 +173,6 @@
     "budgetTotal": 600,
     "objectif": "Ventes (achat)",
     "ensembles": [
-     "Murs végétaux",
      "Eaux pluviales",
      "Devis quincaillerie",
      "Inspection niveau 2",
@@ -191,7 +183,7 @@
     "pubs": "Un ensemble par formation, arrêté la veille du cours",
     "utm": "utm_campaign=formations_dec26",
     "calendrier": "Décembre",
-    "note": "Environ 600 $, plafond de 1 000 $ pour décembre (Lita, 27 nov.)."
+    "note": "Environ 600 $, plafond de 1 000 $ pour décembre (Lita, 27 nov.). Murs végétaux retiré : formation annulée à l'Hebdo du 30 nov."
    }
   ],
   "creatifs": {
