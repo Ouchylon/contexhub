@@ -302,16 +302,16 @@
    {
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
-    "envoyes": 19590,
-    "ouverture": 10.0,
+    "envoyes": 19593,
+    "ouverture": 11.5,
     "clic": 0.7,
-    "desabonnements": 25
+    "desabonnements": 27
    },
    {
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.8,
+    "ouverture": 26.9,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -403,9 +403,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 24.3,
+   "ouverture": 24.8,
    "clics": 2.6,
-   "ctor": 10.6,
+   "ctor": 10.5,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T08:58-05:00",
+  "releve": "2026-11-30T09:28-05:00",
   "alertes": [],
   "tous": [
    {
@@ -429,10 +429,10 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Expos",
-    "envoyes": 19590,
-    "ouverture": 10.0,
+    "envoyes": 19593,
+    "ouverture": 11.5,
     "clic": 0.7,
-    "desabonnements": 25,
+    "desabonnements": 27,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2730/q3pQKc/vf26-formateur-lanthier.png",
     "apercu": "nl/730130.html"
    },
@@ -442,7 +442,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.8,
+    "ouverture": 26.9,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -2382,7 +2382,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 9 h 13",
+  "releve": "30 nov. 2026, 9 h 28",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2391,8 +2391,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 193,
-     "ventes": 129942.5
+     "commandes": 195,
+     "ventes": 130512.5
     },
     "canaux": [
      {
@@ -2416,8 +2416,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 19252.5
+      "commandes": 37,
+      "ventes": 19822.5
      },
      {
       "canal": "Pubs Meta",
@@ -2439,8 +2439,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 133,
-     "ventes": 85507.5
+     "commandes": 135,
+     "ventes": 86077.5
     },
     "canaux": [
      {
@@ -2464,8 +2464,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 16,
-      "ventes": 7252.5
+      "commandes": 18,
+      "ventes": 7822.5
      },
      {
       "canal": "Pubs Meta",
@@ -2487,8 +2487,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 114,
-     "ventes": 75307.5
+     "commandes": 116,
+     "ventes": 75877.5
     },
     "canaux": [
      {
@@ -2512,8 +2512,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 11,
-      "ventes": 6527.5
+      "commandes": 13,
+      "ventes": 7097.5
      },
      {
       "canal": "Pubs Meta",
@@ -3741,7 +3741,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T09:13-05:00",
+  "releve": "2026-11-30T09:28-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4023,9 +4023,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 8552.5,
-    "ttc": 9833.32,
-    "commandes": 13
+    "ht": 9122.5,
+    "ttc": 10488.69,
+    "commandes": 15
    }
   ],
   "produits": [
@@ -4102,6 +4102,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 7
    },
@@ -4131,10 +4135,6 @@
    },
    {
     "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
@@ -4234,6 +4234,10 @@
     "inscriptions": 3
    },
    {
+    "titre": "2027-01-29***Signalétique : intégration à l'architecture et mise en valeur du lieu",
+    "inscriptions": 2
+   },
+   {
     "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 2
    },
@@ -4278,10 +4282,6 @@
     "inscriptions": 1
    },
    {
-    "titre": "2027-01-29***Signalétique : intégration à l'architecture et mise en valeur du lieu",
-    "inscriptions": 1
-   },
-   {
     "titre": "2027-06-11***Cuisines institutionnelles et commerciales – principes de conception",
     "inscriptions": 1
    },
@@ -4308,11 +4308,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T09:13-05:00",
+  "releve": "2026-11-30T09:28-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 260,
-  "sansParcours": 10,
+  "commandes": 262,
+  "sansParcours": 12,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4352,9 +4352,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 70,
-    "inscriptions": 101,
-    "ht": 45342.5
+    "commandes": 72,
+    "inscriptions": 103,
+    "ht": 45912.5
    }
   ],
   "derniereVisite": [
@@ -4384,9 +4384,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 99,
-    "inscriptions": 149,
-    "ht": 67762.5
+    "commandes": 101,
+    "inscriptions": 151,
+    "ht": 68332.5
    }
   ],
   "parMois": [
@@ -4405,7 +4405,7 @@
     "canaux": {
      "Recherche Google (SEO)": 31,
      "Meta (pub)": 4,
-     "Direct / inconnu": 70,
+     "Direct / inconnu": 72,
      "Sites référents": 31,
      "Courriel": 57
     }
@@ -4620,6 +4620,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 4
    },
@@ -4687,11 +4692,6 @@
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
-    "inscriptions": 3
    },
    {
     "canal": "Direct / inconnu",
