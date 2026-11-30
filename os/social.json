@@ -1,7 +1,67 @@
 {
- "source": "Formations seulement · statistiques au 19 nov.",
- "maj": "2026-11-19",
+ "source": "Formations seulement · Facebook au 30 nov. (vues) · LinkedIn au 19 nov.",
+ "maj": "2026-11-30",
  "facebook": [
+  {
+   "date": "30 nov.",
+   "titre": "Cyber lundi : dernier jour −50 %",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "creatifs/portails/vendredi-fou-pop-up-600x600.jpg",
+   "impressions": 15,
+   "reactions": 0,
+   "clics": 0,
+   "categorie": "Formations"
+  },
+  {
+   "date": "29 nov.",
+   "titre": "Vendredi fou : il reste aujourd'hui et demain",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "creatifs/portails/vendredi-fou-pop-up-600x600.jpg",
+   "impressions": 60,
+   "reactions": 0,
+   "clics": 0,
+   "categorie": "Formations"
+  },
+  {
+   "date": "28 nov.",
+   "titre": "Vendredi fou continue tout le week-end (reel)",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "creatifs/portails/vendredi-fou-pop-up-600x600.jpg",
+   "impressions": 31,
+   "reactions": 1,
+   "clics": 0,
+   "categorie": "Formations"
+  },
+  {
+   "date": "27 nov.",
+   "titre": "C'est parti : −50 % sur toutes nos formations",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "creatifs/portails/vendredi-fou-pop-up-600x600.jpg",
+   "impressions": 132,
+   "reactions": 2,
+   "clics": 3,
+   "categorie": "Formations"
+  },
+  {
+   "date": "23 nov.",
+   "titre": "Murs végétaux (4 déc., reel)",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "img/posts/li-murs-vegetaux.jpg",
+   "impressions": 318,
+   "reactions": 4,
+   "clics": 1,
+   "categorie": "Formations"
+  },
+  {
+   "date": "22 nov.",
+   "titre": "Toitures : entretien et maintenance (1er déc., reel)",
+   "url": "https://www.facebook.com/583689035016826",
+   "img": "img/posts/li-toitures.jpg",
+   "impressions": 230,
+   "reactions": 1,
+   "clics": 0,
+   "categorie": "Formations"
+  },
   {
    "date": "19 nov.",
    "titre": "Toitures : entretien et maintenance (1er déc.)",
