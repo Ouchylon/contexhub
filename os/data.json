@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 17 h 44",
+  "releve": "30 nov. 2026, 17 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 284,
-     "ventes": 189875.0
+     "commandes": 286,
+     "ventes": 190452.5
     },
     "canaux": [
      {
@@ -2409,8 +2409,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 73,
-      "ventes": 49947.5
+      "commandes": 74,
+      "ventes": 50687.5
      },
      {
       "canal": "Sites référents",
@@ -2421,8 +2421,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 57,
-      "ventes": 32012.5
+      "commandes": 58,
+      "ventes": 31850.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 222,
-     "ventes": 144715.0
+     "commandes": 224,
+     "ventes": 145292.5
     },
     "canaux": [
      {
@@ -2457,8 +2457,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 57,
-      "ventes": 37122.5
+      "commandes": 58,
+      "ventes": 37862.5
      },
      {
       "canal": "Sites référents",
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 37,
-      "ventes": 20012.5
+      "commandes": 38,
+      "ventes": 19850.0
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 205,
-     "ventes": 135240.0
+     "commandes": 207,
+     "ventes": 135817.5
     },
     "canaux": [
      {
@@ -2505,14 +2505,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 54,
-      "ventes": 35707.5
+      "commandes": 55,
+      "ventes": 36447.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 19287.5
+      "commandes": 34,
+      "ventes": 19125.0
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T17:44-05:00",
+  "releve": "2026-11-30T17:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 68692.5,
-    "ttc": 78979.96,
-    "commandes": 105
+    "ht": 69270.0,
+    "ttc": 79643.95,
+    "commandes": 107
    }
   ],
   "produits": [
@@ -4070,15 +4070,15 @@
     "inscriptions": 15
    },
    {
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 14
+   },
+   {
     "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 14
    },
    {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 13
-   },
-   {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 13
    },
    {
@@ -4266,6 +4266,10 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-01-29***Signalétique : intégration à l'architecture et mise en valeur du lieu",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-04-06***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 3
    },
@@ -4295,10 +4299,6 @@
    },
    {
     "titre": "2027-02-09***Art de négocier - Niveau 2",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-01-29***Signalétique : intégration à l'architecture et mise en valeur du lieu",
     "inscriptions": 2
    },
    {
@@ -4332,11 +4332,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T17:44-05:00",
+  "releve": "2026-11-30T17:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 350,
-  "sansParcours": 11,
+  "commandes": 352,
+  "sansParcours": 12,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4352,9 +4352,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 97,
-    "inscriptions": 157,
-    "ht": 70357.5
+    "commandes": 98,
+    "inscriptions": 159,
+    "ht": 71097.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4376,9 +4376,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 102,
+    "commandes": 103,
     "inscriptions": 155,
-    "ht": 65430.0
+    "ht": 65267.5
    }
   ],
   "derniereVisite": [
@@ -4396,9 +4396,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 59,
-    "inscriptions": 100,
-    "ht": 44205.0
+    "commandes": 60,
+    "inscriptions": 102,
+    "ht": 44945.0
    },
    {
     "canal": "Sites référents",
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 148,
+    "commandes": 149,
     "inscriptions": 230,
-    "ht": 97637.5
+    "ht": 97475.0
    }
   ],
   "parMois": [
@@ -4427,16 +4427,16 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 44,
+     "Recherche Google (SEO)": 45,
      "Meta (pub)": 4,
-     "Direct / inconnu": 119,
+     "Direct / inconnu": 120,
      "Sites référents": 39,
      "Courriel": 78
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4517,7 +4517,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 123
+    "commandes": 124
    },
    {
     "page": "/",
@@ -4619,6 +4619,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
@@ -4655,11 +4660,6 @@
    {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
    },
    {
@@ -4708,6 +4708,11 @@
     "inscriptions": 5
    },
    {
+    "canal": "Recherche Google (SEO)",
+    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 5
+   },
+   {
     "canal": "Direct / inconnu",
     "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 5
@@ -4750,11 +4755,6 @@
    {
     "canal": "Courriel",
     "formation": "2026-12-17***Mécanique des sols",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 4
    }
   ]
