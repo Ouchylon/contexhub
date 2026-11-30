@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 20 h 13",
+  "releve": "29 nov. 2026, 20 h 28",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-30",
     "au": "2026-11-29",
     "total": {
-     "commandes": 178,
-     "ventes": 119502.5
+     "commandes": 179,
+     "ventes": 121182.5
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 32,
-      "ventes": 18142.5
+      "commandes": 33,
+      "ventes": 19822.5
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 121,
-     "ventes": 77242.5
+     "commandes": 122,
+     "ventes": 78922.5
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 7822.5
      },
      {
       "canal": "Pubs Meta",
@@ -2475,8 +2475,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 99,
-     "ventes": 64867.5
+     "commandes": 100,
+     "ventes": 66547.5
     },
     "canaux": [
      {
@@ -2500,8 +2500,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 7097.5
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T20:13-05:00",
+  "releve": "2026-11-29T20:28-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4005,9 +4005,9 @@
    },
    {
     "date": "2026-11-29",
-    "ht": 4022.5,
-    "ttc": 4624.91,
-    "commandes": 5
+    "ht": 5702.5,
+    "ttc": 6556.51,
+    "commandes": 6
    }
   ],
   "produits": [
@@ -4029,7 +4029,7 @@
    },
    {
     "titre": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 13
+    "inscriptions": 14
    },
    {
     "titre": "2026-11-05***Inspection générale d’un immeuble",
@@ -4044,16 +4044,16 @@
     "inscriptions": 11
    },
    {
+    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
+    "inscriptions": 10
+   },
+   {
     "titre": "2026-11-26***Acoustique et insonorisation",
     "inscriptions": 10
    },
    {
     "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 10
-   },
-   {
-    "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 9
    },
    {
     "titre": "2027-02-02***Introduction à la structure de bâtiments",
@@ -4076,6 +4076,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 7
    },
@@ -4084,11 +4088,11 @@
     "inscriptions": 7
    },
    {
-    "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 6
    },
    {
-    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 6
    },
    {
@@ -4117,10 +4121,6 @@
    },
    {
     "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-    "inscriptions": 5
-   },
-   {
-    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 5
    },
    {
@@ -4180,6 +4180,10 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-02-24***Rapport d’expertise et témoignage au tribunal",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-03-18***Gestion de la maintenance",
     "inscriptions": 3
    },
@@ -4221,10 +4225,6 @@
    },
    {
     "titre": "2027-06-15***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-02-24***Rapport d’expertise et témoignage au tribunal",
     "inscriptions": 2
    },
    {
@@ -4290,11 +4290,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T20:13-05:00",
+  "releve": "2026-11-29T20:28-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 246,
-  "sansParcours": 10,
+  "commandes": 247,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4334,9 +4334,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 66,
-    "inscriptions": 93,
-    "ht": 42552.5
+    "commandes": 67,
+    "inscriptions": 98,
+    "ht": 44232.5
    }
   ],
   "derniereVisite": [
@@ -4366,9 +4366,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 142,
-    "ht": 66622.5
+    "commandes": 95,
+    "inscriptions": 147,
+    "ht": 68302.5
    }
   ],
   "parMois": [
@@ -4393,7 +4393,7 @@
     "canaux": {
      "Recherche Google (SEO)": 29,
      "Meta (pub)": 3,
-     "Direct / inconnu": 64,
+     "Direct / inconnu": 65,
      "Sites référents": 29,
      "Courriel": 53
     }
@@ -4643,6 +4643,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 3
    },
@@ -4682,6 +4687,11 @@
     "inscriptions": 3
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 3
+   },
+   {
     "canal": "Meta (pub)",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 3
@@ -4704,16 +4714,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
-    "inscriptions": 3
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 3
    }
   ]
