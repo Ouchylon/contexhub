@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 11 h 58",
+  "releve": "30 nov. 2026, 12 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2397,20 +2397,20 @@
     "au": "2026-11-30",
     "total": {
      "commandes": 224,
-     "ventes": 150437.5
+     "ventes": 150075.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 89,
-      "ventes": 59250.0
+      "commandes": 90,
+      "ventes": 59827.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 55,
-      "ventes": 37402.5
+      "commandes": 56,
+      "ventes": 38065.0
      },
      {
       "canal": "Sites référents",
@@ -2421,14 +2421,14 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 21895.0
+      "commandes": 36,
+      "ventes": 20655.0
      },
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
       "commandes": 6,
-      "ventes": 5002.5
+      "ventes": 4640.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2445,20 +2445,20 @@
     "au": "2026-11-30",
     "total": {
      "commandes": 164,
-     "ventes": 106002.5
+     "ventes": 105640.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 77,
-      "ventes": 51790.0
+      "commandes": 78,
+      "ventes": 52367.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 40,
-      "ventes": 25302.5
+      "commandes": 41,
+      "ventes": 25965.0
      },
      {
       "canal": "Sites référents",
@@ -2469,14 +2469,14 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 19,
-      "ventes": 9895.0
+      "commandes": 17,
+      "ventes": 8655.0
      },
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
       "commandes": 3,
-      "ventes": 2827.5
+      "ventes": 2465.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2493,20 +2493,20 @@
     "au": "2026-11-30",
     "total": {
      "commandes": 145,
-     "ventes": 95802.5
+     "ventes": 95440.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 75,
-      "ventes": 49325.0
+      "commandes": 76,
+      "ventes": 49902.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 36,
-      "ventes": 23162.5
+      "commandes": 37,
+      "ventes": 23825.0
      },
      {
       "canal": "Sites référents",
@@ -2517,14 +2517,14 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 9170.0
+      "commandes": 12,
+      "ventes": 7930.0
      },
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
       "commandes": 3,
-      "ventes": 2827.5
+      "ventes": 2465.0
      }
     ]
    }
@@ -2532,15 +2532,15 @@
   "campagnes": [
    {
     "canal": "Infolettres",
-    "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 24,
-    "ventes": 17477.5
+    "campagne": "vendredi_fou_27_11_26",
+    "commandes": 30,
+    "ventes": 17842.5
    },
    {
     "canal": "Infolettres",
-    "campagne": "vendredi_fou_27_11_26",
-    "commandes": 29,
-    "ventes": 17265.0
+    "campagne": "teaser_vendredi_fou_26_11_26",
+    "commandes": 24,
+    "ventes": 17477.5
    },
    {
     "canal": "Infolettres",
@@ -2561,16 +2561,16 @@
     "ventes": 3315.0
    },
    {
-    "canal": "Pubs Meta",
-    "campagne": "vendredi_fou_2026",
-    "commandes": 3,
-    "ventes": 2827.5
-   },
-   {
     "canal": "Infolettres",
     "campagne": "hebdo_17_11_26",
     "commandes": 5,
     "ventes": 2627.5
+   },
+   {
+    "canal": "Pubs Meta",
+    "campagne": "vendredi_fou_2026",
+    "commandes": 3,
+    "ventes": 2465.0
    },
    {
     "canal": "Infolettres",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T11:58-05:00",
+  "releve": "2026-11-30T12:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4028,8 +4028,8 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 29047.5,
-    "ttc": 33397.64,
+    "ht": 28685.0,
+    "ttc": 32980.85,
     "commandes": 44
    }
   ],
@@ -4095,10 +4095,6 @@
     "inscriptions": 10
    },
    {
-    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 9
-   },
-   {
     "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 9
    },
@@ -4132,6 +4128,10 @@
    },
    {
     "titre": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 8
+   },
+   {
+    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 8
    },
    {
@@ -4329,29 +4329,29 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T11:58-05:00",
+  "releve": "2026-11-30T12:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 291,
-  "sansParcours": 12,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
     "commandes": 10,
-    "inscriptions": 16,
-    "ht": 7592.5
+    "inscriptions": 15,
+    "ht": 7230.0
    },
    {
     "canal": "Courriel",
-    "commandes": 99,
-    "inscriptions": 172,
-    "ht": 68007.5
+    "commandes": 100,
+    "inscriptions": 174,
+    "ht": 68585.0
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 82,
-    "inscriptions": 125,
-    "ht": 58960.0
+    "commandes": 83,
+    "inscriptions": 126,
+    "ht": 59622.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4373,17 +4373,17 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 77,
-    "inscriptions": 113,
-    "ht": 49880.0
+    "commandes": 75,
+    "inscriptions": 110,
+    "ht": 48640.0
    }
   ],
   "derniereVisite": [
    {
     "canal": "Meta (pub)",
     "commandes": 5,
-    "inscriptions": 9,
-    "ht": 4580.0
+    "inscriptions": 8,
+    "ht": 4217.5
    },
    {
     "canal": "Courriel",
@@ -4514,7 +4514,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 106
+    "commandes": 107
    },
    {
     "page": "/",
