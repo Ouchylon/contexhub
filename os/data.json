@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.5,
+    "ouverture": 26.6,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T06:43-05:00",
+  "releve": "2026-11-30T07:13-05:00",
   "alertes": [],
   "tous": [
    {
@@ -430,7 +430,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.5,
+    "ouverture": 26.6,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 6 h 58",
+  "releve": "30 nov. 2026, 7 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2427,21 +2427,21 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 124,
-     "ventes": 79492.5
+     "commandes": 122,
+     "ventes": 78042.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 58,
-      "ventes": 38802.5
+      "commandes": 57,
+      "ventes": 38077.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 30,
-      "ventes": 19370.0
+      "commandes": 29,
+      "ventes": 18645.0
      },
      {
       "canal": "Sites référents",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T06:58-05:00",
+  "releve": "2026-11-30T07:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4286,7 +4286,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T06:58-05:00",
+  "releve": "2026-11-30T07:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 248,
