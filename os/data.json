@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 12 h 28",
+  "releve": "30 nov. 2026, 12 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,33 +2396,33 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 226,
-     "ventes": 151762.5
+     "commandes": 225,
+     "ventes": 151555.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 90,
-      "ventes": 59827.5
+      "commandes": 91,
+      "ventes": 60775.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 56,
-      "ventes": 38065.0
+      "commandes": 57,
+      "ventes": 38805.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 35,
-      "ventes": 26162.5
+      "commandes": 34,
+      "ventes": 25955.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 22342.5
+      "commandes": 36,
+      "ventes": 20655.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,33 +2444,33 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 166,
-     "ventes": 107327.5
+     "commandes": 165,
+     "ventes": 107120.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 78,
-      "ventes": 52367.5
+      "commandes": 79,
+      "ventes": 53315.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 41,
-      "ventes": 25965.0
+      "commandes": 42,
+      "ventes": 26705.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 24,
-      "ventes": 15462.5
+      "commandes": 23,
+      "ventes": 15255.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 19,
-      "ventes": 10342.5
+      "commandes": 17,
+      "ventes": 8655.0
      },
      {
       "canal": "Pubs Meta",
@@ -2492,33 +2492,33 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 147,
-     "ventes": 97127.5
+     "commandes": 146,
+     "ventes": 96920.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 76,
-      "ventes": 49902.5
+      "commandes": 77,
+      "ventes": 50850.0
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 37,
-      "ventes": 23825.0
+      "commandes": 38,
+      "ventes": 24565.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 17,
-      "ventes": 11317.5
+      "commandes": 16,
+      "ventes": 11110.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 9617.5
+      "commandes": 12,
+      "ventes": 7930.0
      },
      {
       "canal": "Pubs Meta",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 13,
-    "ventes": 9280.0
+    "commandes": 14,
+    "ventes": 10227.5
    },
    {
     "canal": "Infolettres",
@@ -3746,7 +3746,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T12:28-05:00",
+  "releve": "2026-11-30T12:43-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4010,9 +4010,9 @@
    },
    {
     "date": "2026-11-27",
-    "ht": 58380.0,
-    "ttc": 67122.99,
-    "commandes": 90
+    "ht": 58172.5,
+    "ttc": 66884.41,
+    "commandes": 89
    },
    {
     "date": "2026-11-28",
@@ -4323,10 +4323,6 @@
     "inscriptions": 1
    },
    {
-    "titre": "2026-12-04***Murs végétaux : design et intégration",
-    "inscriptions": 1
-   },
-   {
     "titre": "2027-05-05***Acoustique et insonorisation",
     "inscriptions": 1
    },
@@ -4337,11 +4333,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T12:28-05:00",
+  "releve": "2026-11-30T12:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 293,
-  "sansParcours": 12,
+  "commandes": 292,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4351,15 +4347,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 100,
-    "inscriptions": 174,
-    "ht": 68585.0
+    "commandes": 101,
+    "inscriptions": 177,
+    "ht": 69532.5
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 83,
-    "inscriptions": 126,
-    "ht": 59622.5
+    "commandes": 84,
+    "inscriptions": 128,
+    "ht": 60362.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4375,15 +4371,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 21,
-    "inscriptions": 28,
-    "ht": 15445.0
+    "commandes": 20,
+    "inscriptions": 27,
+    "ht": 15237.5
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 77,
-    "inscriptions": 115,
-    "ht": 50327.5
+    "commandes": 75,
+    "inscriptions": 110,
+    "ht": 48640.0
    }
   ],
   "derniereVisite": [
@@ -4395,9 +4391,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 74,
-    "inscriptions": 119,
-    "ht": 46192.5
+    "commandes": 75,
+    "inscriptions": 122,
+    "ht": 47140.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4407,15 +4403,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 49,
-    "inscriptions": 76,
-    "ht": 36467.5
+    "commandes": 48,
+    "inscriptions": 75,
+    "ht": 36260.0
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 113,
-    "inscriptions": 178,
-    "ht": 78095.0
+    "commandes": 112,
+    "inscriptions": 175,
+    "ht": 77147.5
    }
   ],
   "parMois": [
@@ -4434,14 +4430,14 @@
     "canaux": {
      "Recherche Google (SEO)": 36,
      "Meta (pub)": 4,
-     "Direct / inconnu": 84,
-     "Sites référents": 34,
-     "Courriel": 68
+     "Direct / inconnu": 83,
+     "Sites référents": 33,
+     "Courriel": 69
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4456,7 +4452,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 12
+    "commandes": 13
    },
    {
     "canal": "Sites référents",
@@ -4522,7 +4518,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 107
+    "commandes": 108
    },
    {
     "page": "/",
