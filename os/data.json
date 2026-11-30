@@ -300,10 +300,18 @@
  "infolettres": {
   "derniers": [
    {
+    "date": "2026-11-30",
+    "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
+    "envoyes": 18960,
+    "ouverture": 5.5,
+    "clic": 0.5,
+    "desabonnements": 12
+   },
+   {
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.6,
+    "ouverture": 26.7,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -311,7 +319,7 @@
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 28.7,
+    "ouverture": 28.8,
     "clic": 4.1,
     "desabonnements": 24
    },
@@ -386,14 +394,6 @@
     "ouverture": 35.5,
     "clic": 3.1,
     "desabonnements": 0
-   },
-   {
-    "date": "2026-11-09",
-    "nom": "Expo MTL 9 nov. 2026 (J-3)",
-    "envoyes": 18610,
-    "ouverture": 30.4,
-    "clic": 1.5,
-    "desabonnements": 14
    }
   ],
   "base": {
@@ -402,10 +402,10 @@
    "releve": "19 nov., 17 h"
   },
   "sept_jours": {
-   "livraison": 99.6,
-   "ouverture": 29.0,
-   "clics": 3.2,
-   "ctor": 11.1,
+   "livraison": 98.8,
+   "ouverture": 23.3,
+   "clics": 2.6,
+   "ctor": 11.0,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -421,16 +421,28 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T07:43-05:00",
+  "releve": "2026-11-30T08:13-05:00",
   "alertes": [],
   "tous": [
+   {
+    "id": 730130,
+    "date": "2026-11-30",
+    "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
+    "categorie": "Expos",
+    "envoyes": 18960,
+    "ouverture": 5.5,
+    "clic": 0.5,
+    "desabonnements": 12,
+    "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2730/q3pQKc/vf26-formateur-lanthier.png",
+    "apercu": "nl/730130.html"
+   },
    {
     "id": 730129,
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.6,
+    "ouverture": 26.7,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -442,7 +454,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Expos",
     "envoyes": 19651,
-    "ouverture": 28.7,
+    "ouverture": 28.8,
     "clic": 4.1,
     "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -2370,7 +2382,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 7 h 58",
+  "releve": "30 nov. 2026, 8 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2392,8 +2404,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 44,
-      "ventes": 30745.0
+      "commandes": 45,
+      "ventes": 30952.5
      },
      {
       "canal": "Sites référents",
@@ -2404,8 +2416,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 18350.0
+      "commandes": 32,
+      "ventes": 18142.5
      },
      {
       "canal": "Pubs Meta",
@@ -2440,8 +2452,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 29,
-      "ventes": 18645.0
+      "commandes": 30,
+      "ventes": 18852.5
      },
      {
       "canal": "Sites référents",
@@ -2452,8 +2464,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 6350.0
+      "commandes": 13,
+      "ventes": 6142.5
      },
      {
       "canal": "Pubs Meta",
@@ -2488,8 +2500,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 25,
-      "ventes": 16505.0
+      "commandes": 26,
+      "ventes": 16712.5
      },
      {
       "canal": "Sites référents",
@@ -2500,8 +2512,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 9,
-      "ventes": 5625.0
+      "commandes": 8,
+      "ventes": 5417.5
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3735,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T07:58-05:00",
+  "releve": "2026-11-30T08:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4286,11 +4298,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T07:58-05:00",
+  "releve": "2026-11-30T08:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 249,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4306,9 +4318,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 71,
-    "inscriptions": 108,
-    "ht": 52750.0
+    "commandes": 72,
+    "inscriptions": 109,
+    "ht": 52957.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4330,9 +4342,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 68,
-    "inscriptions": 99,
-    "ht": 44440.0
+    "commandes": 67,
+    "inscriptions": 98,
+    "ht": 44232.5
    }
   ],
   "derniereVisite": [
@@ -4389,8 +4401,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
