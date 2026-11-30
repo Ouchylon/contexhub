@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.2,
+    "ouverture": 26.3,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T19:13-05:00",
+  "releve": "2026-11-29T19:43-05:00",
   "alertes": [],
   "tous": [
    {
@@ -430,7 +430,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.2,
+    "ouverture": 26.3,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 19 h 28",
+  "releve": "29 nov. 2026, 19 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-30",
     "au": "2026-11-29",
     "total": {
-     "commandes": 177,
-     "ventes": 119132.5
+     "commandes": 178,
+     "ventes": 119502.5
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 32,
-      "ventes": 18142.5
+      "commandes": 33,
+      "ventes": 18512.5
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-22",
     "au": "2026-11-29",
     "total": {
-     "commandes": 120,
-     "ventes": 76872.5
+     "commandes": 121,
+     "ventes": 77242.5
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 6512.5
      },
      {
       "canal": "Pubs Meta",
@@ -2475,8 +2475,8 @@
     "du": "2026-11-27",
     "au": "2026-11-29",
     "total": {
-     "commandes": 98,
-     "ventes": 64497.5
+     "commandes": 99,
+     "ventes": 64867.5
     },
     "canaux": [
      {
@@ -2500,8 +2500,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 5787.5
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T19:28-05:00",
+  "releve": "2026-11-29T19:43-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4005,9 +4005,9 @@
    },
    {
     "date": "2026-11-29",
-    "ht": 3652.5,
-    "ttc": 4199.5,
-    "commandes": 4
+    "ht": 4022.5,
+    "ttc": 4624.91,
+    "commandes": 5
    }
   ],
   "produits": [
@@ -4028,12 +4028,12 @@
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "titre": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 13
    },
    {
-    "titre": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 12
+    "titre": "2026-11-05***Inspection générale d’un immeuble",
+    "inscriptions": 13
    },
    {
     "titre": "2026-11-20***Dommages structuraux",
@@ -4290,11 +4290,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T19:28-05:00",
+  "releve": "2026-11-29T19:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 245,
-  "sansParcours": 10,
+  "commandes": 246,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4334,9 +4334,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 66,
-    "inscriptions": 93,
-    "ht": 42552.5
+    "commandes": 67,
+    "inscriptions": 94,
+    "ht": 42922.5
    }
   ],
   "derniereVisite": [
@@ -4366,9 +4366,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 93,
-    "inscriptions": 141,
-    "ht": 66252.5
+    "commandes": 94,
+    "inscriptions": 142,
+    "ht": 66622.5
    }
   ],
   "parMois": [
@@ -4393,7 +4393,7 @@
     "canaux": {
      "Recherche Google (SEO)": 29,
      "Meta (pub)": 3,
-     "Direct / inconnu": 63,
+     "Direct / inconnu": 64,
      "Sites référents": 29,
      "Courriel": 53
     }
@@ -4712,8 +4712,8 @@
     "inscriptions": 3
    },
    {
-    "canal": "Courriel",
-    "formation": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 3
    }
   ]
