@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T11:28-05:00",
+ "releve": "2026-11-30T11:43-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -216,10 +216,10 @@
     },
     {
      "t": "2026-11-30T11:00-05:00",
-     "commandes": 3,
-     "ht": 1772.5,
-     "ttc": 2037.94,
-     "qte": 4
+     "commandes": 8,
+     "ht": 4437.5,
+     "ttc": 5102.07,
+     "qte": 13
     }
    ]
   },
@@ -548,6 +548,12 @@
    "ht": 3700.0
   },
   {
+   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+   "date": "2027-05-20",
+   "inscriptions": 10,
+   "ht": 2075.0
+  },
+  {
    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
    "date": "2027-02-10",
    "inscriptions": 9,
@@ -572,14 +578,8 @@
    "ht": 3262.5
   },
   {
-   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-   "date": "2027-05-20",
-   "inscriptions": 9,
-   "ht": 1867.5
-  },
-  {
-   "titre": "Inspection générale d’un immeuble",
-   "date": "2027-03-16",
+   "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+   "date": "2027-03-17",
    "inscriptions": 8,
    "ht": 2960.0
   }
