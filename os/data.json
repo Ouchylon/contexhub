@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.5,
+    "ouverture": 31.6,
     "clic": 3.8,
     "desabonnements": 20
    },
@@ -405,7 +405,7 @@
    "livraison": 99.6,
    "ouverture": 28.8,
    "clics": 3.2,
-   "ctor": 11.2,
+   "ctor": 11.1,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T18:43-05:00",
+  "releve": "2026-11-29T19:13-05:00",
   "alertes": [],
   "tous": [
    {
@@ -454,7 +454,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.5,
+    "ouverture": 31.6,
     "clic": 3.8,
     "desabonnements": 20,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 18 h 58",
+  "releve": "29 nov. 2026, 19 h 13",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T18:58-05:00",
+  "releve": "2026-11-29T19:13-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4290,7 +4290,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T18:58-05:00",
+  "releve": "2026-11-29T19:13-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 245,
