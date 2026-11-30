@@ -302,16 +302,16 @@
    {
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
-    "envoyes": 19593,
-    "ouverture": 11.5,
-    "clic": 0.7,
-    "desabonnements": 27
+    "envoyes": 19595,
+    "ouverture": 12.6,
+    "clic": 0.8,
+    "desabonnements": 29
    },
    {
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 26.9,
+    "ouverture": 27.0,
     "clic": 1.7,
     "desabonnements": 22
    },
@@ -319,7 +319,7 @@
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 28.8,
+    "ouverture": 28.9,
     "clic": 4.1,
     "desabonnements": 24
    },
@@ -403,7 +403,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 24.8,
+   "ouverture": 25.0,
    "clics": 2.6,
    "ctor": 10.5,
    "desabonnements": 0.1
@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T09:28-05:00",
+  "releve": "2026-11-30T09:58-05:00",
   "alertes": [],
   "tous": [
    {
@@ -429,10 +429,10 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Expos",
-    "envoyes": 19593,
-    "ouverture": 11.5,
-    "clic": 0.7,
-    "desabonnements": 27,
+    "envoyes": 19595,
+    "ouverture": 12.6,
+    "clic": 0.8,
+    "desabonnements": 29,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2730/q3pQKc/vf26-formateur-lanthier.png",
     "apercu": "nl/730130.html"
    },
@@ -442,7 +442,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 26.9,
+    "ouverture": 27.0,
     "clic": 1.7,
     "desabonnements": 22,
     "vignette": null,
@@ -454,7 +454,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Expos",
     "envoyes": 19651,
-    "ouverture": 28.8,
+    "ouverture": 28.9,
     "clic": 4.1,
     "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -2394,7 +2394,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 9 h 43",
+  "releve": "30 nov. 2026, 9 h 58",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2403,15 +2403,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 197,
-     "ventes": 132537.5
+     "commandes": 198,
+     "ventes": 133647.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 75,
-      "ventes": 49327.5
+      "commandes": 76,
+      "ventes": 49950.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2429,7 +2429,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 37,
-      "ventes": 21277.5
+      "ventes": 21765.0
      },
      {
       "canal": "Pubs Meta",
@@ -2451,15 +2451,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 137,
-     "ventes": 88102.5
+     "commandes": 138,
+     "ventes": 89212.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 63,
-      "ventes": 41867.5
+      "commandes": 64,
+      "ventes": 42490.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2477,7 +2477,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 18,
-      "ventes": 9277.5
+      "ventes": 9765.0
      },
      {
       "canal": "Pubs Meta",
@@ -2499,15 +2499,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 118,
-     "ventes": 77902.5
+     "commandes": 119,
+     "ventes": 79012.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 61,
-      "ventes": 39402.5
+      "commandes": 62,
+      "ventes": 40025.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2525,7 +2525,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 13,
-      "ventes": 8552.5
+      "ventes": 9040.0
      },
      {
       "canal": "Pubs Meta",
@@ -2552,8 +2552,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 6,
-    "ventes": 3790.0
+    "commandes": 7,
+    "ventes": 4412.5
    },
    {
     "canal": "Infolettres",
@@ -3753,7 +3753,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T09:43-05:00",
+  "releve": "2026-11-30T09:58-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4035,9 +4035,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 11147.5,
-    "ttc": 12816.96,
-    "commandes": 17
+    "ht": 12257.5,
+    "ttc": 14093.18,
+    "commandes": 18
    }
   ],
   "produits": [
@@ -4072,6 +4072,10 @@
    {
     "titre": "2026-11-20***Dommages structuraux",
     "inscriptions": 12
+   },
+   {
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 10
    },
    {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
@@ -4127,10 +4131,6 @@
    },
    {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 7
    },
    {
@@ -4320,11 +4320,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T09:43-05:00",
+  "releve": "2026-11-30T09:58-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 264,
-  "sansParcours": 12,
+  "commandes": 265,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4334,9 +4334,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 84,
-    "inscriptions": 139,
-    "ht": 56812.5
+    "commandes": 85,
+    "inscriptions": 142,
+    "ht": 57435.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4366,7 +4366,7 @@
     "canal": "Direct / inconnu",
     "commandes": 73,
     "inscriptions": 108,
-    "ht": 47575.0
+    "ht": 48062.5
    }
   ],
   "derniereVisite": [
@@ -4378,9 +4378,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 65,
-    "inscriptions": 100,
-    "ht": 39845.0
+    "commandes": 66,
+    "inscriptions": 103,
+    "ht": 40467.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4398,7 +4398,7 @@
     "canal": "Direct / inconnu",
     "commandes": 101,
     "inscriptions": 155,
-    "ht": 69787.5
+    "ht": 70275.0
    }
   ],
   "parMois": [
@@ -4419,7 +4419,7 @@
      "Meta (pub)": 4,
      "Direct / inconnu": 72,
      "Sites référents": 31,
-     "Courriel": 59
+     "Courriel": 60
     }
    }
   ],
@@ -4444,7 +4444,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 6
+    "commandes": 7
    },
    {
     "canal": "Courriel",
@@ -4505,7 +4505,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 90
+    "commandes": 92
    },
    {
     "page": "/",
@@ -4567,6 +4567,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 8
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
@@ -4608,11 +4613,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 5
    },
    {
