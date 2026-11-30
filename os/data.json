@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 15 h 44",
+  "releve": "30 nov. 2026, 15 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,27 +2396,27 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 257,
-     "ventes": 169272.5
+     "commandes": 260,
+     "ventes": 173062.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 96,
-      "ventes": 62917.5
+      "commandes": 98,
+      "ventes": 64027.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 64,
-      "ventes": 42497.5
+      "commandes": 65,
+      "ventes": 43607.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 53,
-      "ventes": 30480.0
+      "ventes": 32050.0
      },
      {
       "canal": "Sites référents",
@@ -2444,27 +2444,27 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 196,
-     "ventes": 124837.5
+     "commandes": 199,
+     "ventes": 128627.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 84,
-      "ventes": 55457.5
+      "commandes": 86,
+      "ventes": 56567.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 49,
-      "ventes": 30397.5
+      "commandes": 50,
+      "ventes": 31507.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 33,
-      "ventes": 18480.0
+      "ventes": 20050.0
      },
      {
       "canal": "Sites référents",
@@ -2492,27 +2492,27 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 178,
-     "ventes": 114637.5
+     "commandes": 181,
+     "ventes": 118427.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 82,
-      "ventes": 52992.5
+      "commandes": 84,
+      "ventes": 54102.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 45,
-      "ventes": 28257.5
+      "commandes": 46,
+      "ventes": 29367.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 29,
-      "ventes": 17755.0
+      "ventes": 19325.0
      },
      {
       "canal": "Sites référents",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 18,
-    "ventes": 12000.0
+    "commandes": 20,
+    "ventes": 13110.0
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T15:44-05:00",
+  "releve": "2026-11-30T15:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 48090.0,
-    "ttc": 55291.9,
-    "commandes": 78
+    "ht": 51880.0,
+    "ttc": 59649.48,
+    "commandes": 81
    }
   ],
   "produits": [
@@ -4039,7 +4039,7 @@
    },
    {
     "titre": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 20
+    "inscriptions": 21
    },
    {
     "titre": "2027-02-18***Estimation et planification budgétaire",
@@ -4062,6 +4062,10 @@
     "inscriptions": 15
    },
    {
+    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 14
+   },
+   {
     "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 13
    },
@@ -4074,23 +4078,23 @@
     "inscriptions": 12
    },
    {
-    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "titre": "2026-11-20***Dommages structuraux",
     "inscriptions": 12
    },
    {
-    "titre": "2026-11-20***Dommages structuraux",
-    "inscriptions": 12
+    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 11
    },
    {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 11
    },
    {
-    "titre": "2027-02-02***Introduction à la structure de bâtiments",
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 10
    },
    {
-    "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "titre": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 10
    },
    {
@@ -4104,10 +4108,6 @@
    {
     "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 10
-   },
-   {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 9
    },
    {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
@@ -4158,6 +4158,10 @@
     "inscriptions": 7
    },
    {
+    "titre": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 6
+   },
+   {
     "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 6
    },
@@ -4190,10 +4194,6 @@
     "inscriptions": 5
    },
    {
-    "titre": "2027-01-19***Management humain dans la gestion de projet",
-    "inscriptions": 5
-   },
-   {
     "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
     "inscriptions": 5
    },
@@ -4212,6 +4212,10 @@
    {
     "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 5
+   },
+   {
+    "titre": "2027-04-02***La force du travail collaboratif",
+    "inscriptions": 4
    },
    {
     "titre": "2027-05-05***Acoustique et insonorisation",
@@ -4254,7 +4258,7 @@
     "inscriptions": 4
    },
    {
-    "titre": "2027-04-02***La force du travail collaboratif",
+    "titre": "2027-04-01***Gestion de projet appliquée (Formation sur 2 jours)",
     "inscriptions": 3
    },
    {
@@ -4268,6 +4272,10 @@
    {
     "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 3
+   },
+   {
+    "titre": "2027-04-06***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
+    "inscriptions": 2
    },
    {
     "titre": "2027-05-26***Moisissures : contamination, investigation et réhabilitation",
@@ -4306,14 +4314,6 @@
     "inscriptions": 2
    },
    {
-    "titre": "2027-04-06***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
-    "inscriptions": 1
-   },
-   {
-    "titre": "2027-04-01***Gestion de projet appliquée (Formation sur 2 jours)",
-    "inscriptions": 1
-   },
-   {
     "titre": "2027-03-23***Mécanique des sols",
     "inscriptions": 1
    },
@@ -4332,10 +4332,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T15:44-05:00",
+  "releve": "2026-11-30T15:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 323,
+  "commandes": 326,
   "sansParcours": 13,
   "premiereVisite": [
    {
@@ -4346,15 +4346,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 107,
-    "inscriptions": 183,
-    "ht": 72045.0
+    "commandes": 109,
+    "inscriptions": 186,
+    "ht": 73155.0
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 88,
-    "inscriptions": 135,
-    "ht": 62907.5
+    "commandes": 89,
+    "inscriptions": 138,
+    "ht": 64017.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4377,8 +4377,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 95,
-    "inscriptions": 143,
-    "ht": 60145.0
+    "inscriptions": 147,
+    "ht": 61715.0
    }
   ],
   "derniereVisite": [
@@ -4390,15 +4390,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 79,
-    "inscriptions": 126,
-    "ht": 48912.5
+    "commandes": 81,
+    "inscriptions": 129,
+    "ht": 50022.5
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 54,
-    "inscriptions": 82,
-    "ht": 38227.5
+    "commandes": 55,
+    "inscriptions": 85,
+    "ht": 39337.5
    },
    {
     "canal": "Sites référents",
@@ -4409,8 +4409,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 134,
-    "inscriptions": 211,
-    "ht": 89932.5
+    "inscriptions": 215,
+    "ht": 91502.5
    }
   ],
   "parMois": [
@@ -4427,16 +4427,16 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 39,
+     "Recherche Google (SEO)": 40,
      "Meta (pub)": 4,
      "Direct / inconnu": 105,
      "Sites référents": 36,
-     "Courriel": 73
+     "Courriel": 75
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4445,13 +4445,13 @@
    },
    {
     "canal": "Courriel",
-    "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 17
+    "campagne": "cyber_lundi_30_11_26",
+    "commandes": 18
    },
    {
     "canal": "Courriel",
-    "campagne": "cyber_lundi_30_11_26",
-    "commandes": 16
+    "campagne": "teaser_vendredi_fou_26_11_26",
+    "commandes": 17
    },
    {
     "canal": "Sites référents",
@@ -4517,7 +4517,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 113
+    "commandes": 116
    },
    {
     "page": "/",
@@ -4584,8 +4584,8 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 8
+    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 9
    },
    {
     "canal": "Direct / inconnu",
@@ -4593,7 +4593,17 @@
     "inscriptions": 8
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 7
+   },
+   {
     "canal": "Courriel",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 7
    },
@@ -4604,12 +4614,12 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-    "inscriptions": 7
+    "formation": "2026-11-05***Inspection générale d’un immeuble",
+    "inscriptions": 6
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2026-11-05***Inspection générale d’un immeuble",
+    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 6
    },
    {
@@ -4624,12 +4634,12 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "formation": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 6
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-02***Introduction à la structure de bâtiments",
+    "canal": "Courriel",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
    {
@@ -4659,17 +4669,7 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-11-26***Acoustique et insonorisation",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 5
    },
    {
@@ -4719,11 +4719,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 4
    },
@@ -4753,8 +4748,13 @@
     "inscriptions": 4
    },
    {
+    "canal": "Recherche Google (SEO)",
+    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 4
+   },
+   {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 4
    }
   ]
