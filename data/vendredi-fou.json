@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T08:43-05:00",
+ "releve": "2026-11-30T08:58-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -195,10 +195,10 @@
     },
     {
      "t": "2026-11-30T08:00-05:00",
-     "commandes": 7,
-     "ht": 4622.5,
-     "ttc": 5314.75,
-     "qte": 11
+     "commandes": 11,
+     "ht": 7982.5,
+     "ttc": 9177.95,
+     "qte": 21
     }
    ]
   },
@@ -517,8 +517,8 @@
   {
    "titre": "Partie 9: les incontournables",
    "date": "2027-01-20",
-   "inscriptions": 10,
-   "ht": 3700.0
+   "inscriptions": 11,
+   "ht": 4070.0
   },
   {
    "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -539,28 +539,28 @@
    "ht": 3262.5
   },
   {
+   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+   "date": "2027-05-20",
+   "inscriptions": 8,
+   "ht": 1660.0
+  },
+  {
    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
    "date": "2027-02-10",
    "inscriptions": 7,
    "ht": 4637.5
   },
   {
-   "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-   "date": "2026-12-09",
+   "titre": "Bâtiment durable, cycle de vie et choix de matériaux",
+   "date": "2026-12-10",
    "inscriptions": 7,
    "ht": 2537.5
   },
   {
-   "titre": "Moyens d’évacuation, CCQ 2020",
-   "date": "2027-01-15",
+   "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+   "date": "2026-12-09",
    "inscriptions": 7,
-   "ht": 1452.5
-  },
-  {
-   "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-   "date": "2027-05-20",
-   "inscriptions": 7,
-   "ht": 1452.5
+   "ht": 2537.5
   }
  ]
 }
