@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 7 h 43",
+  "releve": "30 nov. 2026, 7 h 58",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2379,8 +2379,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 181,
-     "ventes": 121752.5
+     "commandes": 182,
+     "ventes": 121960.0
     },
     "canaux": [
      {
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 32,
-      "ventes": 18142.5
+      "commandes": 33,
+      "ventes": 18350.0
      },
      {
       "canal": "Pubs Meta",
@@ -2427,8 +2427,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 122,
-     "ventes": 78042.5
+     "commandes": 123,
+     "ventes": 78250.0
     },
     "canaux": [
      {
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 13,
-      "ventes": 6142.5
+      "commandes": 14,
+      "ventes": 6350.0
      },
      {
       "canal": "Pubs Meta",
@@ -2475,8 +2475,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 102,
-     "ventes": 67117.5
+     "commandes": 103,
+     "ventes": 67325.0
     },
     "canaux": [
      {
@@ -2500,8 +2500,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 8,
-      "ventes": 5417.5
+      "commandes": 9,
+      "ventes": 5625.0
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T07:43-05:00",
+  "releve": "2026-11-30T07:58-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4005,9 +4005,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 362.5,
-    "ttc": 416.79,
-    "commandes": 1
+    "ht": 570.0,
+    "ttc": 655.37,
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4180,6 +4180,10 @@
     "inscriptions": 4
    },
    {
+    "titre": "2027-02-12***Toitures : Matériaux et systèmes",
+    "inscriptions": 3
+   },
+   {
     "titre": "2027-02-24***Rapport d’expertise et témoignage au tribunal",
     "inscriptions": 3
    },
@@ -4217,10 +4221,6 @@
    },
    {
     "titre": "2027-03-11***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-02-12***Toitures : Matériaux et systèmes",
     "inscriptions": 2
    },
    {
@@ -4286,11 +4286,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T07:43-05:00",
+  "releve": "2026-11-30T07:58-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 248,
-  "sansParcours": 10,
+  "commandes": 249,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4330,9 +4330,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 67,
-    "inscriptions": 98,
-    "ht": 44232.5
+    "commandes": 68,
+    "inscriptions": 99,
+    "ht": 44440.0
    }
   ],
   "derniereVisite": [
@@ -4362,9 +4362,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 94,
-    "inscriptions": 142,
-    "ht": 65505.0
+    "commandes": 95,
+    "inscriptions": 143,
+    "ht": 65712.5
    }
   ],
   "parMois": [
@@ -4383,7 +4383,7 @@
     "canaux": {
      "Recherche Google (SEO)": 31,
      "Meta (pub)": 3,
-     "Direct / inconnu": 65,
+     "Direct / inconnu": 66,
      "Sites référents": 29,
      "Courriel": 53
     }
