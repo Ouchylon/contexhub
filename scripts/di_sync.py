@@ -130,7 +130,7 @@ for idm, a in agg.items():
     nom = names.get(idm) or ""
     ap, th = previews.get(idm, (None, None))
     tous.append({"id": idm, "date": a["d"][:10].replace(".", "-"), "nom": nom,
-                 "categorie": "Formations" if re.search(r"hebdo|formation", nom, re.I) else "Expos",
+                 "categorie": "Formations" if re.search(r"hebdo|formation|vendredi fou|cyber lundi|avant-go", nom, re.I) else "Expos",
                  "envoyes": a["dl"], "ouverture": round(100 * a["op"] / a["dl"], 1) if a["dl"] else None,
                  "clic": round(100 * a["cl"] / a["dl"], 1) if a["dl"] else None,
                  "desabonnements": a["ou"], "vignette": th, "apercu": ap})

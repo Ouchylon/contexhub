@@ -410,13 +410,13 @@
   },
   "prochains": [
    {
-    "date": "2026-11-27",
-    "nom": "Vendredi fou",
+    "date": "2026-12-01",
+    "nom": "Hebdo Formations · formations de décembre",
     "statut": "À préparer"
    },
    {
-    "date": "2026-11-30",
-    "nom": "Cyber lundi",
+    "date": "2026-12-08",
+    "nom": "Hebdo Formations",
     "statut": "À préparer"
    }
   ],
@@ -428,7 +428,7 @@
     "id": 730130,
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
-    "categorie": "Expos",
+    "categorie": "Formations",
     "envoyes": 19595,
     "ouverture": 12.6,
     "clic": 0.8,
@@ -445,14 +445,14 @@
     "ouverture": 27.0,
     "clic": 1.7,
     "desabonnements": 22,
-    "vignette": null,
+    "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
     "apercu": "nl/730129.html"
    },
    {
     "id": 730131,
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
-    "categorie": "Expos",
+    "categorie": "Formations",
     "envoyes": 19651,
     "ouverture": 28.9,
     "clic": 4.1,
