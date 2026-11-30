@@ -421,7 +421,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-29T20:13-05:00",
+  "releve": "2026-11-29T20:43-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2370,7 +2370,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "29 nov. 2026, 20 h 28",
+  "releve": "29 nov. 2026, 20 h 43",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2392,8 +2392,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 42,
-      "ventes": 28702.5
+      "commandes": 43,
+      "ventes": 30382.5
      },
      {
       "canal": "Sites référents",
@@ -2404,8 +2404,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 33,
-      "ventes": 19822.5
+      "commandes": 32,
+      "ventes": 18142.5
      },
      {
       "canal": "Pubs Meta",
@@ -2440,8 +2440,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 28,
-      "ventes": 17327.5
+      "commandes": 29,
+      "ventes": 19007.5
      },
      {
       "canal": "Sites référents",
@@ -2452,8 +2452,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 14,
-      "ventes": 7822.5
+      "commandes": 13,
+      "ventes": 6142.5
      },
      {
       "canal": "Pubs Meta",
@@ -2488,8 +2488,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 23,
-      "ventes": 14462.5
+      "commandes": 24,
+      "ventes": 16142.5
      },
      {
       "canal": "Sites référents",
@@ -2500,8 +2500,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 9,
-      "ventes": 7097.5
+      "commandes": 8,
+      "ventes": 5417.5
      },
      {
       "canal": "Pubs Meta",
@@ -3723,7 +3723,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-29T20:28-05:00",
+  "releve": "2026-11-29T20:43-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4290,11 +4290,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-29T20:28-05:00",
+  "releve": "2026-11-29T20:43-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 247,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4354,9 +4354,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 45,
-    "inscriptions": 66,
-    "ht": 32415.0
+    "commandes": 46,
+    "inscriptions": 71,
+    "ht": 34095.0
    },
    {
     "canal": "Sites référents",
@@ -4366,9 +4366,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 95,
-    "inscriptions": 147,
-    "ht": 68302.5
+    "commandes": 94,
+    "inscriptions": 142,
+    "ht": 66622.5
    }
   ],
   "parMois": [
@@ -4391,16 +4391,16 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 29,
+     "Recherche Google (SEO)": 30,
      "Meta (pub)": 3,
-     "Direct / inconnu": 65,
+     "Direct / inconnu": 64,
      "Sites référents": 29,
      "Courriel": 53
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4476,7 +4476,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 82
+    "commandes": 83
    },
    {
     "page": "/",
@@ -4642,8 +4642,8 @@
     "inscriptions": 4
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "canal": "Recherche Google (SEO)",
+    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 4
    },
    {
@@ -4687,11 +4687,6 @@
     "inscriptions": 3
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 3
-   },
-   {
     "canal": "Meta (pub)",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 3
@@ -4714,6 +4709,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
+    "inscriptions": 3
+   },
+   {
+    "canal": "Courriel",
+    "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 3
    }
   ]
