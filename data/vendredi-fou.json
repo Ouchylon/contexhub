@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T10:28-05:00",
+ "releve": "2026-11-30T10:43-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -209,10 +209,10 @@
     },
     {
      "t": "2026-11-30T10:00-05:00",
-     "commandes": 6,
-     "ht": 4615.0,
-     "ttc": 5306.14,
-     "qte": 13
+     "commandes": 11,
+     "ht": 8685.0,
+     "ttc": 9985.65,
+     "qte": 24
     }
    ]
   },
@@ -525,8 +525,8 @@
   {
    "titre": "Enveloppe du bâtiment : notions fondamentales et critères de performance",
    "date": "2027-01-14",
-   "inscriptions": 14,
-   "ht": 5180.0
+   "inscriptions": 15,
+   "ht": 5550.0
   },
   {
    "titre": "Partie 9: les incontournables",
@@ -571,10 +571,10 @@
    "ht": 2960.0
   },
   {
-   "titre": "Bâtiment durable, cycle de vie et choix de matériaux",
-   "date": "2026-12-10",
+   "titre": "Estimation et planification budgétaire",
+   "date": "2027-02-18",
    "inscriptions": 7,
-   "ht": 2537.5
+   "ht": 2590.0
   }
  ]
 }
