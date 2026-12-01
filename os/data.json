@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 19.1,
+    "ouverture": 19.5,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.9,
+   "ouverture": 27.0,
    "clics": 2.7,
    "ctor": 10.0,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T20:59-05:00",
+  "releve": "2026-11-30T21:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 19.1,
+    "ouverture": 19.5,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 21 h 14",
+  "releve": "30 nov. 2026, 21 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 304,
-     "ventes": 207735.0
+     "commandes": 307,
+     "ventes": 209922.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 110,
-      "ventes": 72950.0
+      "commandes": 111,
+      "ventes": 73320.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 60,
-      "ventes": 35147.5
+      "commandes": 62,
+      "ventes": 36965.0
      },
      {
       "canal": "Sites référents",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 242,
-     "ventes": 162575.0
+     "commandes": 245,
+     "ventes": 164762.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 98,
-      "ventes": 65490.0
+      "commandes": 99,
+      "ventes": 65860.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 44112.5
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 42,
+      "ventes": 24965.0
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 33,
       "ventes": 23785.0
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 40,
-      "ventes": 23147.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 225,
-     "ventes": 153100.0
+     "commandes": 228,
+     "ventes": 155287.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 96,
-      "ventes": 63025.0
+      "commandes": 97,
+      "ventes": 63395.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 22422.5
+      "commandes": 38,
+      "ventes": 24240.0
      },
      {
       "canal": "Sites référents",
@@ -2539,8 +2539,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 27,
-    "ventes": 18157.5
+    "commandes": 28,
+    "ventes": 18527.5
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T21:14-05:00",
+  "releve": "2026-11-30T21:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 86552.5,
-    "ttc": 99515.07,
-    "commandes": 125
+    "ht": 88740.0,
+    "ttc": 102030.17,
+    "commandes": 128
    }
   ],
   "produits": [
@@ -4047,15 +4047,15 @@
    },
    {
     "titre": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 19
+    "inscriptions": 20
    },
    {
     "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 19
+    "inscriptions": 20
    },
    {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 18
+    "inscriptions": 19
    },
    {
     "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
@@ -4078,6 +4078,10 @@
     "inscriptions": 15
    },
    {
+    "titre": "2027-02-04***Devis sur plan",
+    "inscriptions": 13
+   },
+   {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 13
    },
@@ -4086,7 +4090,7 @@
     "inscriptions": 13
    },
    {
-    "titre": "2027-02-04***Devis sur plan",
+    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 12
    },
    {
@@ -4103,10 +4107,6 @@
    },
    {
     "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 11
-   },
-   {
-    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 11
    },
    {
@@ -4174,6 +4174,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 7
    },
@@ -4188,10 +4192,6 @@
    {
     "titre": "2027-01-22***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 7
-   },
-   {
-    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
-    "inscriptions": 6
    },
    {
     "titre": "2027-03-16***Droit de la construction (Formation sur 2 jours)",
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T21:14-05:00",
+  "releve": "2026-11-30T21:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 370,
-  "sansParcours": 10,
+  "commandes": 373,
+  "sansParcours": 12,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4358,9 +4358,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 122,
-    "inscriptions": 214,
-    "ht": 82817.5
+    "commandes": 123,
+    "inscriptions": 215,
+    "ht": 83187.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4388,9 +4388,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 105,
-    "inscriptions": 164,
-    "ht": 68565.0
+    "commandes": 107,
+    "inscriptions": 169,
+    "ht": 70382.5
    }
   ],
   "derniereVisite": [
@@ -4402,9 +4402,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 88,
-    "inscriptions": 144,
-    "ht": 55070.0
+    "commandes": 89,
+    "inscriptions": 145,
+    "ht": 55440.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 156,
-    "inscriptions": 257,
-    "ht": 107230.0
+    "commandes": 158,
+    "inscriptions": 262,
+    "ht": 109047.5
    }
   ],
   "parMois": [
@@ -4441,23 +4441,23 @@
     "canaux": {
      "Recherche Google (SEO)": 47,
      "Meta (pub)": 7,
-     "Direct / inconnu": 127,
+     "Direct / inconnu": 129,
      "Sites référents": 41,
-     "Courriel": 82
+     "Courriel": 83
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
-    "campagne": "vendredi_fou_27_11_26",
-    "commandes": 25
+    "campagne": "cyber_lundi_30_11_26",
+    "commandes": 26
    },
    {
     "canal": "Courriel",
-    "campagne": "cyber_lundi_30_11_26",
+    "campagne": "vendredi_fou_27_11_26",
     "commandes": 25
    },
    {
@@ -4600,6 +4600,11 @@
     "inscriptions": 9
    },
    {
+    "canal": "Courriel",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 9
+   },
+   {
     "canal": "Direct / inconnu",
     "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 9
@@ -4611,11 +4616,6 @@
    },
    {
     "canal": "Courriel",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 8
-   },
-   {
-    "canal": "Courriel",
     "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 8
    },
@@ -4623,6 +4623,21 @@
     "canal": "Direct / inconnu",
     "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 8
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-04***Devis sur plan",
+    "inscriptions": 8
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 8
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 7
    },
    {
     "canal": "Direct / inconnu",
@@ -4646,27 +4661,12 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-04***Devis sur plan",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 6
    },
    {
@@ -4730,6 +4730,11 @@
     "inscriptions": 5
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+    "inscriptions": 5
+   },
+   {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 5
@@ -4762,11 +4767,6 @@
    {
     "canal": "Sites référents",
     "formation": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-01***Toitures : entretien et maintenance",
     "inscriptions": 4
    }
   ]
