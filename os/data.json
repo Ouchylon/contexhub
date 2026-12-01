@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 20 h 59",
+  "releve": "30 nov. 2026, 21 h 14",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2403,8 +2403,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 109,
-      "ventes": 71277.5
+      "commandes": 110,
+      "ventes": 72950.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 61,
-      "ventes": 36820.0
+      "commandes": 60,
+      "ventes": 35147.5
      },
      {
       "canal": "Sites référents",
@@ -2451,8 +2451,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 97,
-      "ventes": 63817.5
+      "commandes": 98,
+      "ventes": 65490.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 44112.5
      },
      {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 41,
-      "ventes": 24820.0
-     },
-     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 33,
       "ventes": 23785.0
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 40,
+      "ventes": 23147.5
      },
      {
       "canal": "Pubs Meta",
@@ -2499,8 +2499,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 95,
-      "ventes": 61352.5
+      "commandes": 96,
+      "ventes": 63025.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 37,
-      "ventes": 24095.0
+      "commandes": 36,
+      "ventes": 22422.5
      },
      {
       "canal": "Sites référents",
@@ -2538,15 +2538,15 @@
    },
    {
     "canal": "Infolettres",
-    "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 24,
-    "ventes": 17477.5
+    "campagne": "cyber_lundi_30_11_26",
+    "commandes": 27,
+    "ventes": 18157.5
    },
    {
     "canal": "Infolettres",
-    "campagne": "cyber_lundi_30_11_26",
-    "commandes": 26,
-    "ventes": 16485.0
+    "campagne": "teaser_vendredi_fou_26_11_26",
+    "commandes": 24,
+    "ventes": 17477.5
    },
    {
     "canal": "Pubs Meta",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T20:59-05:00",
+  "releve": "2026-11-30T21:14-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T20:59-05:00",
+  "releve": "2026-11-30T21:14-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 370,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4358,9 +4358,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 121,
-    "inscriptions": 209,
-    "ht": 81145.0
+    "commandes": 122,
+    "inscriptions": 214,
+    "ht": 82817.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4388,9 +4388,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 106,
-    "inscriptions": 169,
-    "ht": 70237.5
+    "commandes": 105,
+    "inscriptions": 164,
+    "ht": 68565.0
    }
   ],
   "derniereVisite": [
@@ -4402,9 +4402,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 87,
-    "inscriptions": 139,
-    "ht": 53397.5
+    "commandes": 88,
+    "inscriptions": 144,
+    "ht": 55070.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 157,
-    "inscriptions": 262,
-    "ht": 108902.5
+    "commandes": 156,
+    "inscriptions": 257,
+    "ht": 107230.0
    }
   ],
   "parMois": [
@@ -4441,14 +4441,14 @@
     "canaux": {
      "Recherche Google (SEO)": 47,
      "Meta (pub)": 7,
-     "Direct / inconnu": 128,
+     "Direct / inconnu": 127,
      "Sites référents": 41,
-     "Courriel": 81
+     "Courriel": 82
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4458,7 +4458,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 24
+    "commandes": 25
    },
    {
     "canal": "Courriel",
@@ -4615,14 +4615,14 @@
     "inscriptions": 8
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "canal": "Courriel",
+    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 8
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 7
+    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 8
    },
    {
     "canal": "Direct / inconnu",
@@ -4637,11 +4637,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 7
    },
    {
@@ -4671,17 +4666,17 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
    },
    {
     "canal": "Courriel",
     "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 6
    },
    {
@@ -4702,11 +4697,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 5
    },
    {
@@ -4735,6 +4725,11 @@
     "inscriptions": 5
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "inscriptions": 5
+   },
+   {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 5
@@ -4752,6 +4747,11 @@
    {
     "canal": "Courriel",
     "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 4
    },
    {
