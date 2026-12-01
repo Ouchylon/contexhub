@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19597,
-    "ouverture": 18.2,
+    "ouverture": 18.3,
     "clic": 1.0,
     "desabonnements": 35
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.6,
+   "ouverture": 26.7,
    "clics": 2.7,
    "ctor": 10.1,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T18:59-05:00",
+  "releve": "2026-11-30T19:14-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19597,
-    "ouverture": 18.2,
+    "ouverture": 18.3,
     "clic": 1.0,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 19 h 04",
+  "releve": "30 nov. 2026, 19 h 14",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2403,8 +2403,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 107,
-      "ventes": 69220.0
+      "commandes": 108,
+      "ventes": 70330.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2413,16 +2413,16 @@
       "ventes": 51420.0
      },
      {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 60,
-      "ventes": 35102.5
-     },
-     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 43,
       "ventes": 34277.5
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 59,
+      "ventes": 33992.5
      },
      {
       "canal": "Pubs Meta",
@@ -2451,8 +2451,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 95,
-      "ventes": 61760.0
+      "commandes": 96,
+      "ventes": 62870.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2469,8 +2469,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 40,
-      "ventes": 23102.5
+      "commandes": 39,
+      "ventes": 21992.5
      },
      {
       "canal": "Pubs Meta",
@@ -2499,8 +2499,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 93,
-      "ventes": 59295.0
+      "commandes": 94,
+      "ventes": 60405.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 22377.5
+      "commandes": 35,
+      "ventes": 21267.5
      },
      {
       "canal": "Sites référents",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 25,
-    "ventes": 15375.0
+    "commandes": 26,
+    "ventes": 16485.0
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T19:04-05:00",
+  "releve": "2026-11-30T19:14-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4336,11 +4336,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T19:04-05:00",
+  "releve": "2026-11-30T19:14-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 360,
-  "sansParcours": 12,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4350,9 +4350,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 119,
-    "inscriptions": 203,
-    "ht": 79087.5
+    "commandes": 120,
+    "inscriptions": 206,
+    "ht": 80197.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4380,9 +4380,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 105,
-    "inscriptions": 163,
-    "ht": 68520.0
+    "commandes": 104,
+    "inscriptions": 160,
+    "ht": 67410.0
    }
   ],
   "derniereVisite": [
@@ -4394,9 +4394,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 86,
-    "inscriptions": 136,
-    "ht": 52287.5
+    "commandes": 87,
+    "inscriptions": 139,
+    "ht": 53397.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4412,9 +4412,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 152,
-    "inscriptions": 239,
-    "ht": 101090.0
+    "commandes": 151,
+    "inscriptions": 236,
+    "ht": 99980.0
    }
   ],
   "parMois": [
@@ -4433,9 +4433,9 @@
     "canaux": {
      "Recherche Google (SEO)": 46,
      "Meta (pub)": 5,
-     "Direct / inconnu": 123,
+     "Direct / inconnu": 122,
      "Sites référents": 40,
-     "Courriel": 80
+     "Courriel": 81
     }
    }
   ],
@@ -4450,7 +4450,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 23
+    "commandes": 24
    },
    {
     "canal": "Courriel",
@@ -4563,13 +4563,13 @@
   "formationsParCanal": [
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 11
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
-    "inscriptions": 11
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 10
    },
    {
     "canal": "Direct / inconnu",
@@ -4598,17 +4598,17 @@
    },
    {
     "canal": "Courriel",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
+    "inscriptions": 8
+   },
+   {
+    "canal": "Courriel",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 7
    },
    {
     "canal": "Direct / inconnu",
     "formation": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Courriel",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 7
    },
    {
