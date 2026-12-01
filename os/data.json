@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 22 h 29",
+  "releve": "30 nov. 2026, 22 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 312,
-     "ventes": 212010.0
+     "commandes": 313,
+     "ventes": 212380.0
     },
     "canaux": [
      {
@@ -2409,8 +2409,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 82,
-      "ventes": 57715.0
+      "commandes": 83,
+      "ventes": 58085.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 250,
-     "ventes": 166850.0
+     "commandes": 251,
+     "ventes": 167220.0
     },
     "canaux": [
      {
@@ -2457,8 +2457,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 66,
-      "ventes": 44890.0
+      "commandes": 67,
+      "ventes": 45260.0
      },
      {
       "canal": "Sites référents",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 233,
-     "ventes": 157375.0
+     "commandes": 234,
+     "ventes": 157745.0
     },
     "canaux": [
      {
@@ -2505,8 +2505,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 63,
-      "ventes": 43475.0
+      "commandes": 64,
+      "ventes": 43845.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T22:29-05:00",
+  "releve": "2026-11-30T22:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 90827.5,
-    "ttc": 104430.31,
-    "commandes": 133
+    "ht": 91197.5,
+    "ttc": 104855.72,
+    "commandes": 134
    }
   ],
   "produits": [
@@ -4078,6 +4078,10 @@
     "inscriptions": 15
    },
    {
+    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+    "inscriptions": 13
+   },
+   {
     "titre": "2027-02-04***Devis sur plan",
     "inscriptions": 13
    },
@@ -4091,10 +4095,6 @@
    },
    {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
-    "inscriptions": 12
-   },
-   {
-    "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 12
    },
    {
@@ -4344,10 +4344,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T22:29-05:00",
+  "releve": "2026-11-30T22:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 378,
+  "commandes": 379,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4364,9 +4364,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 109,
-    "inscriptions": 184,
-    "ht": 79487.5
+    "commandes": 110,
+    "inscriptions": 185,
+    "ht": 79857.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 64,
-    "inscriptions": 107,
-    "ht": 46462.5
+    "commandes": 65,
+    "inscriptions": 108,
+    "ht": 46832.5
    },
    {
     "canal": "Sites référents",
@@ -4439,7 +4439,7 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 49,
+     "Recherche Google (SEO)": 50,
      "Meta (pub)": 7,
      "Direct / inconnu": 128,
      "Sites référents": 42,
@@ -4447,8 +4447,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4529,7 +4529,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 139
+    "commandes": 140
    },
    {
     "page": "/",
@@ -4740,6 +4740,11 @@
     "inscriptions": 5
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+    "inscriptions": 5
+   },
+   {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 5
@@ -4762,11 +4767,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-11-27***Devis sur plan",
     "inscriptions": 4
    }
   ]
