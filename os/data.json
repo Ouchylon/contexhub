@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 0 h 29",
+  "releve": "1 déc. 2026, 0 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2403,8 +2403,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 114,
-      "ventes": 75870.0
+      "commandes": 115,
+      "ventes": 76595.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 63,
-      "ventes": 36612.5
+      "commandes": 62,
+      "ventes": 35887.5
      },
      {
       "canal": "Sites référents",
@@ -2451,8 +2451,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 102,
-      "ventes": 68410.0
+      "commandes": 103,
+      "ventes": 69135.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 46370.0
      },
      {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 43,
-      "ventes": 24612.5
-     },
-     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 34,
       "ventes": 23992.5
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 42,
+      "ventes": 23887.5
      },
      {
       "canal": "Pubs Meta",
@@ -2499,8 +2499,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 100,
-      "ventes": 65945.0
+      "commandes": 101,
+      "ventes": 66670.0
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 39,
-      "ventes": 23887.5
+      "commandes": 38,
+      "ventes": 23162.5
      },
      {
       "canal": "Sites référents",
@@ -2545,8 +2545,8 @@
    {
     "canal": "Infolettres",
     "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 25,
-    "ventes": 18510.0
+    "commandes": 26,
+    "ventes": 19235.0
    },
    {
     "canal": "Pubs Meta",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T00:29-05:00",
+  "releve": "2026-12-01T00:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4350,11 +4350,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T00:29-05:00",
+  "releve": "2026-12-01T00:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 383,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4364,9 +4364,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 126,
-    "inscriptions": 222,
-    "ht": 85737.5
+    "commandes": 127,
+    "inscriptions": 223,
+    "ht": 86462.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4394,9 +4394,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 109,
-    "inscriptions": 169,
-    "ht": 70770.0
+    "commandes": 108,
+    "inscriptions": 168,
+    "ht": 70045.0
    }
   ],
   "derniereVisite": [
@@ -4459,8 +4459,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
