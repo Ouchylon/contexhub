@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 23.0,
+    "ouverture": 23.1,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -311,7 +311,7 @@
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 29.1,
+    "ouverture": 29.2,
     "clic": 4.1,
     "desabonnements": 25
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T07:59-05:00",
+  "releve": "2026-12-01T08:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 23.0,
+    "ouverture": 23.1,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -446,7 +446,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Formations",
     "envoyes": 19651,
-    "ouverture": 29.1,
+    "ouverture": 29.2,
     "clic": 4.1,
     "desabonnements": 25,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 8 h 14",
+  "releve": "1 déc. 2026, 8 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2397,7 +2397,7 @@
     "au": "2026-12-01",
     "total": {
      "commandes": 317,
-     "ventes": 214585.0
+     "ventes": 213860.0
     },
     "canaux": [
      {
@@ -2409,13 +2409,13 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 85,
-      "ventes": 59195.0
+      "commandes": 84,
+      "ventes": 58470.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
+      "commandes": 63,
       "ventes": 35887.5
      },
      {
@@ -2444,7 +2444,7 @@
     "du": "2026-11-24",
     "au": "2026-12-01",
     "total": {
-     "commandes": 253,
+     "commandes": 254,
      "ventes": 167975.0
     },
     "canaux": [
@@ -2463,7 +2463,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
+      "commandes": 43,
       "ventes": 23887.5
      },
      {
@@ -2486,7 +2486,7 @@
     "du": "2026-11-27",
     "au": "2026-12-01",
     "total": {
-     "commandes": 238,
+     "commandes": 239,
      "ventes": 159950.0
     },
     "canaux": [
@@ -2505,7 +2505,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
+      "commandes": 39,
       "ventes": 23162.5
      },
      {
@@ -3745,7 +3745,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T08:14-05:00",
+  "releve": "2026-12-01T08:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4029,7 +4029,7 @@
     "date": "2026-12-01",
     "ht": 725.0,
     "ttc": 833.57,
-    "commandes": 1
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4046,12 +4046,12 @@
     "inscriptions": 22
    },
    {
-    "titre": "2027-01-20***Partie 9: les incontournables",
+    "titre": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 21
    },
    {
-    "titre": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 20
+    "titre": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 21
    },
    {
     "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T08:14-05:00",
+  "releve": "2026-12-01T08:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 383,
-  "sansParcours": 10,
+  "commandes": 384,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4388,8 +4388,8 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 108,
-    "inscriptions": 168,
+    "commandes": 109,
+    "inscriptions": 169,
     "ht": 70045.0
    }
   ],
@@ -4420,8 +4420,8 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 159,
-    "inscriptions": 260,
+    "commandes": 160,
+    "inscriptions": 261,
     "ht": 108695.0
    }
   ],
@@ -4449,7 +4449,7 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 1
+     "Direct / inconnu": 2
     }
    }
   ],
@@ -4577,13 +4577,13 @@
   "formationsParCanal": [
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
+    "formation": "2027-03-16***Inspection générale d’un immeuble",
     "inscriptions": 11
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-16***Inspection générale d’un immeuble",
-    "inscriptions": 10
+    "formation": "2027-02-18***Estimation et planification budgétaire",
+    "inscriptions": 11
    },
    {
     "canal": "Direct / inconnu",
