@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 20.5,
+    "ouverture": 21.0,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 27.2,
+   "ouverture": 27.4,
    "clics": 2.7,
    "ctor": 9.9,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T22:29-05:00",
+  "releve": "2026-11-30T22:59-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 20.5,
+    "ouverture": 21.0,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 22 h 44",
+  "releve": "30 nov. 2026, 22 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T22:44-05:00",
+  "releve": "2026-11-30T22:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T22:44-05:00",
+  "releve": "2026-11-30T22:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 379,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4447,8 +4447,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4533,7 +4533,7 @@
    },
    {
     "page": "/",
-    "commandes": 65
+    "commandes": 66
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
