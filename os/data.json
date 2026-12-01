@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 19 h 44",
+  "releve": "30 nov. 2026, 19 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 297,
-     "ventes": 200947.5
+     "commandes": 298,
+     "ventes": 201687.5
     },
     "canaux": [
      {
@@ -2409,20 +2409,20 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 77,
-      "ventes": 54880.0
+      "commandes": 78,
+      "ventes": 55827.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 61,
-      "ventes": 35147.5
+      "commandes": 60,
+      "ventes": 34732.5
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 43,
-      "ventes": 34277.5
+      "commandes": 44,
+      "ventes": 34485.0
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 235,
-     "ventes": 155787.5
+     "commandes": 236,
+     "ventes": 156527.5
     },
     "canaux": [
      {
@@ -2457,20 +2457,20 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 61,
-      "ventes": 42055.0
+      "commandes": 62,
+      "ventes": 43002.5
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 32,
-      "ventes": 23577.5
+      "commandes": 33,
+      "ventes": 23785.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 41,
-      "ventes": 23147.5
+      "commandes": 40,
+      "ventes": 22732.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 218,
-     "ventes": 146312.5
+     "commandes": 219,
+     "ventes": 147052.5
     },
     "canaux": [
      {
@@ -2505,20 +2505,20 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 58,
-      "ventes": 40640.0
+      "commandes": 59,
+      "ventes": 41587.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 37,
-      "ventes": 22422.5
+      "commandes": 36,
+      "ventes": 22007.5
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
-      "commandes": 25,
-      "ventes": 19432.5
+      "commandes": 26,
+      "ventes": 19640.0
      },
      {
       "canal": "Pubs Meta",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T19:44-05:00",
+  "releve": "2026-11-30T19:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 79765.0,
-    "ttc": 91711.07,
-    "commandes": 118
+    "ht": 80505.0,
+    "ttc": 92561.89,
+    "commandes": 119
    }
   ],
   "produits": [
@@ -4206,6 +4206,10 @@
     "inscriptions": 6
    },
    {
+    "titre": "2027-03-10***Conception de couvertures performantes et durables",
+    "inscriptions": 5
+   },
+   {
     "titre": "2027-04-28***Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
     "inscriptions": 5
    },
@@ -4239,10 +4243,6 @@
    },
    {
     "titre": "2027-03-23***Mécanique des sols",
-    "inscriptions": 4
-   },
-   {
-    "titre": "2027-03-10***Conception de couvertures performantes et durables",
     "inscriptions": 4
    },
    {
@@ -4318,6 +4318,10 @@
     "inscriptions": 2
    },
    {
+    "titre": "2027-04-07***Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "inscriptions": 1
+   },
+   {
     "titre": "2027-06-10***Estimation et planification budgétaire",
     "inscriptions": 1
    },
@@ -4336,11 +4340,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T19:44-05:00",
+  "releve": "2026-11-30T19:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 363,
-  "sansParcours": 12,
+  "commandes": 364,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4356,9 +4360,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 102,
-    "inscriptions": 173,
-    "ht": 76237.5
+    "commandes": 104,
+    "inscriptions": 177,
+    "ht": 77392.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4380,9 +4384,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 106,
-    "inscriptions": 164,
-    "ht": 68565.0
+    "commandes": 105,
+    "inscriptions": 162,
+    "ht": 68150.0
    }
   ],
   "derniereVisite": [
@@ -4406,15 +4410,15 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 55,
-    "inscriptions": 92,
-    "ht": 42810.0
+    "commandes": 56,
+    "inscriptions": 93,
+    "ht": 43017.5
    },
    {
     "canal": "Direct / inconnu",
     "commandes": 154,
-    "inscriptions": 249,
-    "ht": 104595.0
+    "inscriptions": 250,
+    "ht": 105127.5
    }
   ],
   "parMois": [
@@ -4434,7 +4438,7 @@
      "Recherche Google (SEO)": 46,
      "Meta (pub)": 5,
      "Direct / inconnu": 125,
-     "Sites référents": 40,
+     "Sites référents": 41,
      "Courriel": 81
     }
    }
@@ -4521,11 +4525,11 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 129
+    "commandes": 130
    },
    {
     "page": "/",
-    "commandes": 63
+    "commandes": 64
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
