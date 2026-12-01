@@ -1,5 +1,5 @@
 {
- "releve": "2026-11-30T19:14-05:00",
+ "releve": "2026-11-30T19:29-05:00",
  "source": "Shopify (commandes, relevé automatique) · ventes nettes = après le rabais de 50 %, avant taxes",
  "periodes": {
   "2026": {
@@ -269,6 +269,13 @@
      "ht": 5880.0,
      "ttc": 6760.98,
      "qte": 16
+    },
+    {
+     "t": "2026-11-30T19:00-05:00",
+     "commandes": 1,
+     "ht": 3460.0,
+     "ttc": 3978.16,
+     "qte": 9
     }
    ]
   },
@@ -593,8 +600,8 @@
   {
    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
    "date": "2027-02-10",
-   "inscriptions": 17,
-   "ht": 11262.5
+   "inscriptions": 18,
+   "ht": 11925.0
   },
   {
    "titre": "Inspection générale d’un immeuble",
@@ -611,14 +618,14 @@
   {
    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
    "date": "2027-03-09",
-   "inscriptions": 14,
-   "ht": 5180.0
+   "inscriptions": 15,
+   "ht": 5550.0
   },
   {
    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
    "date": "2027-05-20",
-   "inscriptions": 14,
-   "ht": 2905.0
+   "inscriptions": 15,
+   "ht": 3112.5
   },
   {
    "titre": "Maintenance des bâtiments - exigences réglementaires",

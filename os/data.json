@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 19 h 14",
+  "releve": "30 nov. 2026, 19 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 294,
-     "ventes": 196332.5
+     "commandes": 295,
+     "ventes": 199792.5
     },
     "canaux": [
      {
@@ -2413,16 +2413,16 @@
       "ventes": 51420.0
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 60,
+      "ventes": 37452.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 43,
       "ventes": 34277.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 59,
-      "ventes": 33992.5
      },
      {
       "canal": "Pubs Meta",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 232,
-     "ventes": 151172.5
+     "commandes": 233,
+     "ventes": 154632.5
     },
     "canaux": [
      {
@@ -2461,16 +2461,16 @@
       "ventes": 38595.0
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 40,
+      "ventes": 25452.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 32,
       "ventes": 23577.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 39,
-      "ventes": 21992.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 215,
-     "ventes": 141697.5
+     "commandes": 216,
+     "ventes": 145157.5
     },
     "canaux": [
      {
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 21267.5
+      "commandes": 36,
+      "ventes": 24727.5
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T19:14-05:00",
+  "releve": "2026-11-30T19:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 75150.0,
-    "ttc": 86404.93,
-    "commandes": 115
+    "ht": 78610.0,
+    "ttc": 90383.09,
+    "commandes": 116
    }
   ],
   "produits": [
@@ -4050,16 +4050,24 @@
     "inscriptions": 19
    },
    {
+    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 18
+   },
+   {
     "titre": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 18
    },
    {
-    "titre": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 17
-   },
-   {
     "titre": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 16
+   },
+   {
+    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 15
+   },
+   {
+    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 15
    },
    {
     "titre": "2026-12-17***Mécanique des sols",
@@ -4068,14 +4076,6 @@
    {
     "titre": "2026-11-27***Devis sur plan",
     "inscriptions": 15
-   },
-   {
-    "titre": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 14
-   },
-   {
-    "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
-    "inscriptions": 14
    },
    {
     "titre": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
@@ -4122,6 +4122,10 @@
     "inscriptions": 10
    },
    {
+    "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 9
+   },
+   {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
     "inscriptions": 9
    },
@@ -4150,10 +4154,6 @@
     "inscriptions": 8
    },
    {
-    "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
-    "inscriptions": 8
-   },
-   {
     "titre": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 8
    },
@@ -4164,6 +4164,10 @@
    {
     "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 8
+   },
+   {
+    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
+    "inscriptions": 7
    },
    {
     "titre": "2027-05-05***Acoustique et insonorisation",
@@ -4182,10 +4186,6 @@
     "inscriptions": 6
    },
    {
-    "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
-    "inscriptions": 6
-   },
-   {
     "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 6
    },
@@ -4200,6 +4200,10 @@
    {
     "titre": "2026-10-20***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 6
+   },
+   {
+    "titre": "2027-04-28***Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
+    "inscriptions": 5
    },
    {
     "titre": "2026-12-01***Toitures : entretien et maintenance",
@@ -4234,7 +4238,7 @@
     "inscriptions": 5
    },
    {
-    "titre": "2027-04-28***Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
+    "titre": "2027-03-23***Mécanique des sols",
     "inscriptions": 4
    },
    {
@@ -4266,7 +4270,11 @@
     "inscriptions": 4
    },
    {
-    "titre": "2027-03-23***Mécanique des sols",
+    "titre": "2027-05-26***Moisissures : contamination, investigation et réhabilitation",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2027-06-15***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 3
    },
    {
@@ -4298,19 +4306,11 @@
     "inscriptions": 3
    },
    {
-    "titre": "2027-05-26***Moisissures : contamination, investigation et réhabilitation",
-    "inscriptions": 2
-   },
-   {
     "titre": "2027-02-09***Art de négocier - Niveau 2",
     "inscriptions": 2
    },
    {
     "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
-    "inscriptions": 2
-   },
-   {
-    "titre": "2027-06-15***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 2
    },
    {
@@ -4336,11 +4336,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T19:14-05:00",
+  "releve": "2026-11-30T19:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 360,
-  "sansParcours": 10,
+  "commandes": 361,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4380,9 +4380,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 104,
-    "inscriptions": 160,
-    "ht": 67410.0
+    "commandes": 105,
+    "inscriptions": 169,
+    "ht": 70870.0
    }
   ],
   "derniereVisite": [
@@ -4412,9 +4412,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 151,
-    "inscriptions": 236,
-    "ht": 99980.0
+    "commandes": 152,
+    "inscriptions": 245,
+    "ht": 103440.0
    }
   ],
   "parMois": [
@@ -4433,7 +4433,7 @@
     "canaux": {
      "Recherche Google (SEO)": 46,
      "Meta (pub)": 5,
-     "Direct / inconnu": 122,
+     "Direct / inconnu": 123,
      "Sites référents": 40,
      "Courriel": 81
     }
@@ -4602,6 +4602,16 @@
     "inscriptions": 8
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "inscriptions": 8
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 7
+   },
+   {
     "canal": "Courriel",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 7
@@ -4617,13 +4627,18 @@
     "inscriptions": 7
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "canal": "Courriel",
+    "formation": "2027-02-18***Estimation et planification budgétaire",
     "inscriptions": 7
    },
    {
-    "canal": "Courriel",
-    "formation": "2027-02-18***Estimation et planification budgétaire",
+    "canal": "Direct / inconnu",
+    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 7
    },
    {
@@ -4643,11 +4658,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
    },
@@ -4663,17 +4673,7 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-02-04***Devis sur plan",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
