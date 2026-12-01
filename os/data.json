@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 21 h 29",
+  "releve": "30 nov. 2026, 21 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2403,8 +2403,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 111,
-      "ventes": 73320.0
+      "commandes": 113,
+      "ventes": 75137.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 36965.0
+      "commandes": 60,
+      "ventes": 35147.5
      },
      {
       "canal": "Sites référents",
@@ -2451,8 +2451,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 99,
-      "ventes": 65860.0
+      "commandes": 101,
+      "ventes": 67677.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 44112.5
      },
      {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 42,
-      "ventes": 24965.0
-     },
-     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 33,
       "ventes": 23785.0
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 40,
+      "ventes": 23147.5
      },
      {
       "canal": "Pubs Meta",
@@ -2499,8 +2499,8 @@
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 97,
-      "ventes": 63395.0
+      "commandes": 99,
+      "ventes": 65212.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 24240.0
+      "commandes": 36,
+      "ventes": 22422.5
      },
      {
       "canal": "Sites référents",
@@ -2539,14 +2539,14 @@
    {
     "canal": "Infolettres",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 28,
-    "ventes": 18527.5
+    "commandes": 29,
+    "ventes": 19312.5
    },
    {
     "canal": "Infolettres",
     "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 24,
-    "ventes": 17477.5
+    "commandes": 25,
+    "ventes": 18510.0
    },
    {
     "canal": "Pubs Meta",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T21:29-05:00",
+  "releve": "2026-11-30T21:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T21:29-05:00",
+  "releve": "2026-11-30T21:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 373,
-  "sansParcours": 12,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4358,9 +4358,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 123,
-    "inscriptions": 215,
-    "ht": 83187.5
+    "commandes": 125,
+    "inscriptions": 220,
+    "ht": 85005.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4388,9 +4388,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 107,
-    "inscriptions": 169,
-    "ht": 70382.5
+    "commandes": 105,
+    "inscriptions": 164,
+    "ht": 68565.0
    }
   ],
   "derniereVisite": [
@@ -4402,9 +4402,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 89,
-    "inscriptions": 145,
-    "ht": 55440.0
+    "commandes": 91,
+    "inscriptions": 150,
+    "ht": 57257.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 158,
-    "inscriptions": 262,
-    "ht": 109047.5
+    "commandes": 156,
+    "inscriptions": 257,
+    "ht": 107230.0
    }
   ],
   "parMois": [
@@ -4441,9 +4441,9 @@
     "canaux": {
      "Recherche Google (SEO)": 47,
      "Meta (pub)": 7,
-     "Direct / inconnu": 129,
+     "Direct / inconnu": 127,
      "Sites référents": 41,
-     "Courriel": 83
+     "Courriel": 85
     }
    }
   ],
@@ -4453,7 +4453,7 @@
    {
     "canal": "Courriel",
     "campagne": "cyber_lundi_30_11_26",
-    "commandes": 26
+    "commandes": 27
    },
    {
     "canal": "Courriel",
@@ -4463,7 +4463,7 @@
    {
     "canal": "Courriel",
     "campagne": "teaser_vendredi_fou_26_11_26",
-    "commandes": 17
+    "commandes": 18
    },
    {
     "canal": "Sites référents",
@@ -4529,7 +4529,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 134
+    "commandes": 135
    },
    {
     "page": "/",
@@ -4605,6 +4605,11 @@
     "inscriptions": 9
    },
    {
+    "canal": "Courriel",
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 9
+   },
+   {
     "canal": "Direct / inconnu",
     "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 9
@@ -4615,29 +4620,9 @@
     "inscriptions": 8
    },
    {
-    "canal": "Courriel",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 8
-   },
-   {
     "canal": "Direct / inconnu",
     "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 8
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-04***Devis sur plan",
-    "inscriptions": 8
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
-    "inscriptions": 8
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 7
    },
    {
     "canal": "Direct / inconnu",
@@ -4656,7 +4641,22 @@
    },
    {
     "canal": "Courriel",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Courriel",
     "formation": "2027-02-18***Estimation et planification budgétaire",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-04***Devis sur plan",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
     "inscriptions": 7
    },
    {
@@ -4671,12 +4671,17 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-01-20***Partie 9: les incontournables",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
    },
    {
     "canal": "Courriel",
-    "formation": "2027-02-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 6
    },
    {
@@ -4715,23 +4720,18 @@
     "inscriptions": 5
    },
    {
+    "canal": "Courriel",
+    "formation": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "inscriptions": 5
+   },
+   {
     "canal": "Direct / inconnu",
     "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 5
    },
    {
-    "canal": "Courriel",
-    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
-    "inscriptions": 5
-   },
-   {
     "canal": "Direct / inconnu",
     "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
     "inscriptions": 5
    },
    {
