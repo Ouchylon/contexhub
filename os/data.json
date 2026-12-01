@@ -294,8 +294,8 @@
    {
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
-    "envoyes": 19242,
-    "ouverture": 15.7,
+    "envoyes": 19320,
+    "ouverture": 16.1,
     "clic": 0.7,
     "desabonnements": 25
    },
@@ -303,7 +303,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19600,
-    "ouverture": 23.6,
+    "ouverture": 23.7,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -395,9 +395,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 25.7,
+   "ouverture": 25.8,
    "clics": 2.3,
-   "ctor": 9.0,
+   "ctor": 8.9,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T13:44-05:00",
+  "releve": "2026-12-01T14:14-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,8 +421,8 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
-    "envoyes": 19242,
-    "ouverture": 15.7,
+    "envoyes": 19320,
+    "ouverture": 16.1,
     "clic": 0.7,
     "desabonnements": 25,
     "vignette": null,
@@ -434,7 +434,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19600,
-    "ouverture": 23.6,
+    "ouverture": 23.7,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 13 h 59",
+  "releve": "1 déc. 2026, 14 h 14",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T13:59-05:00",
+  "releve": "2026-12-01T14:14-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4137,10 +4137,6 @@
     "inscriptions": 11
    },
    {
-    "titre": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 11
-   },
-   {
     "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 10
    },
@@ -4201,6 +4197,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2027-06-07***Art de négocier - Niveau 1",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 8
    },
@@ -4218,10 +4218,6 @@
    },
    {
     "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 7
    },
    {
@@ -4254,6 +4250,10 @@
    },
    {
     "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
+    "inscriptions": 5
+   },
+   {
+    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 5
    },
    {
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T13:59-05:00",
+  "releve": "2026-12-01T14:14-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
@@ -4416,7 +4416,7 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 111,
-    "inscriptions": 177,
+    "inscriptions": 172,
     "ht": 70045.0
    }
   ],
@@ -4448,7 +4448,7 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 162,
-    "inscriptions": 269,
+    "inscriptions": 264,
     "ht": 108695.0
    }
   ],
@@ -4649,11 +4649,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 8
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 8
    },
@@ -4765,6 +4760,11 @@
    {
     "canal": "Courriel",
     "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 5
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-06-07***Art de négocier - Niveau 1",
     "inscriptions": 5
    },
    {
