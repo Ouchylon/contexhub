@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 21.8,
+    "ouverture": 22.0,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T23:59-05:00",
+  "releve": "2026-12-01T00:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 21.8,
+    "ouverture": 22.0,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 0 h 14",
+  "releve": "1 déc. 2026, 0 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-11-01",
     "au": "2026-12-01",
     "total": {
-     "commandes": 316,
-     "ventes": 213860.0
+     "commandes": 317,
+     "ventes": 214585.0
     },
     "canaux": [
      {
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 35887.5
+      "commandes": 63,
+      "ventes": 36612.5
      },
      {
       "canal": "Sites référents",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-24",
     "au": "2026-12-01",
     "total": {
-     "commandes": 254,
-     "ventes": 168700.0
+     "commandes": 255,
+     "ventes": 169425.0
     },
     "canaux": [
      {
@@ -2461,16 +2461,16 @@
       "ventes": 46370.0
      },
      {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 43,
+      "ventes": 24612.5
+     },
+     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 34,
       "ventes": 23992.5
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 42,
-      "ventes": 23887.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-12-01",
     "total": {
-     "commandes": 237,
-     "ventes": 159225.0
+     "commandes": 238,
+     "ventes": 159950.0
     },
     "canaux": [
      {
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 23162.5
+      "commandes": 39,
+      "ventes": 23887.5
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T00:14-05:00",
+  "releve": "2026-12-01T00:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4030,6 +4030,12 @@
     "ht": 92677.5,
     "ttc": 106557.36,
     "commandes": 137
+   },
+   {
+    "date": "2026-12-01",
+    "ht": 725.0,
+    "ttc": 833.57,
+    "commandes": 1
    }
   ],
   "produits": [
@@ -4114,6 +4120,10 @@
     "inscriptions": 11
    },
    {
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 10
+   },
+   {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
     "inscriptions": 10
    },
@@ -4135,10 +4145,6 @@
    },
    {
     "titre": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
-    "inscriptions": 9
-   },
-   {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 9
    },
    {
@@ -4344,11 +4350,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T00:14-05:00",
+  "releve": "2026-12-01T00:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 382,
-  "sansParcours": 10,
+  "commandes": 383,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4388,9 +4394,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 108,
-    "inscriptions": 168,
-    "ht": 70045.0
+    "commandes": 109,
+    "inscriptions": 169,
+    "ht": 70770.0
    }
   ],
   "derniereVisite": [
@@ -4420,9 +4426,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 158,
-    "inscriptions": 259,
-    "ht": 107970.0
+    "commandes": 159,
+    "inscriptions": 260,
+    "ht": 108695.0
    }
   ],
   "parMois": [
@@ -4444,6 +4450,12 @@
      "Direct / inconnu": 129,
      "Sites référents": 42,
      "Courriel": 86
+    }
+   },
+   {
+    "mois": "2026-12",
+    "canaux": {
+     "Direct / inconnu": 1
     }
    }
   ],
@@ -4751,6 +4763,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 4
    },
@@ -4762,11 +4779,6 @@
    {
     "canal": "Courriel",
     "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 4
    }
   ]
