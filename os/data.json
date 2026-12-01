@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 7 h 59",
+  "releve": "1 déc. 2026, 8 h 14",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2444,8 +2444,8 @@
     "du": "2026-11-24",
     "au": "2026-12-01",
     "total": {
-     "commandes": 254,
-     "ventes": 168700.0
+     "commandes": 253,
+     "ventes": 167975.0
     },
     "canaux": [
      {
@@ -2477,12 +2477,6 @@
       "cle": "Meta Ads",
       "commandes": 6,
       "ventes": 5315.0
-     },
-     {
-      "canal": "Réseaux sociaux (organique)",
-      "cle": "Facebook",
-      "commandes": 1,
-      "ventes": 725.0
      }
     ]
    },
@@ -3751,7 +3745,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T07:59-05:00",
+  "releve": "2026-12-01T08:14-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4350,7 +4344,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T07:59-05:00",
+  "releve": "2026-12-01T08:14-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 383,
