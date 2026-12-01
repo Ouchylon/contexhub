@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 18.7,
+    "ouverture": 18.8,
     "clic": 1.0,
     "desabonnements": 35
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T20:14-05:00",
+  "releve": "2026-11-30T20:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 18.7,
+    "ouverture": 18.8,
     "clic": 1.0,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 20 h 14",
+  "releve": "30 nov. 2026, 20 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,8 +2396,8 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 301,
-     "ventes": 204745.0
+     "commandes": 302,
+     "ventes": 205692.5
     },
     "canaux": [
      {
@@ -2415,8 +2415,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 37050.0
+      "commandes": 61,
+      "ventes": 36095.0
      },
      {
       "canal": "Sites référents",
@@ -2427,8 +2427,8 @@
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
-      "commandes": 7,
-      "ventes": 5587.5
+      "commandes": 9,
+      "ventes": 7490.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2444,8 +2444,8 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 239,
-     "ventes": 159585.0
+     "commandes": 240,
+     "ventes": 160532.5
     },
     "canaux": [
      {
@@ -2463,8 +2463,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
-      "ventes": 25050.0
+      "commandes": 41,
+      "ventes": 24095.0
      },
      {
       "canal": "Sites référents",
@@ -2475,8 +2475,8 @@
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
-      "commandes": 4,
-      "ventes": 3412.5
+      "commandes": 6,
+      "ventes": 5315.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2492,8 +2492,8 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 222,
-     "ventes": 150110.0
+     "commandes": 223,
+     "ventes": 151057.5
     },
     "canaux": [
      {
@@ -2511,8 +2511,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 24325.0
+      "commandes": 37,
+      "ventes": 23370.0
      },
      {
       "canal": "Sites référents",
@@ -2523,8 +2523,8 @@
      {
       "canal": "Pubs Meta",
       "cle": "Meta Ads",
-      "commandes": 4,
-      "ventes": 3412.5
+      "commandes": 6,
+      "ventes": 5315.0
      }
     ]
    }
@@ -2549,6 +2549,12 @@
     "ventes": 16485.0
    },
    {
+    "canal": "Pubs Meta",
+    "campagne": "vendredi_fou_2026",
+    "commandes": 6,
+    "ventes": 5315.0
+   },
+   {
     "canal": "Infolettres",
     "campagne": "hebdo_17_11_26",
     "commandes": 7,
@@ -2559,12 +2565,6 @@
     "campagne": "hebdo_03_11_26",
     "commandes": 4,
     "ventes": 3605.0
-   },
-   {
-    "canal": "Pubs Meta",
-    "campagne": "vendredi_fou_2026",
-    "commandes": 4,
-    "ventes": 3412.5
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T20:14-05:00",
+  "releve": "2026-11-30T20:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 83562.5,
-    "ttc": 96077.28,
-    "commandes": 122
+    "ht": 84510.0,
+    "ttc": 97166.68,
+    "commandes": 123
    }
   ],
   "produits": [
@@ -4174,6 +4174,10 @@
     "inscriptions": 8
    },
    {
+    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "inscriptions": 7
+   },
+   {
     "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
     "inscriptions": 7
    },
@@ -4191,10 +4195,6 @@
    },
    {
     "titre": "2027-03-11***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 6
-   },
-   {
-    "titre": "2027-03-31***Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
     "inscriptions": 6
    },
    {
@@ -4246,6 +4246,14 @@
     "inscriptions": 5
    },
    {
+    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
+    "inscriptions": 4
+   },
+   {
+    "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
+    "inscriptions": 4
+   },
+   {
     "titre": "2027-04-01***Gestion de projet appliquée (Formation sur 2 jours)",
     "inscriptions": 4
    },
@@ -4279,14 +4287,6 @@
    },
    {
     "titre": "2027-06-15***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2027-02-16***Bâtir des stratégies de communication selon votre profil",
-    "inscriptions": 3
-   },
-   {
-    "titre": "2027-02-19***Appel d’offres et soumissions : processus efficient et efficace",
     "inscriptions": 3
    },
    {
@@ -4344,17 +4344,17 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T20:14-05:00",
+  "releve": "2026-11-30T20:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 367,
-  "sansParcours": 13,
+  "commandes": 368,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
-    "commandes": 10,
-    "inscriptions": 15,
-    "ht": 7230.0
+    "commandes": 12,
+    "inscriptions": 19,
+    "ht": 9132.5
    },
    {
     "canal": "Courriel",
@@ -4388,17 +4388,17 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 107,
-    "inscriptions": 168,
-    "ht": 70467.5
+    "commandes": 106,
+    "inscriptions": 167,
+    "ht": 69512.5
    }
   ],
   "derniereVisite": [
    {
     "canal": "Meta (pub)",
-    "commandes": 6,
-    "inscriptions": 11,
-    "ht": 5165.0
+    "commandes": 8,
+    "inscriptions": 15,
+    "ht": 7067.5
    },
    {
     "canal": "Courriel",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 157,
-    "inscriptions": 258,
-    "ht": 108185.0
+    "commandes": 156,
+    "inscriptions": 257,
+    "ht": 107230.0
    }
   ],
   "parMois": [
@@ -4440,15 +4440,15 @@
     "mois": "2026-11",
     "canaux": {
      "Recherche Google (SEO)": 46,
-     "Meta (pub)": 5,
-     "Direct / inconnu": 128,
+     "Meta (pub)": 7,
+     "Direct / inconnu": 127,
      "Sites référents": 41,
      "Courriel": 81
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4481,6 +4481,11 @@
     "commandes": 4
    },
    {
+    "canal": "Meta (pub)",
+    "campagne": "vendredi_fou_2026",
+    "commandes": 4
+   },
+   {
     "canal": "Courriel",
     "campagne": "hebdo_06_10_26",
     "commandes": 3
@@ -4506,11 +4511,6 @@
     "commandes": 2
    },
    {
-    "canal": "Meta (pub)",
-    "campagne": "vendredi_fou_2026",
-    "commandes": 2
-   },
-   {
     "canal": "Courriel",
     "campagne": "hebdo_13_10_26",
     "commandes": 1
@@ -4529,7 +4529,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 131
+    "commandes": 133
    },
    {
     "page": "/",
