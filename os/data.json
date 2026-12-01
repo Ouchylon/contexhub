@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 21.0,
+    "ouverture": 21.4,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -395,9 +395,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 27.4,
+   "ouverture": 27.5,
    "clics": 2.7,
-   "ctor": 9.9,
+   "ctor": 9.8,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T22:59-05:00",
+  "releve": "2026-11-30T23:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 21.0,
+    "ouverture": 21.4,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 23 h 14",
+  "releve": "30 nov. 2026, 23 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2409,14 +2409,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 83,
-      "ventes": 58085.0
+      "commandes": 84,
+      "ventes": 58825.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 36257.5
+      "commandes": 61,
+      "ventes": 35517.5
      },
      {
       "canal": "Sites référents",
@@ -2457,20 +2457,20 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 67,
-      "ventes": 45260.0
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 42,
-      "ventes": 24257.5
+      "commandes": 68,
+      "ventes": 46000.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 34,
       "ventes": 23992.5
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 41,
+      "ventes": 23517.5
      },
      {
       "canal": "Pubs Meta",
@@ -2505,14 +2505,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 64,
-      "ventes": 43845.0
+      "commandes": 65,
+      "ventes": 44585.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 38,
-      "ventes": 23532.5
+      "commandes": 37,
+      "ventes": 22792.5
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T23:14-05:00",
+  "releve": "2026-11-30T23:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T23:14-05:00",
+  "releve": "2026-11-30T23:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 380,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 65,
-    "inscriptions": 108,
-    "ht": 46832.5
+    "commandes": 66,
+    "inscriptions": 110,
+    "ht": 47572.5
    },
    {
     "canal": "Sites référents",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 158,
-    "inscriptions": 260,
-    "ht": 108340.0
+    "commandes": 157,
+    "inscriptions": 258,
+    "ht": 107600.0
    }
   ],
   "parMois": [
@@ -4439,16 +4439,16 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 50,
+     "Recherche Google (SEO)": 51,
      "Meta (pub)": 7,
-     "Direct / inconnu": 129,
+     "Direct / inconnu": 128,
      "Sites référents": 42,
      "Courriel": 86
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4676,11 +4676,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
    },
@@ -4730,13 +4725,13 @@
     "inscriptions": 5
    },
    {
-    "canal": "Courriel",
-    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "canal": "Direct / inconnu",
+    "formation": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
     "inscriptions": 5
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2027-04-20***Mieux gérer vos priorités",
+    "canal": "Courriel",
+    "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 5
    },
    {
@@ -4767,6 +4762,11 @@
    {
     "canal": "Courriel",
     "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 4
    }
   ]
