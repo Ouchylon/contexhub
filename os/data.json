@@ -294,10 +294,10 @@
    {
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
-    "envoyes": 19183,
-    "ouverture": 14.9,
+    "envoyes": 19242,
+    "ouverture": 15.4,
     "clic": 0.7,
-    "desabonnements": 24
+    "desabonnements": 25
    },
    {
     "date": "2026-11-30",
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 25.5,
+   "ouverture": 25.6,
    "clics": 2.3,
    "ctor": 9.0,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T12:59-05:00",
+  "releve": "2026-12-01T13:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,10 +421,10 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
-    "envoyes": 19183,
-    "ouverture": 14.9,
+    "envoyes": 19242,
+    "ouverture": 15.4,
     "clic": 0.7,
-    "desabonnements": 24,
+    "desabonnements": 25,
     "vignette": null,
     "apercu": "nl/730132.html"
    },
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 13 h 14",
+  "releve": "1 déc. 2026, 13 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T13:14-05:00",
+  "releve": "2026-12-01T13:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T13:14-05:00",
+  "releve": "2026-12-01T13:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
