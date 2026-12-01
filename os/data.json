@@ -294,7 +294,7 @@
    {
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
-    "envoyes": 19599,
+    "envoyes": 19600,
     "ouverture": 23.3,
     "clic": 1.1,
     "desabonnements": 35
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T09:29-05:00",
+  "releve": "2026-12-01T09:59-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,7 +421,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
-    "envoyes": 19599,
+    "envoyes": 19600,
     "ouverture": 23.3,
     "clic": 1.1,
     "desabonnements": 35,
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 9 h 44",
+  "releve": "1 déc. 2026, 9 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,7 +2396,7 @@
     "du": "2026-11-01",
     "au": "2026-12-01",
     "total": {
-     "commandes": 318,
+     "commandes": 319,
      "ventes": 213860.0
     },
     "canaux": [
@@ -2415,7 +2415,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 64,
+      "commandes": 65,
       "ventes": 35887.5
      },
      {
@@ -2444,7 +2444,7 @@
     "du": "2026-11-24",
     "au": "2026-12-01",
     "total": {
-     "commandes": 254,
+     "commandes": 255,
      "ventes": 167560.0
     },
     "canaux": [
@@ -2463,7 +2463,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 44,
+      "commandes": 45,
       "ventes": 23887.5
      },
      {
@@ -2486,7 +2486,7 @@
     "du": "2026-11-27",
     "au": "2026-12-01",
     "total": {
-     "commandes": 240,
+     "commandes": 241,
      "ventes": 159950.0
     },
     "canaux": [
@@ -2505,7 +2505,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 40,
+      "commandes": 41,
       "ventes": 23162.5
      },
      {
@@ -3745,7 +3745,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T09:44-05:00",
+  "releve": "2026-12-01T09:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4029,7 +4029,7 @@
     "date": "2026-12-01",
     "ht": 725.0,
     "ttc": 833.57,
-    "commandes": 3
+    "commandes": 4
    }
   ],
   "produits": [
@@ -4262,6 +4262,10 @@
     "inscriptions": 5
    },
    {
+    "titre": "2027-05-14***Murs végétaux : design et intégration",
+    "inscriptions": 4
+   },
+   {
     "titre": "2027-02-17***Devis – principes fondamentaux (Formation sur 2 jours)",
     "inscriptions": 4
    },
@@ -4318,10 +4322,6 @@
     "inscriptions": 2
    },
    {
-    "titre": "2027-05-14***Murs végétaux : design et intégration",
-    "inscriptions": 1
-   },
-   {
     "titre": "2027-04-07***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 1
    },
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T09:44-05:00",
+  "releve": "2026-12-01T09:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 385,
-  "sansParcours": 10,
+  "commandes": 386,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4388,8 +4388,8 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 110,
-    "inscriptions": 174,
+    "commandes": 111,
+    "inscriptions": 177,
     "ht": 70045.0
    }
   ],
@@ -4420,8 +4420,8 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 161,
-    "inscriptions": 266,
+    "commandes": 162,
+    "inscriptions": 269,
     "ht": 108695.0
    }
   ],
@@ -4449,7 +4449,7 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 3
+     "Direct / inconnu": 4
     }
    }
   ],
