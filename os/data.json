@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 22.6,
+    "ouverture": 22.7,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -305,7 +305,7 @@
     "envoyes": 19630,
     "ouverture": 27.6,
     "clic": 1.8,
-    "desabonnements": 23
+    "desabonnements": 24
    },
    {
     "date": "2026-11-26",
@@ -319,7 +319,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.8,
+    "ouverture": 31.9,
     "clic": 3.8,
     "desabonnements": 21
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T05:14-05:00",
+  "releve": "2026-12-01T05:44-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 22.6,
+    "ouverture": 22.7,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -436,7 +436,7 @@
     "envoyes": 19630,
     "ouverture": 27.6,
     "clic": 1.8,
-    "desabonnements": 23,
+    "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
     "apercu": "nl/730129.html"
    },
@@ -458,7 +458,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.8,
+    "ouverture": 31.9,
     "clic": 3.8,
     "desabonnements": 21,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 5 h 29",
+  "releve": "1 déc. 2026, 5 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T05:29-05:00",
+  "releve": "2026-12-01T05:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4350,7 +4350,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T05:29-05:00",
+  "releve": "2026-12-01T05:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 383,
