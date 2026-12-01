@@ -294,16 +294,16 @@
    {
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
-    "envoyes": 18775,
-    "ouverture": 8.7,
+    "envoyes": 19019,
+    "ouverture": 12.2,
     "clic": 0.6,
-    "desabonnements": 16
+    "desabonnements": 20
    },
    {
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19600,
-    "ouverture": 23.4,
+    "ouverture": 23.5,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -367,7 +367,7 @@
     "date": "2026-11-10",
     "nom": "Expo MTL 10 nov. 2026 (J-2) - Entrepreneurs",
     "envoyes": 3298,
-    "ouverture": 34.3,
+    "ouverture": 34.4,
     "clic": 1.5,
     "desabonnements": 5
    },
@@ -394,10 +394,10 @@
    "releve": "19 nov., 17 h"
   },
   "sept_jours": {
-   "livraison": 99.4,
-   "ouverture": 24.3,
+   "livraison": 99.6,
+   "ouverture": 25.0,
    "clics": 2.3,
-   "ctor": 9.4,
+   "ctor": 9.2,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T10:58-05:00",
+  "releve": "2026-12-01T11:29-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,10 +421,10 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
-    "envoyes": 18775,
-    "ouverture": 8.7,
+    "envoyes": 19019,
+    "ouverture": 12.2,
     "clic": 0.6,
-    "desabonnements": 16,
+    "desabonnements": 20,
     "vignette": null,
     "apercu": "nl/730132.html"
    },
@@ -434,7 +434,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19600,
-    "ouverture": 23.4,
+    "ouverture": 23.5,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -556,7 +556,7 @@
     "nom": "Expo MTL 10 nov. 2026 (J-2) - Entrepreneurs",
     "categorie": "Expos",
     "envoyes": 3298,
-    "ouverture": 34.3,
+    "ouverture": 34.4,
     "clic": 1.5,
     "desabonnements": 5,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
@@ -582,7 +582,7 @@
     "nom": "Expo MTL 9 nov. 2026 (J-3)",
     "categorie": "Expos",
     "envoyes": 18610,
-    "ouverture": 30.4,
+    "ouverture": 30.5,
     "clic": 1.5,
     "desabonnements": 14,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 11 h 14",
+  "releve": "1 déc. 2026, 11 h 29",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2456,7 +2456,7 @@
     "du": "2026-11-24",
     "au": "2026-12-01",
     "total": {
-     "commandes": 253,
+     "commandes": 252,
      "ventes": 166420.0
     },
     "canaux": [
@@ -2475,7 +2475,7 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 45,
+      "commandes": 44,
       "ventes": 23887.5
      },
      {
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T11:14-05:00",
+  "releve": "2026-12-01T11:29-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T11:14-05:00",
+  "releve": "2026-12-01T11:29-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
