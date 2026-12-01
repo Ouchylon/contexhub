@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 20 h 29",
+  "releve": "30 nov. 2026, 20 h 44",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2396,15 +2396,15 @@
     "du": "2026-10-31",
     "au": "2026-11-30",
     "total": {
-     "commandes": 302,
-     "ventes": 205692.5
+     "commandes": 303,
+     "ventes": 206062.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 108,
-      "ventes": 70330.0
+      "commandes": 109,
+      "ventes": 71277.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2416,7 +2416,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 61,
-      "ventes": 36095.0
+      "ventes": 35517.5
      },
      {
       "canal": "Sites référents",
@@ -2444,15 +2444,15 @@
     "du": "2026-11-23",
     "au": "2026-11-30",
     "total": {
-     "commandes": 240,
-     "ventes": 160532.5
+     "commandes": 241,
+     "ventes": 160902.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 96,
-      "ventes": 62870.0
+      "commandes": 97,
+      "ventes": 63817.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2461,16 +2461,16 @@
       "ventes": 43742.5
      },
      {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 41,
-      "ventes": 24095.0
-     },
-     {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 33,
       "ventes": 23785.0
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 41,
+      "ventes": 23517.5
      },
      {
       "canal": "Pubs Meta",
@@ -2492,15 +2492,15 @@
     "du": "2026-11-27",
     "au": "2026-11-30",
     "total": {
-     "commandes": 223,
-     "ventes": 151057.5
+     "commandes": 224,
+     "ventes": 151427.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 94,
-      "ventes": 60405.0
+      "commandes": 95,
+      "ventes": 61352.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2512,7 +2512,7 @@
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
       "commandes": 37,
-      "ventes": 23370.0
+      "ventes": 22792.5
      },
      {
       "canal": "Sites référents",
@@ -2533,8 +2533,8 @@
    {
     "canal": "Infolettres",
     "campagne": "vendredi_fou_27_11_26",
-    "commandes": 33,
-    "ventes": 19245.0
+    "commandes": 34,
+    "ventes": 20192.5
    },
    {
     "canal": "Infolettres",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T20:29-05:00",
+  "releve": "2026-11-30T20:44-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4027,9 +4027,9 @@
    },
    {
     "date": "2026-11-30",
-    "ht": 84510.0,
-    "ttc": 97166.68,
-    "commandes": 123
+    "ht": 84880.0,
+    "ttc": 97592.09,
+    "commandes": 124
    }
   ],
   "produits": [
@@ -4122,6 +4122,10 @@
     "inscriptions": 10
    },
    {
+    "titre": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 9
+   },
+   {
     "titre": "2027-06-03***Mise aux normes des bâtiments existants",
     "inscriptions": 9
    },
@@ -4155,10 +4159,6 @@
    },
    {
     "titre": "2027-04-02***La force du travail collaboratif",
-    "inscriptions": 8
-   },
-   {
-    "titre": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 8
    },
    {
@@ -4344,10 +4344,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T20:29-05:00",
+  "releve": "2026-11-30T20:44-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 368,
+  "commandes": 369,
   "sansParcours": 11,
   "premiereVisite": [
    {
@@ -4358,9 +4358,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 120,
-    "inscriptions": 206,
-    "ht": 80197.5
+    "commandes": 121,
+    "inscriptions": 209,
+    "ht": 81145.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4389,8 +4389,8 @@
    {
     "canal": "Direct / inconnu",
     "commandes": 106,
-    "inscriptions": 167,
-    "ht": 69512.5
+    "inscriptions": 165,
+    "ht": 68935.0
    }
   ],
   "derniereVisite": [
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 156,
-    "inscriptions": 257,
-    "ht": 107230.0
+    "commandes": 157,
+    "inscriptions": 258,
+    "ht": 107600.0
    }
   ],
   "parMois": [
@@ -4441,14 +4441,14 @@
     "canaux": {
      "Recherche Google (SEO)": 46,
      "Meta (pub)": 7,
-     "Direct / inconnu": 127,
+     "Direct / inconnu": 128,
      "Sites référents": 41,
      "Courriel": 81
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4529,7 +4529,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 133
+    "commandes": 134
    },
    {
     "page": "/",
@@ -4656,6 +4656,11 @@
    },
    {
     "canal": "Direct / inconnu",
+    "formation": "2027-01-19***Management humain dans la gestion de projet",
+    "inscriptions": 7
+   },
+   {
+    "canal": "Direct / inconnu",
     "formation": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 6
    },
@@ -4682,11 +4687,6 @@
    {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
-    "inscriptions": 6
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 6
    },
    {
