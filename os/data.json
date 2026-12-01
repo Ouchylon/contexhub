@@ -295,7 +295,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19599,
-    "ouverture": 21.4,
+    "ouverture": 21.8,
     "clic": 1.1,
     "desabonnements": 35
    },
@@ -303,7 +303,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 27.5,
+    "ouverture": 27.6,
     "clic": 1.8,
     "desabonnements": 23
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 27.5,
+   "ouverture": 27.6,
    "clics": 2.7,
    "ctor": 9.8,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-11-30T23:29-05:00",
+  "releve": "2026-11-30T23:59-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19599,
-    "ouverture": 21.4,
+    "ouverture": 21.8,
     "clic": 1.1,
     "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -434,7 +434,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 27.5,
+    "ouverture": 27.6,
     "clic": 1.8,
     "desabonnements": 23,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
@@ -2387,7 +2387,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "30 nov. 2026, 23 h 44",
+  "releve": "30 nov. 2026, 23 h 59",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2409,14 +2409,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 84,
-      "ventes": 58825.0
+      "commandes": 85,
+      "ventes": 59195.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 63,
-      "ventes": 36257.5
+      "commandes": 62,
+      "ventes": 35887.5
      },
      {
       "canal": "Sites référents",
@@ -2457,20 +2457,20 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 68,
-      "ventes": 46000.0
-     },
-     {
-      "canal": "Direct (adresse tapée, favoris)",
-      "cle": "Direct",
-      "commandes": 43,
-      "ventes": 24257.5
+      "commandes": 69,
+      "ventes": 46370.0
      },
      {
       "canal": "Sites référents",
       "cle": "siteweb",
       "commandes": 34,
       "ventes": 23992.5
+     },
+     {
+      "canal": "Direct (adresse tapée, favoris)",
+      "cle": "Direct",
+      "commandes": 42,
+      "ventes": 23887.5
      },
      {
       "canal": "Pubs Meta",
@@ -2505,14 +2505,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 65,
-      "ventes": 44585.0
+      "commandes": 66,
+      "ventes": 44955.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 39,
-      "ventes": 23532.5
+      "commandes": 38,
+      "ventes": 23162.5
      },
      {
       "canal": "Sites référents",
@@ -3751,7 +3751,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-11-30T23:44-05:00",
+  "releve": "2026-11-30T23:59-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4344,11 +4344,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-11-30T23:44-05:00",
+  "releve": "2026-11-30T23:59-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 382,
-  "sansParcours": 12,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4364,9 +4364,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 110,
-    "inscriptions": 185,
-    "ht": 79857.5
+    "commandes": 111,
+    "inscriptions": 186,
+    "ht": 80227.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4388,9 +4388,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 109,
-    "inscriptions": 169,
-    "ht": 70415.0
+    "commandes": 108,
+    "inscriptions": 168,
+    "ht": 70045.0
    }
   ],
   "derniereVisite": [
@@ -4408,9 +4408,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 66,
-    "inscriptions": 110,
-    "ht": 47572.5
+    "commandes": 67,
+    "inscriptions": 111,
+    "ht": 47942.5
    },
    {
     "canal": "Sites référents",
@@ -4420,9 +4420,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 159,
-    "inscriptions": 260,
-    "ht": 108340.0
+    "commandes": 158,
+    "inscriptions": 259,
+    "ht": 107970.0
    }
   ],
   "parMois": [
@@ -4439,9 +4439,9 @@
    {
     "mois": "2026-11",
     "canaux": {
-     "Recherche Google (SEO)": 51,
+     "Recherche Google (SEO)": 52,
      "Meta (pub)": 7,
-     "Direct / inconnu": 130,
+     "Direct / inconnu": 129,
      "Sites référents": 42,
      "Courriel": 86
     }
@@ -4529,7 +4529,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 140
+    "commandes": 141
    },
    {
     "page": "/",
@@ -4626,11 +4626,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2027-01-20***Partie 9: les incontournables",
-    "inscriptions": 7
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
     "inscriptions": 7
    },
@@ -4672,6 +4667,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
+    "inscriptions": 6
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2027-01-20***Partie 9: les incontournables",
     "inscriptions": 6
    },
    {
