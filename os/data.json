@@ -295,7 +295,7 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "envoyes": 19550,
-    "ouverture": 23.4,
+    "ouverture": 23.7,
     "clic": 0.7,
     "desabonnements": 30
    },
@@ -319,7 +319,7 @@
     "date": "2026-11-26",
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "envoyes": 19651,
-    "ouverture": 29.3,
+    "ouverture": 29.4,
     "clic": 4.1,
     "desabonnements": 25
    },
@@ -395,9 +395,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.3,
+   "ouverture": 26.4,
    "clics": 1.9,
-   "ctor": 7.4,
+   "ctor": 7.3,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-02T00:00-05:00",
+  "releve": "2026-12-02T00:30-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
     "envoyes": 19550,
-    "ouverture": 23.4,
+    "ouverture": 23.7,
     "clic": 0.7,
     "desabonnements": 30,
     "vignette": null,
@@ -458,7 +458,7 @@
     "nom": "Avant-goût Vendredi fou – 26 nov. 2026 · −50 % dès vendredi",
     "categorie": "Formations",
     "envoyes": 19651,
-    "ouverture": 29.3,
+    "ouverture": 29.4,
     "clic": 4.1,
     "desabonnements": 25,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "2 déc. 2026, 0 h 15",
+  "releve": "2 déc. 2026, 0 h 30",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-02T00:15-05:00",
+  "releve": "2026-12-02T00:30-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-02T00:15-05:00",
+  "releve": "2026-12-02T00:30-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
