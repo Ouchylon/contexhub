@@ -294,8 +294,8 @@
    {
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
-    "envoyes": 19464,
-    "ouverture": 19.5,
+    "envoyes": 19495,
+    "ouverture": 19.8,
     "clic": 0.7,
     "desabonnements": 29
    },
@@ -327,7 +327,7 @@
     "date": "2026-11-24",
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "envoyes": 19682,
-    "ouverture": 31.9,
+    "ouverture": 32.0,
     "clic": 3.8,
     "desabonnements": 21
    },
@@ -395,7 +395,7 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 26.5,
+   "ouverture": 26.6,
    "clics": 2.3,
    "ctor": 8.7,
    "desabonnements": 0.1
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T20:00-05:00",
+  "releve": "2026-12-01T20:30-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,8 +421,8 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
-    "envoyes": 19464,
-    "ouverture": 19.5,
+    "envoyes": 19495,
+    "ouverture": 19.8,
     "clic": 0.7,
     "desabonnements": 29,
     "vignette": null,
@@ -470,7 +470,7 @@
     "nom": "Hebdo Formations – 24 nov. 2026 · Dernières places avant les fêtes",
     "categorie": "Formations",
     "envoyes": 19682,
-    "ouverture": 31.9,
+    "ouverture": 32.0,
     "clic": 3.8,
     "desabonnements": 21,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 20 h 15",
+  "releve": "1 déc. 2026, 20 h 30",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T20:15-05:00",
+  "releve": "2026-12-01T20:30-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T20:15-05:00",
+  "releve": "2026-12-01T20:30-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
