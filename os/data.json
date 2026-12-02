@@ -295,7 +295,7 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "envoyes": 19550,
-    "ouverture": 23.0,
+    "ouverture": 23.4,
     "clic": 0.7,
     "desabonnements": 30
    },
@@ -303,7 +303,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19600,
-    "ouverture": 24.3,
+    "ouverture": 24.4,
     "clic": 1.1,
     "desabonnements": 36
    },
@@ -395,9 +395,9 @@
   },
   "sept_jours": {
    "livraison": 99.6,
-   "ouverture": 27.3,
-   "clics": 2.3,
-   "ctor": 8.5,
+   "ouverture": 26.3,
+   "clics": 1.9,
+   "ctor": 7.4,
    "desabonnements": 0.1
   },
   "prochains": [
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-01T23:30-05:00",
+  "releve": "2026-12-02T00:00-05:00",
   "alertes": [],
   "tous": [
    {
@@ -422,7 +422,7 @@
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
     "envoyes": 19550,
-    "ouverture": 23.0,
+    "ouverture": 23.4,
     "clic": 0.7,
     "desabonnements": 30,
     "vignette": null,
@@ -434,7 +434,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19600,
-    "ouverture": 24.3,
+    "ouverture": 24.4,
     "clic": 1.1,
     "desabonnements": 36,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -518,7 +518,7 @@
     "nom": "Expo MTL 10 nov. 2026 - Relance grandes entreprises",
     "categorie": "Expos",
     "envoyes": 318,
-    "ouverture": 35.5,
+    "ouverture": 35.8,
     "clic": 3.1,
     "desabonnements": 0,
     "vignette": null,
@@ -595,7 +595,7 @@
     "nom": "Expo MTL 6 nov. 2026 (J-6) - Inscrits",
     "categorie": "Expos",
     "envoyes": 1137,
-    "ouverture": 55.9,
+    "ouverture": 56.0,
     "clic": 11.7,
     "desabonnements": 2,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
@@ -2399,14 +2399,14 @@
   }
  },
  "ventesCanaux": {
-  "releve": "1 déc. 2026, 23 h 45",
+  "releve": "2 déc. 2026, 0 h 00",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
     "id": "30j",
     "label": "30 derniers jours",
-    "du": "2026-11-01",
-    "au": "2026-12-01",
+    "du": "2026-11-02",
+    "au": "2026-12-02",
     "total": {
      "commandes": 319,
      "ventes": 213860.0
@@ -2453,8 +2453,8 @@
    {
     "id": "7j",
     "label": "7 derniers jours",
-    "du": "2026-11-24",
-    "au": "2026-12-01",
+    "du": "2026-11-25",
+    "au": "2026-12-02",
     "total": {
      "commandes": 247,
      "ventes": 164555.0
@@ -2496,7 +2496,7 @@
     "id": "vf",
     "label": "Vendredi fou (depuis le 27 nov.)",
     "du": "2026-11-27",
-    "au": "2026-12-01",
+    "au": "2026-12-02",
     "total": {
      "commandes": 241,
      "ventes": 159950.0
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-01T23:45-05:00",
+  "releve": "2026-12-02T00:00-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4371,7 +4371,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-01T23:45-05:00",
+  "releve": "2026-12-02T00:00-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 386,
