@@ -303,7 +303,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19600,
-    "ouverture": 24.7,
+    "ouverture": 24.8,
     "clic": 1.1,
     "desabonnements": 36
    },
@@ -413,7 +413,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-02T11:00-05:00",
+  "releve": "2026-12-02T11:30-05:00",
   "alertes": [],
   "tous": [
    {
@@ -434,7 +434,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19600,
-    "ouverture": 24.7,
+    "ouverture": 24.8,
     "clic": 1.1,
     "desabonnements": 36,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "2 déc. 2026, 11 h 15",
+  "releve": "2 déc. 2026, 11 h 30",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2427,8 +2427,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 66,
-      "ventes": 35017.5
+      "commandes": 65,
+      "ventes": 34277.5
      },
      {
       "canal": "Sites référents",
@@ -2441,6 +2441,12 @@
       "cle": "Meta Ads",
       "commandes": 8,
       "ventes": 6765.0
+     },
+     {
+      "canal": "IA (ChatGPT, etc.)",
+      "cle": "IA",
+      "commandes": 1,
+      "ventes": 740.0
      },
      {
       "canal": "Réseaux sociaux (organique)",
@@ -2475,8 +2481,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 43,
-      "ventes": 24317.5
+      "commandes": 42,
+      "ventes": 23577.5
      },
      {
       "canal": "Sites référents",
@@ -2489,6 +2495,12 @@
       "cle": "Meta Ads",
       "commandes": 6,
       "ventes": 5315.0
+     },
+     {
+      "canal": "IA (ChatGPT, etc.)",
+      "cle": "IA",
+      "commandes": 1,
+      "ventes": 740.0
      }
     ]
    },
@@ -2517,8 +2529,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 43,
-      "ventes": 24317.5
+      "commandes": 42,
+      "ventes": 23577.5
      },
      {
       "canal": "Sites référents",
@@ -2531,6 +2543,12 @@
       "cle": "Meta Ads",
       "commandes": 6,
       "ventes": 5315.0
+     },
+     {
+      "canal": "IA (ChatGPT, etc.)",
+      "cle": "IA",
+      "commandes": 1,
+      "ventes": 740.0
      }
     ]
    }
@@ -3772,7 +3790,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-02T11:15-05:00",
+  "releve": "2026-12-02T11:30-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4377,11 +4395,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-02T11:15-05:00",
+  "releve": "2026-12-02T11:30-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 388,
-  "sansParcours": 11,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4403,9 +4421,9 @@
    },
    {
     "canal": "IA (ChatGPT, etc.)",
-    "commandes": 1,
-    "inscriptions": 2,
-    "ht": 577.5
+    "commandes": 2,
+    "inscriptions": 3,
+    "ht": 1317.5
    },
    {
     "canal": "Réseaux sociaux (organique)",
@@ -4421,9 +4439,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 113,
-    "inscriptions": 174,
-    "ht": 71200.0
+    "commandes": 112,
+    "inscriptions": 173,
+    "ht": 70460.0
    }
   ],
   "derniereVisite": [
@@ -4446,6 +4464,12 @@
     "ht": 47942.5
    },
    {
+    "canal": "IA (ChatGPT, etc.)",
+    "commandes": 1,
+    "inscriptions": 1,
+    "ht": 740.0
+   },
+   {
     "canal": "Sites référents",
     "commandes": 57,
     "inscriptions": 94,
@@ -4453,9 +4477,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 164,
-    "inscriptions": 266,
-    "ht": 109850.0
+    "commandes": 163,
+    "inscriptions": 265,
+    "ht": 109110.0
    }
   ],
   "parMois": [
@@ -4482,12 +4506,13 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 6
+     "Direct / inconnu": 5,
+     "IA (ChatGPT, etc.)": 1
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
