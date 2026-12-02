@@ -2399,7 +2399,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "2 déc. 2026, 9 h 00",
+  "releve": "2 déc. 2026, 9 h 15",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2408,8 +2408,8 @@
     "du": "2026-11-02",
     "au": "2026-12-02",
     "total": {
-     "commandes": 318,
-     "ventes": 213135.0
+     "commandes": 319,
+     "ventes": 213550.0
     },
     "canaux": [
      {
@@ -2427,8 +2427,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 65,
-      "ventes": 35887.5
+      "commandes": 66,
+      "ventes": 36302.5
      },
      {
       "canal": "Sites référents",
@@ -2456,8 +2456,8 @@
     "du": "2026-11-25",
     "au": "2026-12-02",
     "total": {
-     "commandes": 247,
-     "ventes": 164555.0
+     "commandes": 248,
+     "ventes": 164970.0
     },
     "canaux": [
      {
@@ -2475,8 +2475,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 41,
-      "ventes": 23162.5
+      "commandes": 42,
+      "ventes": 23577.5
      },
      {
       "canal": "Sites référents",
@@ -2498,8 +2498,8 @@
     "du": "2026-11-27",
     "au": "2026-12-02",
     "total": {
-     "commandes": 241,
-     "ventes": 159950.0
+     "commandes": 242,
+     "ventes": 160365.0
     },
     "canaux": [
      {
@@ -2517,8 +2517,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 41,
-      "ventes": 23162.5
+      "commandes": 42,
+      "ventes": 23577.5
      },
      {
       "canal": "Sites référents",
@@ -3772,7 +3772,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-02T09:00-05:00",
+  "releve": "2026-12-02T09:15-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4057,6 +4057,12 @@
     "ht": 725.0,
     "ttc": 833.57,
     "commandes": 4
+   },
+   {
+    "date": "2026-12-02",
+    "ht": 415.0,
+    "ttc": 477.15,
+    "commandes": 1
    }
   ],
   "produits": [
@@ -4185,6 +4191,10 @@
     "inscriptions": 9
    },
    {
+    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "inscriptions": 8
+   },
+   {
     "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
     "inscriptions": 8
    },
@@ -4214,10 +4224,6 @@
    },
    {
     "titre": "2027-03-11***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 7
-   },
-   {
-    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
     "inscriptions": 7
    },
    {
@@ -4371,10 +4377,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-02T09:00-05:00",
+  "releve": "2026-12-02T09:15-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 386,
+  "commandes": 387,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4415,9 +4421,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 111,
-    "inscriptions": 172,
-    "ht": 70045.0
+    "commandes": 112,
+    "inscriptions": 173,
+    "ht": 70460.0
    }
   ],
   "derniereVisite": [
@@ -4447,9 +4453,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 162,
-    "inscriptions": 264,
-    "ht": 108695.0
+    "commandes": 163,
+    "inscriptions": 265,
+    "ht": 109110.0
    }
   ],
   "parMois": [
@@ -4476,12 +4482,12 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 4
+     "Direct / inconnu": 5
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4562,7 +4568,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 141
+    "commandes": 142
    },
    {
     "page": "/",
