@@ -202,7 +202,7 @@ var VBASE='https://groupecontex.sharepoint.com/sites/GroupeContex/Shared%20Docum
 function vurl(nn){return VBASE+encodeURIComponent(nn+' - '+CH[nn].titre+'.mp4').replace(/'/g,'%27');}
 function sopOf(nn){for(var i=0;i<SOPS.length;i++)if(SOPS[i].v.indexOf(nn)>=0)return SOPS[i];return null;}
 function card(nn,small){
-  var v=CH[nn];return '<button type="button" class="vc'+(seen[nn]?' seen':'')+'" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><span class="vu">✓ Vue</span><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
+  var v=CH[nn];return '<button type="button" class="vc" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
 }
 
 function render(CHd){
@@ -266,8 +266,7 @@ function ouvre(nn,t){
   try{history.replaceState(null,'','#v-'+nn);}catch(e){}
 }
 vid.addEventListener('error',function(){if(cur)$('verr').classList.remove('hide');});
-vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime;
-  if(vid.duration&&t>vid.duration*0.8&&!seen[cur]){seen[cur]=1;store.set('proc-vus',seen);document.querySelectorAll('.vc[data-v="'+cur+'"]').forEach(function(c){c.classList.add('seen');});}});
+vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime;});
 function ferme(){vid.pause();if(dlg.open)dlg.close();cur=null;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}}
 $('x').addEventListener('click',ferme);
 dlg.addEventListener('close',function(){vid.pause();cur=null;});
