@@ -107,6 +107,22 @@ dialog::backdrop{background:rgba(14,14,13,.82)}
 .pl-f{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--li);flex-wrap:wrap}
 .pl-f button{flex:1;font:700 13px H,sans-serif;padding:9px;border-radius:8px;border:1px solid var(--li);background:var(--cr);cursor:pointer;color:var(--k)}
 .pl-f button:hover{border-color:var(--k)}
+.pl-m{display:flex;flex-direction:column;min-width:0;min-height:0;background:#0E0E0D}
+.pl-t{display:flex;gap:6px;padding:10px 12px;background:#0E0E0D}
+.pl-t button{font:700 14px H,sans-serif;padding:8px 14px;border-radius:999px;border:1px solid #3a3835;background:transparent;color:#f4efe8;cursor:pointer}
+.pl-t button.on{background:var(--y);border-color:var(--y);color:#111}
+.pl-e{background:var(--cr);overflow:auto;max-height:calc(94vh - 56px);padding:16px}
+.es{background:#fff;border:1px solid var(--li);border-radius:10px;padding:14px;margin-bottom:14px;scroll-margin-top:10px}
+.es-h{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+.es-n{flex:0 0 auto;min-width:34px;height:34px;padding:0 8px;border-radius:999px;background:var(--y);display:grid;place-items:center;font:700 15px M,H,sans-serif}
+.es-n.z{background:var(--k);color:#fff;font:700 11px H,sans-serif;letter-spacing:.06em}
+.es-h b{display:block;font:700 18px/1.2 M,H,sans-serif}
+.es-h span{font-size:14.5px;color:var(--mu)}
+.es img{width:100%;display:block;border-radius:6px;border:1px solid var(--li);cursor:zoom-in}
+.chap button{display:grid;grid-template-columns:28px 1fr;gap:6px;width:100%;text-align:left;border:0;background:none;padding:7px 16px;font:14px/1.35 H,sans-serif;cursor:pointer;color:var(--k)}
+.chap button:hover,.chap button:focus-visible{background:var(--cr);outline:none}
+.chap button i{font-style:normal;color:var(--mu);font-variant-numeric:tabular-nums}
+.vimg{display:inline-block;margin-top:8px;font:700 13px H,sans-serif!important;color:var(--k)!important;text-decoration:underline;text-decoration-color:var(--y);text-underline-offset:3px}
 .pl-v{position:relative}.verr{position:absolute;inset:auto 16px 16px 16px;background:#fff;color:#111;border-left:4px solid #E8990F;border-radius:8px;padding:12px 14px;font-size:14.5px}.verr a{font-weight:700;display:inline-block;margin-top:4px}
 ol.ch-l{margin:0;padding:4px 16px 10px 36px;font-size:14px;line-height:1.35}ol.ch-l li{padding:5px 0;border-bottom:1px dashed var(--li)}
 .x{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font:700 20px H,sans-serif;cursor:pointer}
@@ -173,7 +189,7 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
 <dialog id="dlg" aria-label="Lecteur vidéo">
   <button class="x" id="x" aria-label="Fermer">×</button>
   <div class="pl-w">
-    <div class="pl-v"><video id="vid" controls playsinline preload="metadata"></video><div class="verr hide" id="verr">La vidéo est sur SharePoint. Connectez-vous à Microsoft 365 avec votre courriel @groupecontex.ca, puis rafraîchissez la page. <a id="vlink" target="_blank" rel="noopener">Ouvrir le dossier des vidéos ↗</a></div></div>
+    <div class="pl-m"><div class="pl-t" role="tablist"><button type="button" role="tab" id="t-vid" class="on" aria-selected="true">▶ Vidéo</button><button type="button" role="tab" id="t-img" aria-selected="false">1·2·3 Étapes en images</button></div><div class="pl-v" id="pv"><video id="vid" controls playsinline preload="metadata"></video><div class="verr hide" id="verr">La vidéo est sur SharePoint. Connectez-vous à Microsoft 365 avec votre courriel @groupecontex.ca, puis rafraîchissez la page. <a id="vlink" target="_blank" rel="noopener">Ouvrir le dossier des vidéos ↗</a></div></div><div class="pl-e hide" id="pe"></div></div>
     <div class="pl-s">
       <div class="pl-h"><div class="nn" id="pnn"></div><h3 id="ptt"></h3><a id="psop" href="#">Voir la procédure ↓</a></div>
       <div class="chap" id="chap" aria-label="Étapes de la vidéo"></div>
@@ -218,7 +234,7 @@ function render(CHd){
   $('sops').innerHTML=SOPS.map(function(s){
     var h='<article class="card sop" id="'+s.id+'" data-theme="'+esc(s.theme)+'"><div class="sop-h"><span class="tag">'+esc(s.n)+'</span><h2>'+esc(s.t)+'</h2><span class="theme">'+esc(s.theme)+'</span></div>';
     if(s.fiche)h+='<div class="fiche"><div><b>Objectif</b>'+esc(s.fiche[0])+'</div><div><b>Quand</b>'+esc(s.fiche[1])+'</div><div><b>Outil</b>'+esc(s.fiche[2])+'</div><div><b>Qui valide</b>'+esc(s.fiche[3])+'</div></div>';
-    if(s.v.length)h+='<div class="k" style="margin-top:12px">'+(s.v.length>1?'Les vidéos':'La vidéo')+'</div><div class="vrow">'+s.v.map(function(n){return card(n,1);}).join('')+'</div>';
+    if(s.v.length)h+='<div class="k" style="margin-top:12px">'+(s.v.length>1?'Les vidéos':'La vidéo')+'</div><div class="vrow">'+s.v.map(function(n){return '<div>'+card(n,1)+'<button type="button" class="vimg reset" data-e="'+n+'">1·2·3 Étapes en images →</button></div>';}).join('')+'</div>';
     if(s.ouvrir)h+='<div class="k">Avant de commencer, ouvrir</div><div class="ouv">'+s.ouvrir.map(function(o){return '<a href="'+esc(L[o[1]])+'" target="_blank" rel="noopener">'+esc(o[0])+' ↗</a>';}).join('')+'</div>';
     if(s.table)h+='<div class="tw mini"><table><thead><tr>'+s.table[0].map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+s.table.slice(1).map(function(r){return '<tr>'+r.map(function(c){return '<td>'+md(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
     s.parts.forEach(function(p,pi){
@@ -230,9 +246,10 @@ function render(CHd){
     return h+'</article>';
   }).join('');
   compte();
-  document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}ouvre(b.dataset.v);});});
+  document.querySelectorAll('[data-e]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#e-'+b.dataset.e,'_blank','noopener');return;}MODE='img';ouvre(b.dataset.e);});});
+  document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}MODE='vid';ouvre(b.dataset.v);});});
   document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});filtre();});});
-  var m=location.hash.match(/^#v-(\d\d)$/);if(m&&CH[m[1]])ouvre(m[1]);
+  var m=location.hash.match(/^#([ve])-(\d\d)$/);if(m&&CH[m[2]]){MODE=m[1]==='e'?'img':'vid';ouvre(m[2]);}
   haut();
 }
 function compte(){document.querySelectorAll('small[data-c]').forEach(function(sm){var ol=sm.parentNode.nextElementSibling,n=ol.children.length,d=ol.querySelectorAll('input:checked').length;sm.textContent=d?d+' / '+n+' faites':'';});}
@@ -258,15 +275,21 @@ function ouvre(nn,t){
   $('pnn').textContent='VIDÉO '+nn+' · '+v.sop;$('ptt').textContent=v.titre;
   $('psop').href='#'+(s?s.id:'procedures');
   vid.poster='p/'+nn+'.jpg';$('verr').classList.add('hide');vid.src=vurl(nn);
-  $('chap').innerHTML='<div class="k" style="padding:6px 16px 4px">Les étapes de la vidéo</div><ol class="ch-l">'+v.ch.map(function(c){return '<li>'+esc(c[1].replace(/^Étape \d+ · /,''))+'</li>';}).join('')+'</ol>';
+  var E=ET[nn]||[];$('chap').innerHTML='<div class="k" style="padding:6px 16px 4px">Les étapes</div>'+E.map(function(e,i){return '<button type="button" data-i="'+i+'"><i>'+(i?i:'·')+'</i><span>'+esc(i?e[0]:'Pourquoi on fait ça')+'</span></button>';}).join('');
+  $('pe').innerHTML=E.map(function(e,i){return '<article class="es" id="es-'+i+'"><div class="es-h"><span class="es-n'+(i?'':' z')+'">'+(i?i:'POURQUOI')+'</span><div><b>'+esc(i?e[0]:'Pourquoi on fait ça')+'</b><span>'+esc(e[1])+'</span></div></div><img loading="lazy" src="e/'+nn+'-'+String(i).padStart(2,'0')+'.jpg" alt="Étape '+i+' : '+esc(e[0])+'"></article>';}).join('');
+  $('pe').querySelectorAll('img').forEach(function(im){im.addEventListener('click',function(){window.open(im.src,'_blank','noopener');});});
+  $('chap').querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){mode('img');var el=$('es-'+b.dataset.i);if(el)el.scrollIntoView({block:'start'});});});
+  mode(MODE);
   $('prev').disabled=ORDER.indexOf(nn)===0;$('next').disabled=ORDER.indexOf(nn)===ORDER.length-1;
   if(!dlg.open){try{dlg.showModal();}catch(e){dlg.setAttribute('open','');}}
   if(t)vid.currentTime=t;
-  vid.play().catch(function(){});
+  if(MODE==='vid')vid.play().catch(function(){});
   try{history.replaceState(null,'','#v-'+nn);}catch(e){}
 }
 vid.addEventListener('error',function(){if(cur)$('verr').classList.remove('hide');});
 vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime;});
+var MODE='vid';function mode(m){MODE=m;$('t-vid').classList.toggle('on',m==='vid');$('t-img').classList.toggle('on',m==='img');$('t-vid').setAttribute('aria-selected',m==='vid');$('t-img').setAttribute('aria-selected',m==='img');$('pv').classList.toggle('hide',m!=='vid');$('pe').classList.toggle('hide',m!=='img');if(m==='img'){vid.pause();$('pe').scrollTop=0;}}
+$('t-vid').addEventListener('click',function(){mode('vid');});$('t-img').addEventListener('click',function(){mode('img');});
 function ferme(){vid.pause();if(dlg.open)dlg.close();cur=null;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}}
 $('x').addEventListener('click',ferme);
 dlg.addEventListener('close',function(){vid.pause();cur=null;});
@@ -280,7 +303,7 @@ function haut(){if(window.parent!==window){try{window.parent.postMessage({procH:
 addEventListener('resize',haut);addEventListener('load',haut);
 
 
-fetch('chapitres.json').then(function(r){return r.json();}).then(render).catch(function(){$('vg').innerHTML='<p class="empty">Les vidéos n’ont pas chargé. Rafraîchissez la page.</p>';});
+var ET={};fetch('etapes.json').then(function(r){return r.json();}).then(function(d){ET=d;}).catch(function(){}).then(function(){return fetch('chapitres.json');}).then(function(r){return r.json();}).then(render).catch(function(){$('vg').innerHTML='<p class="empty">Les vidéos n’ont pas chargé. Rafraîchissez la page.</p>';});
 })();
 </script>
 </body></html>
