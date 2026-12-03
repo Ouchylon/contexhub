@@ -116,7 +116,7 @@ var SOPS=[
  table:[['Chiffre','Où','Comment'],['Ventes et places restantes','[Shopify](shop)','Commandes de la semaine ; Inventory = places'],['Pubs : dépense, achats','[Ads Manager](ads)','« 7 derniers jours », Montant dépensé et Achats'],['Infolettre : ouvertures, clics','[Dialog Insight](di)','Dernier envoi › Statistiques'],['Expos : inscrits par ville','[Eventmaker](em)','Visiteurs seulement, vs l’an dernier même date'],['Actions de la semaine','[Plan marketing](plan), [Asana](asana)','Fait et prévu']],
  parts:[['Étapes',['Relever chaque chiffre à sa source (tableau).','Vérifier deux fois. Un chiffre incertain : l’écrire clairement.','Mettre à jour le [Suivi hebdo Marketing](suivi).','Formations et Expos toujours séparés : ne jamais additionner leurs chiffres.']]]},
 
-{id:'asana',n:'Asana',t:'Gérer ses tâches dans Asana',theme:'Suivi',v:['18'],
+{id:'sop-14',n:'SOP-14',t:'Gérer ses tâches dans Asana',theme:'Suivi',v:['18'],
  ouvrir:[['Asana','asana']],
  parts:[['Étapes',['Chaque demande reçue (rencontre, Teams) devient une tâche dans [Asana](asana).','Le matin : **My tasks**. Les tâches en rouge sont en retard : les régler en premier.','Travail d’équipe : ouvrir le projet › vue **Liste** (qui fait quoi) ou **Calendar** (la semaine).','Nouvelle tâche : **Create** › Task › titre qui commence par un verbe, responsable, projet, **date d’échéance**.','Mentionner quelqu’un avec @ seulement si on a besoin de cette personne.','Une fois fait et vérifié : un commentaire court (ce qui a été fait + lien du fichier), puis **Mark complete**.']]],
  pieges:'taguer des gens pour rien ; fermer une tâche sans commentaire.'}
