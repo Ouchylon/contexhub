@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Procédures marketing · Contech Bâtiment</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:M;src:url(../os/fonts/machina-bold.woff2) format('woff2');font-display:swap}
+@font-face{font-family:H;src:url(../os/fonts/helvetica.woff2) format('woff2');font-display:swap}
+@font-face{font-family:H;font-weight:700;src:url(../os/fonts/helvetica-bold.woff2) format('woff2');font-display:swap}
+:root{--cr:#F7F3ED;--gr:#E8E2D7;--y:#E8990F;--yl:#fbecd3;--k:#111;--mu:#5d584f;--ca:#fff;--li:#e2dacb;--sa:#86A397;--in:#5B618A;--bl:#86B8CE;--ok:#3d7a52}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--cr);background-image:linear-gradient(var(--gr) 1px,transparent 1px),linear-gradient(90deg,var(--gr) 1px,transparent 1px);background-size:40px 40px;color:var(--k);font:16px/1.55 H,Helvetica,Arial,sans-serif}
+.w{max-width:1120px;margin:0 auto;padding:28px 16px 70px}
+h1,h2,h3{font-family:M,H,sans-serif;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5.4vw,54px)}h2{font-size:clamp(24px,3.4vw,32px)}h3{font-size:18px}
+.o{color:var(--y)}.k{font:700 12px H,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+a{color:inherit}
+header.top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap}
+header.top img{height:42px;display:block;margin-bottom:22px}
+.lead{font-size:18px;max-width:720px;margin:12px 0 0}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 14px H,sans-serif;padding:11px 16px;border-radius:999px;border:2px solid var(--k);background:var(--ca);text-decoration:none;color:var(--k);cursor:pointer}
+.btn.y{background:var(--y);border-color:var(--y)}
+.btn:hover,.btn:focus-visible{background:var(--k);color:#fff;border-color:var(--k);outline:none}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;min-width:min(100%,330px)}
+.stat{background:var(--ca);border:1px solid var(--li);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font:700 30px/1 M,H,sans-serif}.stat span{font-size:12.5px;color:var(--mu)}
+/* barre outils */
+.bar{position:sticky;top:0;z-index:20;margin:28px -16px 0;padding:12px 16px;background:rgba(247,243,237,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--li)}
+.bar-in{max-width:1120px;margin:0 auto;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--ca);border:2px solid var(--k);border-radius:999px;padding:0 14px}
+.search input{flex:1;border:0;background:none;font:16px H,sans-serif;padding:10px 0;outline:none;min-width:0}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{font:700 13px H,sans-serif;padding:7px 12px;border-radius:999px;border:1px solid var(--li);background:var(--ca);cursor:pointer;color:var(--k)}
+.chip.on{background:var(--k);color:#fff;border-color:var(--k)}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:44px 0 14px;padding-top:16px;border-top:2px solid rgba(232,153,15,.55)}
+/* vidéothèque */
+.vg{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.vc{background:var(--ca);border:1px solid var(--li);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
+.vc:hover,.vc:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(17,17,17,.10);outline:none}
+.vc:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.th{position:relative;aspect-ratio:16/9;background:var(--cr)}
+.th img{width:100%;height:100%;object-fit:cover;display:block}
+.th .pl{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:var(--y);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.th .pl:after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.th .du{position:absolute;left:10px;bottom:10px;background:rgba(17,17,17,.82);color:#fff;font:700 12px H,sans-serif;padding:3px 7px;border-radius:4px}
+.th .vu{position:absolute;left:10px;top:10px;background:var(--ok);color:#fff;font:700 11px H,sans-serif;padding:3px 7px;border-radius:4px;display:none}
+.vc.seen .vu{display:block}
+.vb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.vb .nn{font:700 12px H,sans-serif;color:var(--y);letter-spacing:.08em}
+.vb .tt{font-weight:700;line-height:1.3}
+.vb .so{font-size:12.5px;color:var(--mu)}
+/* calendrier */
+.card{background:var(--ca);border:1px solid var(--li);border-bottom:5px solid var(--y);border-radius:10px;padding:18px 20px;min-width:0}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th{text-align:left;font:700 12px H,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);padding:8px 8px 8px 0;border-bottom:2px solid var(--k)}
+td{padding:10px 8px 10px 0;border-bottom:1px solid var(--li);vertical-align:top}
+td a.sl{font-weight:700;color:var(--y);text-decoration:none;white-space:nowrap}
+.tw{overflow-x:auto}
+/* procédures */
+.sop{margin-top:18px;scroll-margin-top:84px}
+.sop-h{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:4px}
+.tag{font:700 12px H,sans-serif;letter-spacing:.12em;background:var(--k);color:#fff;padding:4px 9px;border-radius:4px}
+.theme{font-size:13px;color:var(--mu)}
+.fiche{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--li);border:1px solid var(--li);border-radius:8px;overflow:hidden;margin:14px 0}
+.fiche div{background:var(--cr);padding:10px 12px;font-size:14px}.fiche b{display:block;font:700 11px H,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mu);margin-bottom:3px}
+.vrow{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));margin:6px 0 16px}
+.vrow .vc .vb{padding:9px 11px 11px}.vrow .vc .tt{font-size:14px}
+.ouv{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0 14px}
+.ouv a{font:700 13px H,sans-serif;padding:7px 12px;border-radius:6px;background:var(--yl);text-decoration:none;border:1px solid #f1d6a6}
+.ouv a:hover,.ouv a:focus-visible{background:var(--y);outline:none}
+.part{margin-top:16px}
+.part h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.part h3 small{font:400 13px H,sans-serif;color:var(--mu)}
+ol.st{list-style:none;margin:10px 0 0;padding:0;counter-reset:s}
+ol.st li{counter-increment:s;display:grid;grid-template-columns:28px 22px 1fr;gap:8px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--li)}
+ol.st li:before{content:counter(s);font:700 13px M,H,sans-serif;width:26px;height:26px;border-radius:50%;background:var(--cr);border:1px solid var(--li);display:grid;place-items:center}
+ol.st input{width:18px;height:18px;margin:4px 0 0;accent-color:var(--ok);cursor:pointer}
+ol.st li span,td,.note{overflow-wrap:anywhere}
+ol.st li>*{min-width:0}
+ol.st li.done span{color:var(--mu);text-decoration:line-through;text-decoration-color:rgba(0,0,0,.3)}
+ol.st li.done:before{background:var(--ok);color:#fff;border-color:var(--ok)}
+.note{margin-top:14px;padding:12px 14px;border-left:4px solid var(--y);background:#FDF1DC;border-radius:0 8px 8px 0;font-size:14.5px}
+.note.p{border-color:#B9314F;background:#fbe9ec}
+.mini{margin-top:12px}
+.reset{font:700 12px H,sans-serif;border:0;background:none;color:var(--mu);text-decoration:underline;cursor:pointer;padding:0}
+.hide{display:none!important}
+.empty{padding:30px;text-align:center;color:var(--mu)}
+ul.vig{margin:0;padding-left:20px}ul.vig li{margin:6px 0}
+mark{background:#ffe2a8;padding:0 2px;border-radius:2px}
+/* lecteur */
+dialog{border:0;padding:0;border-radius:14px;width:min(1180px,96vw);max-height:94vh;background:var(--ca);color:var(--k);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog::backdrop{background:rgba(14,14,13,.82)}
+.pl-w{display:grid;grid-template-columns:minmax(0,1fr) 300px;max-height:94vh}
+.pl-v{background:#0E0E0D;display:flex;align-items:center}
+.pl-v video{width:100%;display:block;aspect-ratio:16/9;background:#0E0E0D}
+.pl-s{display:flex;flex-direction:column;min-height:0;border-left:1px solid var(--li)}
+.pl-h{padding:16px 16px 10px;border-bottom:1px solid var(--li)}
+.pl-h .nn{font:700 12px H,sans-serif;color:var(--y);letter-spacing:.08em}
+.pl-h h3{margin-top:4px;font-size:19px}
+.pl-h a{font-size:13.5px;font-weight:700}
+.chap{overflow:auto;flex:1;min-height:0;padding:6px 0}
+.chap button{display:grid;grid-template-columns:46px 1fr;gap:6px;width:100%;text-align:left;border:0;background:none;padding:8px 16px;font:14px/1.35 H,sans-serif;cursor:pointer;color:var(--k)}
+.chap button:hover,.chap button:focus-visible{background:var(--cr);outline:none}
+.chap button.on{background:var(--yl);box-shadow:inset 3px 0 0 var(--y);font-weight:700}
+.chap time{color:var(--mu);font-variant-numeric:tabular-nums;font-size:13px}
+.pl-f{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--li);flex-wrap:wrap}
+.pl-f button{flex:1;font:700 13px H,sans-serif;padding:9px;border-radius:8px;border:1px solid var(--li);background:var(--cr);cursor:pointer;color:var(--k)}
+.pl-f button:hover{border-color:var(--k)}
+.x{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font:700 20px H,sans-serif;cursor:pointer}
+@media(max-width:860px){.pl-w{grid-template-columns:1fr;overflow:auto}.pl-s{border-left:0}.chap{max-height:34vh}.fiche{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.fiche{grid-template-columns:1fr}ol.st li{grid-template-columns:26px 20px 1fr}.card{padding:16px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vc{transition:none}}
+body.emb .w>header.top,body.emb .bar,body.emb #calendrier,body.emb #procedures,body.emb #vigilance,body.emb #contacts{display:none}
+body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .sh{margin-top:0;border-top:0;padding-top:0}
+@media print{.bar,dialog,.vg,.vrow,.btns{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="w">
+<header class="top">
+  <div>
+    <img src="../os/logo.png" alt="Contech Bâtiment">
+    <div class="k">Guide des procédures marketing</div>
+    <h1>Procédures <span class="o">marketing</span></h1>
+    <p class="lead">Chaque tâche du marketing de Contech, étape par étape, avec sa vidéo. Regardez la vidéo, puis cochez les étapes au fur et à mesure.</p>
+    <div class="btns">
+      <a class="btn y" id="b-guide" target="_blank" rel="noopener">Version Word du guide ↗</a>
+      <a class="btn" id="b-dos" target="_blank" rel="noopener">Dossier des vidéos (SharePoint) ↗</a>
+    </div>
+  </div>
+  <div class="stats" aria-label="En bref">
+    <div class="stat"><b id="s-sop">—</b><span>procédures</span></div>
+    <div class="stat"><b id="s-vid">—</b><span>vidéos</span></div>
+    <div class="stat"><b id="s-min">—</b><span>minutes au total</span></div>
+  </div>
+</header>
+
+<div class="bar"><div class="bar-in">
+  <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Chercher : infolettre, UTM, annulée, Shopify…" aria-label="Chercher une procédure"></label>
+  <div class="chips" id="chips" role="group" aria-label="Filtrer par thème"></div>
+</div></div>
+
+<section id="videos">
+  <div class="sh"><h2>Vidéo<span class="o">thèque</span></h2><span class="k">18 vidéos · 1 à 3 minutes chacune</span></div>
+  <div class="vg" id="vg"></div>
+</section>
+
+<section id="calendrier">
+  <div class="sh"><h2>Le <span class="o">rythme</span></h2><span class="k">Tâches récurrentes</span></div>
+  <div class="card tw"><table><thead><tr><th>Quand</th><th>Tâche</th><th>Procédure</th></tr></thead><tbody id="cal"></tbody></table></div>
+</section>
+
+<section id="procedures">
+  <div class="sh"><h2>Les <span class="o">procédures</span></h2><span class="k">Vos coches restent dans ce navigateur · <button class="reset" id="rz">tout décocher</button></span></div>
+  <div id="sops"></div>
+  <div class="empty card hide" id="none">Aucune procédure ne correspond. Essayez un autre mot.</div>
+</section>
+
+<section id="vigilance">
+  <div class="sh"><h2>Points de <span class="o">vigilance</span></h2></div>
+  <div class="card"><ul class="vig" id="vig"></ul></div>
+</section>
+
+<section id="contacts">
+  <div class="sh"><h2>Qui <span class="o">contacter</span></h2></div>
+  <div class="card tw"><table><thead><tr><th>Personne</th><th>Rôle</th><th>Pour quoi</th></tr></thead><tbody id="ct"></tbody></table></div>
+</section>
+</div>
+
+<dialog id="dlg" aria-label="Lecteur vidéo">
+  <button class="x" id="x" aria-label="Fermer">×</button>
+  <div class="pl-w">
+    <div class="pl-v"><video id="vid" controls playsinline preload="metadata"></video></div>
+    <div class="pl-s">
+      <div class="pl-h"><div class="nn" id="pnn"></div><h3 id="ptt"></h3><a id="psop" href="#">Voir la procédure ↓</a></div>
+      <div class="chap" id="chap" aria-label="Étapes de la vidéo"></div>
+      <div class="pl-f"><button id="prev">← Précédente</button><button id="next">Suivante →</button></div>
+    </div>
+  </div>
+</dialog>
+
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+var EMB=/[?&]embed=1/.test(location.search);if(EMB)document.body.classList.add('emb');
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function md(s){
+  return esc(s).replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>').replace(/\[([^\]]+)\]\(([^)]+)\)/g,function(_,t,k){var u=L[k]||k;if(!/^https:\/\//.test(u))return t;return '<a href="'+esc(u)+'" target="_blank" rel="noopener">'+t+'</a>';});
+}
+function mmss(s){s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+var store={get:function(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+var done=store.get('proc-done')||{}, seen=store.get('proc-vus')||{};
+var CH={}, ORDER=[];
+$('b-guide').href=L.guide; $('b-dos').href=L.vdossier;
+
+function sopOf(nn){for(var i=0;i<SOPS.length;i++)if(SOPS[i].v.indexOf(nn)>=0)return SOPS[i];return null;}
+function card(nn,small){
+  var v=CH[nn];return '<button type="button" class="vc'+(seen[nn]?' seen':'')+'" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><span class="vu">✓ Vue</span><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
+}
+
+function render(CHd){
+  CH=CHd; ORDER=Object.keys(CH).sort();
+  var tot=ORDER.reduce(function(a,k){return a+CH[k].total;},0);
+  $('s-sop').textContent=SOPS.length; $('s-vid').textContent=ORDER.length; $('s-min').textContent=Math.round(tot/60);
+  $('vg').innerHTML=ORDER.map(function(k){return card(k);}).join('');
+  $('cal').innerHTML=CAL.map(function(r){var s=SOPS.filter(function(x){return x.id===r[2];})[0];return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+md(r[1])+'</td><td><a class="sl" href="#'+r[2]+'">'+esc(s?s.n:'')+' ↓</a></td></tr>';}).join('');
+  $('vig').innerHTML=VIGIL.map(function(t){return '<li>'+md(t)+'</li>';}).join('');
+  $('ct').innerHTML=CONTACTS.map(function(r){return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+esc(r[1])+'</td><td>'+esc(r[2])+'</td></tr>';}).join('');
+  var themes=['Tout'];SOPS.forEach(function(s){if(themes.indexOf(s.theme)<0)themes.push(s.theme);});
+  $('chips').innerHTML=themes.map(function(t,i){return '<button type="button" class="chip'+(i?'':' on')+'" data-t="'+esc(t)+'">'+esc(t)+'</button>';}).join('');
+  $('sops').innerHTML=SOPS.map(function(s){
+    var h='<article class="card sop" id="'+s.id+'" data-theme="'+esc(s.theme)+'"><div class="sop-h"><span class="tag">'+esc(s.n)+'</span><h2>'+esc(s.t)+'</h2><span class="theme">'+esc(s.theme)+'</span></div>';
+    if(s.fiche)h+='<div class="fiche"><div><b>Objectif</b>'+esc(s.fiche[0])+'</div><div><b>Quand</b>'+esc(s.fiche[1])+'</div><div><b>Outil</b>'+esc(s.fiche[2])+'</div><div><b>Qui valide</b>'+esc(s.fiche[3])+'</div></div>';
+    if(s.v.length)h+='<div class="k" style="margin-top:12px">'+(s.v.length>1?'Les vidéos':'La vidéo')+'</div><div class="vrow">'+s.v.map(function(n){return card(n,1);}).join('')+'</div>';
+    if(s.ouvrir)h+='<div class="k">Avant de commencer, ouvrir</div><div class="ouv">'+s.ouvrir.map(function(o){return '<a href="'+esc(L[o[1]])+'" target="_blank" rel="noopener">'+esc(o[0])+' ↗</a>';}).join('')+'</div>';
+    if(s.table)h+='<div class="tw mini"><table><thead><tr>'+s.table[0].map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+s.table.slice(1).map(function(r){return '<tr>'+r.map(function(c){return '<td>'+md(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
+    s.parts.forEach(function(p,pi){
+      var key=s.id+'-'+pi;
+      h+='<div class="part"><h3>'+(s.parts.length>1?String.fromCharCode(65+pi)+'. ':'')+esc(p[0])+' <small data-c="'+key+'"></small></h3><ol class="st">'+p[1].map(function(t,i){var id=key+'-'+i,ck=!!done[id];return '<li'+(ck?' class="done"':'')+'><input type="checkbox" data-id="'+id+'"'+(ck?' checked':'')+' aria-label="Étape '+(i+1)+' faite"><span>'+md(t)+'</span></li>';}).join('')+'</ol></div>';
+    });
+    if(s.extra)h+='<div class="note">'+s.extra+'</div>';
+    if(s.pieges)h+='<div class="note p"><b>Pièges :</b> '+esc(s.pieges)+'</div>';
+    return h+'</article>';
+  }).join('');
+  compte();
+  document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}ouvre(b.dataset.v);});});
+  document.querySelectorAll('ol.st input').forEach(function(c){c.addEventListener('change',function(){done[c.dataset.id]=c.checked;if(!c.checked)delete done[c.dataset.id];store.set('proc-done',done);c.parentNode.classList.toggle('done',c.checked);compte();});});
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});filtre();});});
+  var m=location.hash.match(/^#v-(\d\d)$/);if(m&&CH[m[1]])ouvre(m[1]);
+  haut();
+}
+function compte(){document.querySelectorAll('small[data-c]').forEach(function(sm){var ol=sm.parentNode.nextElementSibling,n=ol.children.length,d=ol.querySelectorAll('input:checked').length;sm.textContent=d?d+' / '+n+' faites':'';});}
+$('rz').addEventListener('click',function(){done={};store.set('proc-done',done);document.querySelectorAll('ol.st input').forEach(function(c){c.checked=false;c.parentNode.classList.remove('done');});compte();});
+
+function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+function filtre(){
+  var q=norm($('q').value.trim()),t=(document.querySelector('.chip.on')||{}).dataset;t=t?t.t:'Tout';var n=0;
+  SOPS.forEach(function(s){
+    var el=$(s.id),txt=norm(s.n+' '+s.t+' '+s.theme+' '+JSON.stringify(s.parts)+' '+(s.extra||'')+' '+(s.pieges||'')+' '+s.v.map(function(v){return CH[v]?CH[v].titre:'';}).join(' '));
+    var ok=(t==='Tout'||s.theme===t)&&(!q||q.split(/\s+/).every(function(w){return txt.indexOf(w)>=0;}));
+    el.classList.toggle('hide',!ok);if(ok)n++;
+  });
+  document.querySelectorAll('#vg .vc').forEach(function(c){var v=CH[c.dataset.v],s=sopOf(c.dataset.v),txt=norm(v.titre+' '+v.sop+' '+v.ch.map(function(x){return x[1];}).join(' '));c.classList.toggle('hide',!((t==='Tout'||(s&&s.theme===t)||SOPS.some(function(x){return x.theme===t&&x.v.indexOf(c.dataset.v)>=0;}))&&(!q||q.split(/\s+/).every(function(w){return txt.indexOf(w)>=0;}))));});
+  $('none').classList.toggle('hide',n>0);haut();
+}
+$('q').addEventListener('input',filtre);
+
+/* lecteur */
+var dlg=$('dlg'),vid=$('vid'),cur=null;
+function ouvre(nn,t){
+  cur=nn;var v=CH[nn],s=sopOf(nn);
+  $('pnn').textContent='VIDÉO '+nn+' · '+v.sop;$('ptt').textContent=v.titre;
+  $('psop').href='#'+(s?s.id:'procedures');
+  vid.poster='p/'+nn+'.jpg';vid.src='v/'+nn+'.mp4';
+  $('chap').innerHTML=v.ch.map(function(c,i){return '<button type="button" data-t="'+c[0]+'"><time>'+mmss(i?c[0]:0)+'</time><span>'+esc(c[1].replace(/^Étape \d+ · /,''))+'</span></button>';}).join('');
+  $('chap').querySelectorAll('button').forEach(function(b,i){b.addEventListener('click',function(){vid.currentTime=i?+b.dataset.t:0;vid.play().catch(function(){});});});
+  $('prev').disabled=ORDER.indexOf(nn)===0;$('next').disabled=ORDER.indexOf(nn)===ORDER.length-1;
+  if(!dlg.open){try{dlg.showModal();}catch(e){dlg.setAttribute('open','');}}
+  if(t)vid.currentTime=t;
+  vid.play().catch(function(){});
+  try{history.replaceState(null,'','#v-'+nn);}catch(e){}
+}
+vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime,bs=$('chap').querySelectorAll('button'),k=0;CH[cur].ch.forEach(function(c,i){if(t>=c[0]-0.05)k=i;});bs.forEach(function(b,i){b.classList.toggle('on',i===k);});
+  if(t>CH[cur].total*0.8&&!seen[cur]){seen[cur]=1;store.set('proc-vus',seen);document.querySelectorAll('.vc[data-v="'+cur+'"]').forEach(function(c){c.classList.add('seen');});}});
+function ferme(){vid.pause();if(dlg.open)dlg.close();cur=null;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}}
+$('x').addEventListener('click',ferme);
+dlg.addEventListener('close',function(){vid.pause();cur=null;});
+dlg.addEventListener('click',function(e){if(e.target===dlg)ferme();});
+$('psop').addEventListener('click',function(e){e.preventDefault();var id=this.getAttribute('href').slice(1);ferme();var el=$(id);if(el){el.classList.remove('hide');el.scrollIntoView({block:'start'});}});
+$('prev').addEventListener('click',function(){var i=ORDER.indexOf(cur);if(i>0)ouvre(ORDER[i-1]);});
+$('next').addEventListener('click',function(){var i=ORDER.indexOf(cur);if(i<ORDER.length-1)ouvre(ORDER[i+1]);});
+
+/* intégration dans le Système d'opération : hauteur envoyée au parent */
+function haut(){if(window.parent!==window){try{window.parent.postMessage({procH:document.documentElement.scrollHeight},'*');}catch(e){}}}
+addEventListener('resize',haut);addEventListener('load',haut);
+
+
+fetch('chapitres.json').then(function(r){return r.json();}).then(render).catch(function(){$('vg').innerHTML='<p class="empty">Les vidéos n’ont pas chargé. Rafraîchissez la page.</p>';});
+})();
+</script>
+</body></html>

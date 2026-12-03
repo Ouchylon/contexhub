@@ -1,0 +1,129 @@
+/* Procédures marketing Contech Bâtiment — contenu de la page (les étapes, liens et vidéos).
+   Mini-balisage : **gras** et [texte](cléDeLien ou https://…). */
+var SP='https://groupecontex.sharepoint.com';
+function dossier(p){return SP+'/sites/GroupeContex/Shared%20Documents/Forms/AllItems.aspx?id='+encodeURIComponent('/sites/GroupeContex/Shared Documents/Contech Bâtiment/'+p);}
+function xl(id){return SP+'/:x:/r/sites/GroupeContex/_layouts/15/Doc.aspx?sourcedoc=%7B'+id+'%7D&action=default';}
+function wd(id){return SP+'/:w:/r/sites/GroupeContex/_layouts/15/Doc.aspx?sourcedoc=%7B'+id+'%7D&action=default';}
+var L={
+  guide:wd('d4a747b0-d5f6-4f0d-97ec-b56003c71640'),
+  tb:xl('4fc8ff60-6fb5-4c58-9b74-301fee419aa6'), plan:xl('8c64b7e0-52d4-432a-b083-b1f1069cad84'), suivi:wd('f02f917b-b57f-4106-a3b7-8638f0a067e5'),
+  visuels:dossier('Marketing/2026/05_VISUELS'), gabarits:dossier('Marketing/2026/05_VISUELS/GABARITS'), sop:dossier('Marketing/2026/00_PROCÉDURES (SOP)'),
+  vdossier:dossier('Marketing/2026/00_PROCÉDURES (SOP)/Vidéos'), polices:dossier('Marketing/Branding/1- Nouvelle image de marque'), logos:dossier('Marketing/Branding/00 - Logo/PNG'),
+  plansCours:dossier('Formations/02-Formations en entreprise/Formations (Word-PDF)'), photos:dossier('Marketing/Site Contech.ca/REFONTE 2025-2026/Photos formateurs'),
+  infoExpos:dossier('Expos contech/2026/COMMUNICATION - MARKETING/06 - INFOLETTRES'), visuelsExpos:dossier('Expos contech/2026/COMMUNICATION - MARKETING/04 - VISUELS'),
+  charte:SP+'/sites/GroupeContex/Shared%20Documents/Groupe%20Contex/CHARTE%20GRAPHIQUE/Contech%20B%C3%A2timent%20-%20Charte%20Graphique.pdf',
+  utm:'https://docs.google.com/spreadsheets/d/1Gz5wY5RMPDAda09mtd3Xeu0DVTRX2H03Y1kwmE3T_jo/edit', di:'https://app.dialoginsight.com',
+  ads:'https://adsmanager.facebook.com/adsmanager/manage/campaigns?act=2957431290951167&business_id=1750725825158361',
+  aud:'https://adsmanager.facebook.com/adsmanager/audiences?act=2957431290951167&business_id=1750725825158361',
+  planner:'https://business.facebook.com/latest/content_calendar?business_id=1750725825158361', li:'https://www.linkedin.com/company/442129/admin/dashboard/',
+  cm:'https://www.linkedin.com/campaignmanager/accounts/557099721/campaigns', shop:'https://admin.shopify.com/store/groupe-contech/products',
+  em:'https://app.eventmaker.io', gads:'https://ads.google.com', asana:'https://app.asana.com', basecamp:'https://launchpad.37signals.com',
+  experts:'https://contech.qc.ca/pages/experts', site:'https://contech.qc.ca',
+  insMtl:'https://montreal.expocontech.ca/registration/697b1e2e41451e597e730494', insQc:'https://quebec.expocontech.ca/registration/697b1f424b62e82cf65baec1'
+};
+
+var SOPS=[
+{id:'sop-01',n:'SOP-01',t:'Infolettre Hebdo Formations',theme:'Infolettres',v:['01','02','03'],
+ fiche:['Promouvoir les formations des semaines à venir','Chaque semaine, sans exception (même la semaine d’une Expo)','Dialog Insight','Lita ou Lyana'],
+ ouvrir:[['Tableau de bord A2026','tb'],['Dialog Insight','di'],['Photos des formateurs','photos'],['Nomenclature UTM','utm']],
+ parts:[
+  ['Choisir les formations',['Ouvrir le [Tableau de bord A2026](tb), onglet A2026.','Garder les formations des **3 prochaines semaines**.','Écarter celles au statut **ANNULÉ** ou **Reportée** : elles ne vont jamais dans l’infolettre.','**5 inscrits ou moins** = pas encore confirmée. Demander à Lyana sur Teams si elle est maintenue avant de la mettre.','Noter la liste finale (3 à 6 formations) : titre complet, date, heures, formateur.']],
+  ['Dupliquer l’envoi de la semaine passée',['Ouvrir [Dialog Insight](di) › Courriels › liste des envois.','Trouver le dernier « Hebdo Formations – [date] ».','Cliquer **Dupliquer** **une seule fois**, puis attendre la fin du chargement (recliquer crée des doublons).','Renommer la copie « Hebdo Formations – [date de l’envoi] ».','Vérifier : type **Bulletin Formation**, expéditeur **Formations Contech Bâtiment**.']],
+  ['Mettre à jour le contenu',['Changer l’objet et le texte d’aperçu (une phrase sur la formation la plus importante).','Dans chaque carte : **titre complet**, date, heures, UEC, formateur et sa photo ([dossier des photos](photos) ou [page des experts](experts)).','Supprimer les cartes des formations qui ne sont plus dans la liste.','Garder la même mise en page et les mêmes boutons orange « Inscrivez-vous ».']],
+  ['Mettre les liens UTM',['Copier l’adresse de la fiche sur [contech.qc.ca](site).','Ajouter : ?utm_source=newsletter&utm_medium=email&utm_campaign=hebdo_JJ_MM_AA&utm_content=formationJJMMAA-[nom-court]','Coller ce lien sur l’image, le titre **et** le bouton de la carte.','Inscrire le lien dans la [nomenclature UTM](utm), onglet « Formations Contech 2026 ».']],
+  ['Vérifier, tester, programmer',['**Aperçu** : vérifier chaque date, heure et nom, aussi en version mobile.','Cliquer sur **chaque** lien : il doit ouvrir la bonne formation.','Envoyer un **test à soi-même seulement**, l’ouvrir dans Outlook et tout revérifier.','Envoyer le test à Lita ou Lyana et attendre leur OK.','Vérifier qu’aucun autre Hebdo n’est déjà programmé pour la même semaine.','Programmer (habituellement le mardi, 8 h 30).','Le lendemain : envoi › **Statistiques** › noter ouvertures et clics pour le lundi (SOP-13).']]
+ ],
+ extra:'<b>Formats des images :</b> bannière vedette 1800 × 600 · bandeau 1800 × 300 · photo de rangée 200 × 200 · bandeau carré 400 × 400.',
+ pieges:'cliquer « Dupliquer » deux fois ; programmer sans test ; laisser une formation annulée ; oublier les UTM ; photo du formateur pas à jour.'},
+
+{id:'sop-02',n:'SOP-02',t:'Publications réseaux sociaux',theme:'Réseaux sociaux',v:['04','05'],
+ fiche:['Garder une présence constante et pousser les formations','Une par jour en semaine ; Facebook la fin de semaine','Meta Business Suite, page LinkedIn','Aucune (Patrick vérifie LinkedIn)'],
+ ouvrir:[['Tableau de bord A2026','tb'],['Plan marketing 2026','plan'],['Dossier 05_VISUELS','visuels'],['Plans de cours','plansCours'],['Planificateur Meta','planner'],['Page LinkedIn','li']],
+ parts:[
+  ['Préparer la publication',['Dans le [Tableau de bord A2026](tb), choisir une formation des 3 prochaines semaines avec **peu d’inscrits**.','Ouvrir son plan de cours ([plans de cours](plansCours)) et y prendre 3 objectifs. Ne rien inventer.','Prendre son visuel dans [05_VISUELS](visuels) › dossier du mois (sinon : SOP-10).','Écrire dans cet ordre : une question d’accroche · une phrase qui nomme le formateur · trois lignes « ✅ objectif » · « 📅 date · en ligne · durée · UEC » · « Inscrivez-vous dès maintenant 👉 » + lien.','Lien : fiche + ?utm_source=facebook&utm_medium=social&utm_campaign=formations_[mois]_[année]&utm_content=[nom-court] (linkedin pour LinkedIn).','Relire : aucune faute, bonne date, bon formateur.']],
+  ['Programmer sur Facebook',['Ouvrir le [planificateur Meta](planner) › **Créer une publication**.','Coller le texte et ajouter le visuel.','Identifier le formateur et sa compagnie avec @.','Vérifier que **« Partager en story » est désactivé**.','Flèche à côté de Publier › **Programmer** › date à **12 h 00**.','Plus de 29 jours d’avance : brouillon + rappel Outlook.']],
+  ['Programmer sur LinkedIn',['Ouvrir la [page LinkedIn](li) en vue admin › **Créer** › Commencer une publication.','Coller le texte (lien UTM « linkedin ») et ajouter le visuel.','Identifier le formateur et sa compagnie avec @.','**Icône horloge** › date à **8 h 30** › Suivant › Programmer.']],
+  ['Noter',['Inscrire la publication dans le [Plan marketing 2026](plan) (SOP-03).']]
+ ],
+ pieges:'fait inventé ; même formation deux jours de suite ; publication Facebook le soir ; oublier un des deux réseaux.'},
+
+{id:'sop-03',n:'SOP-03',t:'Plan marketing 2026 et liens UTM',theme:'Suivi',v:['06'],
+ fiche:['Garder une trace de chaque publication, pub et lien','À chaque publication ou pub','Excel (SharePoint), Google Sheet UTM','Aucune'],
+ ouvrir:[['Plan marketing 2026','plan'],['Nomenclature UTM','utm']],
+ parts:[
+  ['Inscrire une publication',['Ouvrir le [Plan marketing 2026](plan) : on écrit directement, ça s’enregistre seul.','Onglet **Publications RS**.','Trouver la date, clic droit sur le numéro de ligne en dessous › **Insérer**.','Remplir : date, sujet, texte Facebook, texte LinkedIn, lien du visuel (SharePoint : clic droit › Copier le lien).','Pub ou créatif : onglet **Liens créatifs**, même méthode.']],
+  ['Construire un lien UTM',['Copier l’adresse de la page.','Ajouter ?utm_source=…&utm_medium=…&utm_campaign=…&utm_content=… selon le tableau ci-dessous. utm_content = nom court, sans espace ni accent.','Coller le lien dans le navigateur : il doit ouvrir la bonne page.','L’inscrire dans la [nomenclature UTM](utm).']]
+ ],
+ table:[['Canal','utm_source','utm_medium','utm_campaign'],['Infolettre','newsletter','email','hebdo_JJ_MM_AA'],['Facebook','facebook','social','formations_[mois]_[année]'],['LinkedIn','linkedin','social','formations_[mois]_[année]'],['Pub Meta','facebook','paid_social','formations_[mois]_[année]'],['Pub LinkedIn','linkedin','paid_social','expo_[ville]_[année] ou formations_…']]},
+
+{id:'sop-04',n:'SOP-04',t:'Publicités Meta (Facebook et Instagram)',theme:'Pubs',v:['08','09','10','11'],
+ fiche:['Générer des achats de formations à un coût raisonnable','Une campagne active en tout temps ; coup d’œil chaque jour','Meta Ads Manager','Lita (budget)'],
+ ouvrir:[['Ads Manager','ads'],['Audiences Meta','aud'],['Dossier 05_VISUELS','visuels'],['Tableau de bord A2026','tb']],
+ table:[['Période','Meta','LinkedIn','Google (interne)'],['Décembre 2026','1 000 $ max.','—','—'],['Janvier et février 2027','1 000 $ / mois','300 $ / mois','1 000 $ / mois']],
+ parts:[
+  ['Vérification du matin (5 minutes)',['Ouvrir [Ads Manager](ads), période **Hier**.','Colonne **Diffusion** : tout doit être « Active ». Une pub refusée : cliquer et lire la raison.','**Montant dépensé** et **Achats** : 7 jours de dépense sans achat = mettre la pub en pause.','Colonne **Fin** : une campagne finit dans 7 jours ou moins ? Préparer la suivante.']],
+  ['Nouvelle campagne (dupliquer)',['Cocher la dernière campagne de formations qui a bien marché › **Dupliquer** › Campagne d’origine.','Renommer « Formations [MOIS][AA] - [angle] (achat) ». Objectif **Ventes**, optimisé sur l’**achat**.','Ensemble de pubs : **budget quotidien** et **dates**. Budget × jours ≤ total approuvé.','Prospection : Québec, intérêts construction, architecture, génie, gestion immobilière. Reciblage : « ATC - 30j » inclus, « Purchase - 30j » exclu.','Visuel **carré 1080 × 1080** pour chaque pub.','Titre « [Formation] · [date] », bouton **S’inscrire**, lien avec utm_medium=paid_social.']],
+  ['Fermer toutes les options automatiques (chaque pub)',['**Multi-advertiser ads** : décocher.','**Personalized destinations** › Product browsing : Off.','**Website summaries** : décocher « Selling points ».','**Format display options** › Carousel : décocher « Show products ».','**Interactive experiences** : tout décocher.','**Enhancements** : tout à Off, « Prompts and responses » à Off.']],
+  ['Publier',['**Preview to publish** › relire lien, dates, budget, options.','**Publish**.','Le lendemain : Diffusion « Active » et dépense commencée.','Inscrire la campagne dans le [Plan marketing 2026](plan), onglet Liens créatifs.']],
+  ['Formation annulée',['Dans [Ads Manager](ads), chercher un mot du titre de la formation.','Mettre en pause tout ce qui apparaît (campagne, ensemble, pub).','Le jour même, passer la fiche Shopify en brouillon (SOP-07).']]
+ ],
+ pieges:'la fenêtre Meta qui propose d’augmenter le budget : fermer sans appliquer. Jamais plus de +20 % de budget d’un coup. Jamais au-dessus du budget approuvé.'},
+
+{id:'sop-05',n:'SOP-05',t:'Publicités LinkedIn',theme:'Pubs',v:['12'],
+ fiche:['Recibler les visiteurs du site et booster les publications','Selon les campagnes','LinkedIn Campaign Manager','Lita'],
+ ouvrir:[['Campaign Manager','cm']],
+ parts:[['Étapes',['**Règle de la direction** : reciblage seulement (visiteurs du site, 90 jours) et boost des publications. Jamais d’audience froide.','Ouvrir [Campaign Manager](cm) (compte 557099721) › groupe de campagnes › **Créer** › Campagne.','Audience : reciblage des visiteurs du site (90 jours).','Budget à vie : il ne peut pas descendre sous « dépensé + 10 $ par jour restant ». Pour arrêter : pause.','Lien : ?utm_source=linkedin&utm_medium=paid_social&utm_campaign=…&utm_content=…','Changer un visuel : créer une nouvelle pub (Add media › Upload › Select), puis mettre l’ancienne en pause.']]]},
+
+{id:'sop-06',n:'SOP-06',t:'Google Ads (agence Hamak)',theme:'Pubs',v:[],
+ fiche:['Recherche et Display','Suivi mensuel','Google Ads','Lita'],
+ parts:[['Étapes',['Ouvrir [Google Ads](gads) avec le compte Google « marketing » de Contech.','Campagnes de Hamak : **ne rien modifier**.','Campagnes internes : préfixe « OUCH » et étiquette « Interne ».','Ce qu’on envoie à Hamak est validé par Lita, puis envoyé en pièce jointe ou WeTransfer (jamais un lien SharePoint interne).']]]},
+
+{id:'sop-07',n:'SOP-07',t:'Fiches de formations dans Shopify',theme:'Shopify',v:['13','14'],
+ fiche:['Une fiche à jour pour chaque séance','À chaque nouvelle date ou annulation','Shopify (groupe-contech)','Lyana Wu'],
+ ouvrir:[['Shopify – produits','shop'],['Tableau de bord A2026','tb'],['Plans de cours','plansCours']],
+ parts:[
+  ['Nouvelle séance',['Ouvrir [Shopify – produits](shop) et une fiche de la même formation.','**Plus d’actions** › **Dupliquer**.','Titre « AAAA-MM-JJ***Titre » (ex. 2027-01-15***Murs-rideaux).','Changer date, prix, formateur, image et description (plan de cours).','Garder les pastilles de niveau (Fondamentaux, Expertise, Excellence).','**Inventaire = nombre de places.**','Statut **Brouillon** jusqu’à l’OK de Lyana, puis **Actif**.']],
+  ['Formation annulée',['Ouvrir la fiche dans [Shopify](shop).','Statut › **Brouillon** › Enregistrer.','Mettre ses pubs en pause (SOP-04).']]
+ ],
+ extra:'<b>À savoir :</b> la colonne « Inventory » = places restantes. On la vérifie avant d’écrire « Dernières places ». Tout changement au thème se fait sur une copie, jamais sur le thème publié.'},
+
+{id:'sop-08',n:'SOP-08',t:'Courriels des Expos',theme:'Expos',v:[],
+ fiche:['Faire inscrire les visiteurs, puis les faire venir','Selon le calendrier des envois (juin à novembre)','Dialog Insight','Lita'],
+ ouvrir:[['Infolettres Expos','infoExpos'],['Visuels Expos','visuelsExpos'],['Dialog Insight','di']],
+ parts:[['Étapes',['Ouvrir « Planification Infolettres Expos » dans le [dossier des infolettres Expos](infoExpos) : il dit quel envoi part quel jour.','Dans [Dialog Insight](di), dupliquer l’envoi Expo précédent (une seule fois).','Garder la structure : bannières des conférences cliquables, bouton orange « Je m’inscris gratuitement », bloc « Un collègue devrait être là? ».','Chaque bouton mène au formulaire de la bonne ville ([Montréal](insMtl) ou [Québec](insQc)), avec UTM.','Visuels de conférences : René-Claude Sénécal (graphiste externe). Lui envoyer photos et logos en pièces jointes.','Test à soi-même › OK de Lita › programmation à 8 h 30.']]],
+ extra:'<b>En saison :</b> chaque semaine, inscriptions par ville comparées à l’an dernier à la même date (visiteurs seulement), envoyées à Patrick avec Lita et Lyana en copie.'},
+
+{id:'sop-09',n:'SOP-09',t:'Eventmaker (Expos)',theme:'Expos',v:[],
+ ouvrir:[['Eventmaker','em']],
+ parts:[['Étapes',['Questions des exposants : boîte expos.contech@groupecontex.ca.','Tests de courriels : seulement à soi-même. Jamais de fiche participant pour un test.','Un exposant demande ses leads : [Eventmaker](em) › **Leads** › fiche de l’exposant › **Télécharger la liste des contacts**.','Le lien arrive dans votre boîte (valide 7 jours) : le transférer à la personne qui l’a demandé.','Ne pas transférer le courriel « Vos leads » : son bouton envoie toujours au contact principal.']]],
+ extra:'En 2027, Eventmaker est remplacé par Swapcard : ces étapes seront adaptées.'},
+
+{id:'sop-10',n:'SOP-10',t:'Visuels et gabarits',theme:'Visuels',v:['07'],
+ ouvrir:[['Gabarits','gabarits'],['05_VISUELS','visuels'],['Photos des formateurs','photos'],['Logos PNG','logos'],['Polices','polices'],['Charte graphique','charte']],
+ parts:[['Étapes',['Partir d’un visuel déjà publié du même type ([05_VISUELS](visuels) › dossier du mois).','Polices : PP Neue Machina Inktrap (titres) et Helvetica (texte), dans le [dossier des polices](polices). Aucune autre.','Couleurs : jaune #E8990F, noir #000000, crème #F7F3ED ; secondaires #86B8CE, #86A397, #5B618A, #EF798A, #B9314F.','Logo : seulement les PNG officiels du [dossier des logos](logos).','Style Formations : fond crème quadrillé, **titre complet** en vedette (mot clé en jaune), illustration du sujet, date, heures, UEC, photo du formateur.','Formats : publication 1080 × 1350 · pub Meta 1080 × 1080 · story/reel 1080 × 1920 · LinkedIn 1200 × 628.','Nommer « [date] - [formation] - [format] » et déposer dans [05_VISUELS](visuels) › dossier du mois.','Noter le lien dans le [Plan marketing 2026](plan).']]],
+ pieges:'mauvaise police, texte qui touche un bord, fait qui ne vient pas du plan de cours, photo pas à jour, nom de compagnie écrit en texte alors qu’un logo existe.'},
+
+{id:'sop-11',n:'SOP-11',t:'Rencontre Hebdo Formations (lundi)',theme:'Suivi',v:[],
+ fiche:['Rendre compte du marketing des formations','Chaque lundi 10 h 30 (Teams)','Ads Manager, Dialog Insight, Shopify','—'],
+ parts:[['Étapes',['Participants : Lyana Wu, Ping Sun, Sunny Melissa Gabriel (Lita et Patrick au besoin).','Avant 10 h, préparer les chiffres (SOP-13).','Présenter les chiffres, puis les actions de la semaine.','Chaque chiffre vient d’une source qu’on peut montrer. S’il peut être faux, le dire.','Après : chaque demande devient une tâche [Asana](asana), fermée avec un commentaire une fois faite.']]]},
+
+{id:'sop-12',n:'SOP-12',t:'Demandes techniques (pixels, site, formulaires)',theme:'Technique',v:['17'],
+ ouvrir:[['Basecamp','basecamp']],
+ parts:[['Étapes',['[Basecamp](basecamp) › compte « Événements Les Affaires ».','Projet **Support et Amélioration continue** › tableau **Demandes / Requests**.','**Add a card** dans la colonne Triage.','Écrire : la page (lien), le problème, le résultat attendu ; joindre une capture.','Assigner à Jean-Sébastien Marceau et Axel › enregistrer.','Pas le projet Eventmaker pour ces demandes.']]]},
+
+{id:'sop-13',n:'SOP-13',t:'Chiffres de la semaine',theme:'Suivi',v:['03','15','16'],
+ fiche:['Chiffres à jour pour la rencontre et la direction','Chaque lundi avant 10 h','Ads Manager, Dialog Insight, Shopify','Lita'],
+ table:[['Chiffre','Où','Comment'],['Ventes et places restantes','[Shopify](shop)','Commandes de la semaine ; Inventory = places'],['Pubs : dépense, achats','[Ads Manager](ads)','« 7 derniers jours », Montant dépensé et Achats'],['Infolettre : ouvertures, clics','[Dialog Insight](di)','Dernier envoi › Statistiques'],['Expos : inscrits par ville','[Eventmaker](em)','Visiteurs seulement, vs l’an dernier même date'],['Actions de la semaine','[Plan marketing](plan), [Asana](asana)','Fait et prévu']],
+ parts:[['Étapes',['Relever chaque chiffre à sa source (tableau).','Vérifier deux fois. Un chiffre incertain : l’écrire clairement.','Mettre à jour le [Suivi hebdo Marketing](suivi).','Formations et Expos toujours séparés : ne jamais additionner leurs chiffres.']]]},
+
+{id:'asana',n:'Asana',t:'Gérer ses tâches dans Asana',theme:'Suivi',v:['18'],
+ ouvrir:[['Asana','asana']],
+ parts:[['Étapes',['Chaque demande reçue (rencontre, Teams) devient une tâche dans [Asana](asana).','Le matin : **My tasks**. Les tâches en rouge sont en retard : les régler en premier.','Travail d’équipe : ouvrir le projet › vue **Liste** (qui fait quoi) ou **Calendar** (la semaine).','Nouvelle tâche : **Create** › Task › titre qui commence par un verbe, responsable, projet, **date d’échéance**.','Mentionner quelqu’un avec @ seulement si on a besoin de cette personne.','Une fois fait et vérifié : un commentaire court (ce qui a été fait + lien du fichier), puis **Mark complete**.']]],
+ pieges:'taguer des gens pour rien ; fermer une tâche sans commentaire.'}
+];
+
+var CAL=[['Chaque jour (lun.-ven.)','Coup d’œil à [Ads Manager](ads) : dépense et résultats','sop-04'],['Chaque jour (lun.-ven.)','Une publication LinkedIn (8 h 30) et Facebook (12 h), programmées d’avance','sop-02'],['Fin de semaine','Facebook seulement, programmé d’avance','sop-02'],['Lundi avant 10 h','Chiffres à jour pour la rencontre','sop-13'],['Lundi 10 h 30','Rencontre Hebdo Formations (Teams)','sop-11'],['Lundi ou mardi','Monter, tester et programmer l’Hebdo Formations — sans exception','sop-01'],['Formation annulée','Pubs en pause + fiche Shopify en brouillon','sop-04'],['Le 20 du mois','Programmer les publications du mois suivant','sop-02'],['7 jours avant la fin d’une campagne','Préparer la suivante','sop-04'],['Juin à novembre','Expos : courriels, pubs, exposants, jour J','sop-08']];
+
+var VIGIL=['**Tests** : seulement à soi-même.','**Doublons** : ne jamais dupliquer, envoyer ou programmer deux fois.','**Horaires** : rien aux collègues le soir ni la fin de semaine ; programmer à 8 h 30 un jour de semaine.','**Budget** : jamais au-dessus du montant approuvé.','**Hamak** : ne rien toucher dans leurs campagnes Google Ads.','**Partenaires externes** : pièce jointe ou WeTransfer, jamais un lien SharePoint interne.','**Exactitude** : aucune reconnaissance (RBQ, CMMTQ, CMEQ, OAQ, OIQ) qui n’est pas sur la fiche ou le plan de cours.'];
+
+var CONTACTS=[['Lita Joab-Carlyle','Cheffe marketing','Budgets, priorités, validation, accès'],['Patrick Rouillard','Directeur général','Rapports Expos, posts LinkedIn'],['Lyana Wu','Cheffe de projet','Formations confirmées, Shopify, infolettres'],['Ping Sun, Sunny Melissa Gabriel','Équipe Formations','Rencontre du lundi'],['Kareen Hall','Ventes Expos','Exposants'],['Alexane Ngo Hagbe','Graphiste interne','Visuels, kit de marque'],['René-Claude Sénécal','Graphiste externe','Visuels des conférences Expos'],['Guillaume Marcoux','Données et plateformes','Accès Shopify, API, GA4'],['Jean-Sébastien Marceau, Axel','Développement externe','Pixels, GTM, formulaires (Basecamp)'],['Agence Hamak','Agence externe','Google Ads']];
