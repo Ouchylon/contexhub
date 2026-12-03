@@ -147,11 +147,6 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
       <a class="btn" id="b-dos" target="_blank" rel="noopener">Dossier des vidéos (SharePoint) ↗</a>
     </div>
   </div>
-  <div class="stats" aria-label="En bref">
-    <div class="stat"><b id="s-sop">—</b><span>procédures</span></div>
-    <div class="stat"><b id="s-vid">—</b><span>vidéos</span></div>
-    <div class="stat"><b id="s-min">—</b><span>minutes au total</span></div>
-  </div>
 </header>
 
 <div class="bar"><div class="bar-in">
@@ -160,17 +155,17 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
 </div></div>
 
 <section id="videos">
-  <div class="sh"><h2>Vidéo<span class="o">thèque</span></h2><span class="k">18 vidéos · 1 à 3 minutes chacune</span></div>
+  <div class="sh"><h2>Vidéos <span class="o">explicatives</span></h2></div>
   <div class="vg" id="vg"></div>
 </section>
 
 <section id="calendrier">
-  <div class="sh"><h2>Le <span class="o">rythme</span></h2><span class="k">Tâches récurrentes</span></div>
+  <div class="sh"><h2>Tâches <span class="o">récurrentes</span></h2></div>
   <div class="card tw"><table><thead><tr><th>Quand</th><th>Tâche</th><th>Procédure</th></tr></thead><tbody id="cal"></tbody></table></div>
 </section>
 
 <section id="procedures">
-  <div class="sh"><h2>Les <span class="o">procédures</span></h2><span class="k">Étape par étape, dans l’ordre</span></div>
+  <div class="sh"><h2>Procédures <span class="o">standard (SOP)</span></h2></div>
   <div id="sops"></div>
   <div class="empty card hide" id="none">Aucune procédure ne correspond. Essayez un autre mot.</div>
 </section>
@@ -224,7 +219,7 @@ function card(nn,small){
 function render(CHd){
   CH=CHd; ORDER=Object.keys(CH).sort();
   var tot0=0;var tot=ORDER.reduce(function(a,k){return a+CH[k].total;},0);
-  $('s-sop').textContent=SOPS.length; $('s-vid').textContent=ORDER.length; $('s-min').textContent=Math.round(tot/60);
+  
   $('vg').innerHTML=ORDER.map(function(k){return card(k);}).join('');
   $('cal').innerHTML=CAL.map(function(r){var s=SOPS.filter(function(x){return x.id===r[2];})[0];return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+md(r[1])+'</td><td><a class="sl" href="#'+r[2]+'">'+esc(s?s.n:'')+' ↓</a></td></tr>';}).join('');
   $('vig').innerHTML=VIGIL.map(function(t){return '<li>'+md(t)+'</li>';}).join('');
