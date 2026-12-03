@@ -73,7 +73,7 @@ td a.sl{font-weight:700;color:var(--y);text-decoration:none;white-space:nowrap}
 .part h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
 .part h3 small{font:400 13px H,sans-serif;color:var(--mu)}
 ol.st{list-style:none;margin:10px 0 0;padding:0;counter-reset:s}
-ol.st li{counter-increment:s;display:grid;grid-template-columns:28px 22px 1fr;gap:8px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--li)}
+ol.st li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:8px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--li)}
 ol.st li:before{content:counter(s);font:700 13px M,H,sans-serif;width:26px;height:26px;border-radius:50%;background:var(--cr);border:1px solid var(--li);display:grid;place-items:center}
 ol.st input{width:18px;height:18px;margin:4px 0 0;accent-color:var(--ok);cursor:pointer}
 ol.st li span,td,.note{overflow-wrap:anywhere}
@@ -111,7 +111,7 @@ dialog::backdrop{background:rgba(14,14,13,.82)}
 ol.ch-l{margin:0;padding:4px 16px 10px 36px;font-size:14px;line-height:1.35}ol.ch-l li{padding:5px 0;border-bottom:1px dashed var(--li)}
 .x{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font:700 20px H,sans-serif;cursor:pointer}
 @media(max-width:860px){.pl-w{grid-template-columns:1fr;overflow:auto}.pl-s{border-left:0}.chap{max-height:34vh}.fiche{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:520px){.fiche{grid-template-columns:1fr}ol.st li{grid-template-columns:26px 20px 1fr}.card{padding:16px 14px}}
+@media(max-width:520px){.fiche{grid-template-columns:1fr}ol.st li{grid-template-columns:26px 1fr}.card{padding:16px 14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.vc{transition:none}}
 body.emb .w>header.top,body.emb .bar,body.emb #calendrier,body.emb #procedures,body.emb #vigilance,body.emb #contacts{display:none}
 body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .sh{margin-top:0;border-top:0;padding-top:0}
@@ -125,7 +125,7 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
     <img src="../os/logo.png" alt="Contech Bâtiment">
     <div class="k">Guide des procédures marketing</div>
     <h1>Procédures <span class="o">marketing</span></h1>
-    <p class="lead">Chaque tâche du marketing de Contech, étape par étape, avec sa vidéo. Regardez la vidéo, puis cochez les étapes au fur et à mesure.</p>
+    <p class="lead">Les procédures standard (SOP) du marketing chez Contech Bâtiment. En cas d’absence ou de remplacement, n’importe qui dans l’équipe peut prendre le relais : chaque tâche est expliquée étape par étape, avec sa vidéo.</p>
     <div class="btns">
       <a class="btn y" id="b-guide" target="_blank" rel="noopener">Version Word du guide ↗</a>
       <a class="btn" id="b-dos" target="_blank" rel="noopener">Dossier des vidéos (SharePoint) ↗</a>
@@ -154,7 +154,7 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
 </section>
 
 <section id="procedures">
-  <div class="sh"><h2>Les <span class="o">procédures</span></h2><span class="k">Vos coches restent dans ce navigateur · <button class="reset" id="rz">tout décocher</button></span></div>
+  <div class="sh"><h2>Les <span class="o">procédures</span></h2><span class="k">Étape par étape, dans l’ordre</span></div>
   <div id="sops"></div>
   <div class="empty card hide" id="none">Aucune procédure ne correspond. Essayez un autre mot.</div>
 </section>
@@ -223,7 +223,7 @@ function render(CHd){
     if(s.table)h+='<div class="tw mini"><table><thead><tr>'+s.table[0].map(function(c){return '<th>'+esc(c)+'</th>';}).join('')+'</tr></thead><tbody>'+s.table.slice(1).map(function(r){return '<tr>'+r.map(function(c){return '<td>'+md(c)+'</td>';}).join('')+'</tr>';}).join('')+'</tbody></table></div>';
     s.parts.forEach(function(p,pi){
       var key=s.id+'-'+pi;
-      h+='<div class="part"><h3>'+(s.parts.length>1?String.fromCharCode(65+pi)+'. ':'')+esc(p[0])+' <small data-c="'+key+'"></small></h3><ol class="st">'+p[1].map(function(t,i){var id=key+'-'+i,ck=!!done[id];return '<li'+(ck?' class="done"':'')+'><input type="checkbox" data-id="'+id+'"'+(ck?' checked':'')+' aria-label="Étape '+(i+1)+' faite"><span>'+md(t)+'</span></li>';}).join('')+'</ol></div>';
+      h+='<div class="part"><h3>'+(s.parts.length>1?String.fromCharCode(65+pi)+'. ':'')+esc(p[0])+' <small data-c="'+key+'"></small></h3><ol class="st">'+p[1].map(function(t,i){var id=key+'-'+i,ck=!!done[id];return '<li><span>'+md(t)+'</span></li>';}).join('')+'</ol></div>';
     });
     if(s.extra)h+='<div class="note">'+s.extra+'</div>';
     if(s.pieges)h+='<div class="note p"><b>Pièges :</b> '+esc(s.pieges)+'</div>';
@@ -231,13 +231,12 @@ function render(CHd){
   }).join('');
   compte();
   document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}ouvre(b.dataset.v);});});
-  document.querySelectorAll('ol.st input').forEach(function(c){c.addEventListener('change',function(){done[c.dataset.id]=c.checked;if(!c.checked)delete done[c.dataset.id];store.set('proc-done',done);c.parentNode.classList.toggle('done',c.checked);compte();});});
   document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});filtre();});});
   var m=location.hash.match(/^#v-(\d\d)$/);if(m&&CH[m[1]])ouvre(m[1]);
   haut();
 }
 function compte(){document.querySelectorAll('small[data-c]').forEach(function(sm){var ol=sm.parentNode.nextElementSibling,n=ol.children.length,d=ol.querySelectorAll('input:checked').length;sm.textContent=d?d+' / '+n+' faites':'';});}
-$('rz').addEventListener('click',function(){done={};store.set('proc-done',done);document.querySelectorAll('ol.st input').forEach(function(c){c.checked=false;c.parentNode.classList.remove('done');});compte();});
+
 
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
 function filtre(){
