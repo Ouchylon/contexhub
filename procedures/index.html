@@ -107,6 +107,8 @@ dialog::backdrop{background:rgba(14,14,13,.82)}
 .pl-f{display:flex;gap:6px;padding:10px 12px;border-top:1px solid var(--li);flex-wrap:wrap}
 .pl-f button{flex:1;font:700 13px H,sans-serif;padding:9px;border-radius:8px;border:1px solid var(--li);background:var(--cr);cursor:pointer;color:var(--k)}
 .pl-f button:hover{border-color:var(--k)}
+.pl-v{position:relative}.verr{position:absolute;inset:auto 16px 16px 16px;background:#fff;color:#111;border-left:4px solid #E8990F;border-radius:8px;padding:12px 14px;font-size:14.5px}.verr a{font-weight:700;display:inline-block;margin-top:4px}
+ol.ch-l{margin:0;padding:4px 16px 10px 36px;font-size:14px;line-height:1.35}ol.ch-l li{padding:5px 0;border-bottom:1px dashed var(--li)}
 .x{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.92);font:700 20px H,sans-serif;cursor:pointer}
 @media(max-width:860px){.pl-w{grid-template-columns:1fr;overflow:auto}.pl-s{border-left:0}.chap{max-height:34vh}.fiche{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.fiche{grid-template-columns:1fr}ol.st li{grid-template-columns:26px 20px 1fr}.card{padding:16px 14px}}
@@ -171,7 +173,7 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
 <dialog id="dlg" aria-label="Lecteur vidéo">
   <button class="x" id="x" aria-label="Fermer">×</button>
   <div class="pl-w">
-    <div class="pl-v"><video id="vid" controls playsinline preload="metadata"></video></div>
+    <div class="pl-v"><video id="vid" controls playsinline preload="metadata"></video><div class="verr hide" id="verr">La vidéo est sur SharePoint. Connectez-vous à Microsoft 365 avec votre courriel @groupecontex.ca, puis rafraîchissez la page. <a id="vlink" target="_blank" rel="noopener">Ouvrir le dossier des vidéos ↗</a></div></div>
     <div class="pl-s">
       <div class="pl-h"><div class="nn" id="pnn"></div><h3 id="ptt"></h3><a id="psop" href="#">Voir la procédure ↓</a></div>
       <div class="chap" id="chap" aria-label="Étapes de la vidéo"></div>
@@ -194,8 +196,10 @@ function mmss(s){s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padSta
 var store={get:function(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 var done=store.get('proc-done')||{}, seen=store.get('proc-vus')||{};
 var CH={}, ORDER=[];
-$('b-guide').href=L.guide; $('b-dos').href=L.vdossier;
+$('b-guide').href=L.guide; $('b-dos').href=L.vdossier; $('vlink').href=L.vdossier;
 
+var VBASE='https://groupecontex.sharepoint.com/sites/GroupeContex/Shared%20Documents/Contech%20B%C3%A2timent/Marketing/2026/00_PROC%C3%89DURES%20%28SOP%29/Vid%C3%A9os/';
+function vurl(nn){return VBASE+encodeURIComponent(nn+' - '+CH[nn].titre+'.mp4').replace(/'/g,'%27');}
 function sopOf(nn){for(var i=0;i<SOPS.length;i++)if(SOPS[i].v.indexOf(nn)>=0)return SOPS[i];return null;}
 function card(nn,small){
   var v=CH[nn];return '<button type="button" class="vc'+(seen[nn]?' seen':'')+'" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><span class="vu">✓ Vue</span><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
@@ -203,7 +207,7 @@ function card(nn,small){
 
 function render(CHd){
   CH=CHd; ORDER=Object.keys(CH).sort();
-  var tot=ORDER.reduce(function(a,k){return a+CH[k].total;},0);
+  var tot0=0;var tot=ORDER.reduce(function(a,k){return a+CH[k].total;},0);
   $('s-sop').textContent=SOPS.length; $('s-vid').textContent=ORDER.length; $('s-min').textContent=Math.round(tot/60);
   $('vg').innerHTML=ORDER.map(function(k){return card(k);}).join('');
   $('cal').innerHTML=CAL.map(function(r){var s=SOPS.filter(function(x){return x.id===r[2];})[0];return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+md(r[1])+'</td><td><a class="sl" href="#'+r[2]+'">'+esc(s?s.n:'')+' ↓</a></td></tr>';}).join('');
@@ -254,17 +258,17 @@ function ouvre(nn,t){
   cur=nn;var v=CH[nn],s=sopOf(nn);
   $('pnn').textContent='VIDÉO '+nn+' · '+v.sop;$('ptt').textContent=v.titre;
   $('psop').href='#'+(s?s.id:'procedures');
-  vid.poster='p/'+nn+'.jpg';vid.src='v/'+nn+'.mp4';
-  $('chap').innerHTML=v.ch.map(function(c,i){return '<button type="button" data-t="'+c[0]+'"><time>'+mmss(i?c[0]:0)+'</time><span>'+esc(c[1].replace(/^Étape \d+ · /,''))+'</span></button>';}).join('');
-  $('chap').querySelectorAll('button').forEach(function(b,i){b.addEventListener('click',function(){vid.currentTime=i?+b.dataset.t:0;vid.play().catch(function(){});});});
+  vid.poster='p/'+nn+'.jpg';$('verr').classList.add('hide');vid.src=vurl(nn);
+  $('chap').innerHTML='<div class="k" style="padding:6px 16px 4px">Les étapes de la vidéo</div><ol class="ch-l">'+v.ch.map(function(c){return '<li>'+esc(c[1].replace(/^Étape \d+ · /,''))+'</li>';}).join('')+'</ol>';
   $('prev').disabled=ORDER.indexOf(nn)===0;$('next').disabled=ORDER.indexOf(nn)===ORDER.length-1;
   if(!dlg.open){try{dlg.showModal();}catch(e){dlg.setAttribute('open','');}}
   if(t)vid.currentTime=t;
   vid.play().catch(function(){});
   try{history.replaceState(null,'','#v-'+nn);}catch(e){}
 }
-vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime,bs=$('chap').querySelectorAll('button'),k=0;CH[cur].ch.forEach(function(c,i){if(t>=c[0]-0.05)k=i;});bs.forEach(function(b,i){b.classList.toggle('on',i===k);});
-  if(t>CH[cur].total*0.8&&!seen[cur]){seen[cur]=1;store.set('proc-vus',seen);document.querySelectorAll('.vc[data-v="'+cur+'"]').forEach(function(c){c.classList.add('seen');});}});
+vid.addEventListener('error',function(){if(cur)$('verr').classList.remove('hide');});
+vid.addEventListener('timeupdate',function(){if(!cur)return;var t=vid.currentTime;
+  if(vid.duration&&t>vid.duration*0.8&&!seen[cur]){seen[cur]=1;store.set('proc-vus',seen);document.querySelectorAll('.vc[data-v="'+cur+'"]').forEach(function(c){c.classList.add('seen');});}});
 function ferme(){vid.pause();if(dlg.open)dlg.close();cur=null;try{history.replaceState(null,'',location.pathname+location.search);}catch(e){}}
 $('x').addEventListener('click',ferme);
 dlg.addEventListener('close',function(){vid.pause();cur=null;});
