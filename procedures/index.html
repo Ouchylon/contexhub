@@ -41,6 +41,7 @@ header.top img{height:42px;display:block;margin-bottom:22px}
 .vc:focus-visible{outline:3px solid var(--y);outline-offset:2px}
 .th{position:relative;aspect-ratio:16/9;background:var(--cr)}
 .th img{width:100%;height:100%;object-fit:cover;display:block}
+.th video.pv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .th .pl{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:var(--y);display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.18)}
 .th .pl:after{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
 .th .du{position:absolute;left:10px;bottom:10px;background:rgba(17,17,17,.82);color:#fff;font:700 12px H,sans-serif;padding:3px 7px;border-radius:4px}
@@ -214,7 +215,7 @@ var VBASE='https://groupecontex.sharepoint.com/sites/GroupeContex/Shared%20Docum
 function vurl(nn){return VBASE+encodeURIComponent(nn+' - '+CH[nn].titre+'.mp4').replace(/'/g,'%27');}
 function sopOf(nn){for(var i=0;i<SOPS.length;i++)if(SOPS[i].v.indexOf(nn)>=0)return SOPS[i];return null;}
 function card(nn,small){
-  var v=CH[nn];return '<button type="button" class="vc" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
+  var v=CH[nn];return '<button type="button" class="vc" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><video class="pv" muted loop playsinline preload="none" poster="p/'+nn+'.jpg" data-src="a/'+nn+'.mp4" aria-hidden="true"></video><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
 }
 
 function render(CHd){
@@ -241,13 +242,15 @@ function render(CHd){
     if(s.pieges)h+='<div class="note p"><b>Pièges :</b> '+esc(s.pieges)+'</div>';
     return h+'</article>';
   }).join('');
-  compte();
+  compte();apercus();
   document.querySelectorAll('[data-e]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#e-'+b.dataset.e,'_blank','noopener');return;}MODE='img';ouvre(b.dataset.e);});});
   document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}MODE='vid';ouvre(b.dataset.v);});});
   document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});filtre();});});
   var m=location.hash.match(/^#([ve])-(\d\d)$/);if(m&&CH[m[2]]){MODE=m[1]==='e'?'img':'vid';ouvre(m[2]);}
   haut();
 }
+function apercus(){var vs=[].slice.call(document.querySelectorAll('video.pv'));if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}});},{threshold:.35});vs.forEach(function(v){io.observe(v);});}
 function compte(){document.querySelectorAll('small[data-c]').forEach(function(sm){var ol=sm.parentNode.nextElementSibling,n=ol.children.length,d=ol.querySelectorAll('input:checked').length;sm.textContent=d?d+' / '+n+' faites':'';});}
 
 
