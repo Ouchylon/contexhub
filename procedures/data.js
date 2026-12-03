@@ -19,6 +19,7 @@ var L={
   cm:'https://www.linkedin.com/campaignmanager/accounts/557099721/campaigns', shop:'https://admin.shopify.com/store/groupe-contech/products',
   em:'https://app.eventmaker.io', gads:'https://ads.google.com', asana:'https://app.asana.com', basecamp:'https://launchpad.37signals.com',
   experts:'https://contech.qc.ca/pages/experts', site:'https://contech.qc.ca',
+  pix:'https://admin.shopify.com/store/groupe-contech/settings/customer_events', sig:'https://www.linkedin.com/campaignmanager/accounts/557099721/signals', audLi:'https://www.linkedin.com/campaignmanager/accounts/557099721/audiences',
   insMtl:'https://montreal.expocontech.ca/registration/697b1e2e41451e597e730494', insQc:'https://quebec.expocontech.ca/registration/697b1f424b62e82cf65baec1'
 };
 
@@ -119,7 +120,12 @@ var SOPS=[
 {id:'sop-14',n:'SOP-14',t:'Gérer ses tâches dans Asana',theme:'Suivi',v:['18'],
  ouvrir:[['Asana','asana']],
  parts:[['Étapes',['Chaque demande reçue (rencontre, Teams) devient une tâche dans [Asana](asana).','Le matin : **My tasks**. Les tâches en rouge sont en retard : les régler en premier.','Travail d’équipe : ouvrir le projet › vue **Liste** (qui fait quoi) ou **Calendar** (la semaine).','Nouvelle tâche : **Create** › Task › titre qui commence par un verbe, responsable, projet, **date d’échéance**.','Mentionner quelqu’un avec @ seulement si on a besoin de cette personne.','Une fois fait et vérifié : un commentaire court (ce qui a été fait + lien du fichier), puis **Mark complete**.']]],
- pieges:'taguer des gens pour rien ; fermer une tâche sans commentaire.'}
+ pieges:'taguer des gens pour rien ; fermer une tâche sans commentaire.'},
+{id:'sop-15',n:'SOP-15',t:'Installer un tag sur le site (ex. LinkedIn Insight Tag)',theme:'Technique',v:['19'],
+ ouvrir:[['Customer events Shopify','pix'],['LinkedIn Signals manager','sig'],['Audiences LinkedIn','audLi']],
+ parts:[['Avant de commencer',['Un tag ramasse des données sur le site : **aviser Guillaume Marcoux** (données et plateformes) de ce qu’on ajoute et pourquoi.','Si on a les accès et que ça allège le travail de l’équipe, on peut le faire soi-même plutôt que d’attendre l’équipe de dev.']],
+  ['Étapes',['[LinkedIn Campaign Manager](sig) › Measure › Signals manager › **Insight Tag** : noter le numéro du tag (Contech : **10080412**).','[Shopify › Settings › Customer events](pix) › **Add custom pixel** › nom clair (ex. « LinkedIn Insight Tag ») › Add pixel.','Permission : **Required**, cocher **Marketing** seulement (consentement, Loi 25).','Coller le code adapté pour Shopify (chargé à chaque page vue) › **Save** › **Connect** › confirmer.','Vérifier : le pixel apparaît « Web » actif dans la liste Customer events.','[Audiences LinkedIn](audLi) › Create audience › Retargeting › **Website** › URL qui commence par https://contech.qc.ca › 90 jours. Prêt en ±48 h.']]],
+ pieges:'ajouter un tag sans aviser Guillaume ; cocher Analytics ou « Not required » (pas de consentement) ; installer le même tag deux fois.'}
 ];
 
 var CAL=[['Chaque jour (lun.-ven.)','Coup d’œil à [Ads Manager](ads) : dépense et résultats','sop-04'],['Chaque jour (lun.-ven.)','Une publication LinkedIn (8 h 30) et Facebook (12 h), programmées d’avance','sop-02'],['Fin de semaine','Facebook seulement, programmé d’avance','sop-02'],['Lundi avant 10 h','Chiffres à jour pour la rencontre','sop-13'],['Lundi 10 h 30','Rencontre Hebdo Formations (Teams)','sop-11'],['Lundi ou mardi','Monter, tester et programmer l’Hebdo Formations — sans exception','sop-01'],['Formation annulée','Pubs en pause + fiche Shopify en brouillon','sop-04'],['Le 20 du mois','Programmer les publications du mois suivant','sop-02'],['7 jours avant la fin d’une campagne','Préparer la suivante','sop-04'],['Juin à novembre','Expos : courriels, pubs, exposants, jour J','sop-08']];
