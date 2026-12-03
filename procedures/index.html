@@ -195,7 +195,7 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
   </div>
 </dialog>
 
-<script src="data.js"></script>
+<script src="data.js?v=20261203b"></script>
 <script>
 (function(){
 "use strict";
@@ -302,7 +302,7 @@ function haut(){if(window.parent!==window){try{window.parent.postMessage({procH:
 addEventListener('resize',haut);addEventListener('load',haut);
 
 
-var ET={};fetch('etapes.json').then(function(r){return r.json();}).then(function(d){ET=d;}).catch(function(){}).then(function(){return fetch('chapitres.json');}).then(function(r){return r.json();}).then(render).catch(function(){$('vg').innerHTML='<p class="empty">Les vidéos n’ont pas chargé. Rafraîchissez la page.</p>';});
+var ET={};fetch('etapes.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){ET=d;}).catch(function(){}).then(function(){return fetch('chapitres.json',{cache:'no-cache'});}).then(function(r){return r.json();}).then(render).catch(function(){$('vg').innerHTML='<p class="empty">Les vidéos n’ont pas chargé. Rafraîchissez la page.</p>';});
 })();
 </script>
 </body></html>
