@@ -300,7 +300,7 @@
     "date": "2026-11-30",
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "envoyes": 19600,
-    "ouverture": 25.3,
+    "ouverture": 25.4,
     "clic": 1.1,
     "desabonnements": 37
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-03T18:32-05:00",
+  "releve": "2026-12-03T19:02-05:00",
   "alertes": [],
   "tous": [
    {
@@ -431,7 +431,7 @@
     "nom": "Cyber lundi – 30 nov. 2026 · Dernier appel −50 %",
     "categorie": "Formations",
     "envoyes": 19600,
-    "ouverture": 25.3,
+    "ouverture": 25.4,
     "clic": 1.1,
     "desabonnements": 37,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "3 déc. 2026, 18 h 47",
+  "releve": "3 déc. 2026, 19 h 02",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3793,7 +3793,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-03T18:47-05:00",
+  "releve": "2026-12-03T19:02-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4404,7 +4404,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-03T18:47-05:00",
+  "releve": "2026-12-03T19:02-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 389,
