@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 12 h 48",
+  "releve": "4 déc. 2026, 13 h 03",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2406,14 +2406,14 @@
     "au": "2026-12-04",
     "total": {
      "commandes": 308,
-     "ventes": 202935.0
+     "ventes": 202572.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
       "commandes": 113,
-      "ventes": 75455.0
+      "ventes": 75092.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2465,27 +2465,27 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 183,
-     "ventes": 122565.0
+     "commandes": 179,
+     "ventes": 120007.5
     },
     "canaux": [
      {
-      "canal": "Recherche (naturelle)",
-      "cle": "Google",
-      "commandes": 56,
-      "ventes": 40210.0
-     },
-     {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 61,
-      "ventes": 39340.0
+      "commandes": 60,
+      "ventes": 38970.0
+     },
+     {
+      "canal": "Recherche (naturelle)",
+      "cle": "Google",
+      "commandes": 54,
+      "ventes": 38600.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 20425.0
+      "commandes": 35,
+      "ventes": 19847.5
      },
      {
       "canal": "Sites référents",
@@ -2520,14 +2520,14 @@
     "au": "2026-12-04",
     "total": {
      "commandes": 246,
-     "ventes": 162970.0
+     "ventes": 162607.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
       "commandes": 102,
-      "ventes": 67085.0
+      "ventes": 66722.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2573,7 +2573,7 @@
     "canal": "Infolettres",
     "campagne": "vendredi_fou_27_11_26",
     "commandes": 35,
-    "ventes": 20925.0
+    "ventes": 20562.5
    },
    {
     "canal": "Infolettres",
@@ -3811,7 +3811,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T12:47-05:00",
+  "releve": "2026-12-04T13:02-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4069,8 +4069,8 @@
    },
    {
     "date": "2026-11-27",
-    "ht": 58172.5,
-    "ttc": 66884.41,
+    "ht": 57810.0,
+    "ttc": 66467.62,
     "commandes": 89
    },
    {
@@ -4154,12 +4154,12 @@
     "inscriptions": 15
    },
    {
-    "titre": "2026-12-17***Mécanique des sols",
+    "titre": "2026-11-27***Devis sur plan",
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-27***Devis sur plan",
-    "inscriptions": 15
+    "titre": "2026-12-17***Mécanique des sols",
+    "inscriptions": 14
    },
    {
     "titre": "2027-03-17***Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
@@ -4428,7 +4428,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T12:48-05:00",
+  "releve": "2026-12-04T13:03-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 388,
@@ -4443,8 +4443,8 @@
    {
     "canal": "Courriel",
     "commandes": 128,
-    "inscriptions": 224,
-    "ht": 86877.5
+    "inscriptions": 223,
+    "ht": 86515.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4493,8 +4493,8 @@
    {
     "canal": "Courriel",
     "commandes": 92,
-    "inscriptions": 152,
-    "ht": 57990.0
+    "inscriptions": 151,
+    "ht": 57627.5
    },
    {
     "canal": "Recherche Google (SEO)",
