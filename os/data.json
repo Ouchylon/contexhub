@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T07:32-05:00",
+  "releve": "2026-12-04T08:02-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 7 h 47",
+  "releve": "4 déc. 2026, 8 h 02",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2405,8 +2405,8 @@
     "du": "2026-11-04",
     "au": "2026-12-04",
     "total": {
-     "commandes": 309,
-     "ventes": 203350.0
+     "commandes": 310,
+     "ventes": 204075.0
     },
     "canaux": [
      {
@@ -2424,8 +2424,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 32102.5
+      "commandes": 63,
+      "ventes": 32827.5
      },
      {
       "canal": "Sites référents",
@@ -2460,14 +2460,14 @@
     "au": "2026-12-04",
     "total": {
      "commandes": 241,
-     "ventes": 160210.0
+     "ventes": 159832.5
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 100,
-      "ventes": 66145.0
+      "commandes": 99,
+      "ventes": 65042.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2478,8 +2478,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
-      "ventes": 23577.5
+      "commandes": 43,
+      "ventes": 24302.5
      },
      {
       "canal": "Sites référents",
@@ -2507,8 +2507,8 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 244,
-     "ventes": 161520.0
+     "commandes": 245,
+     "ventes": 162245.0
     },
     "canaux": [
      {
@@ -2526,8 +2526,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
-      "ventes": 23577.5
+      "commandes": 43,
+      "ventes": 24302.5
      },
      {
       "canal": "Sites référents",
@@ -3793,7 +3793,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T07:47-05:00",
+  "releve": "2026-12-04T08:02-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4090,6 +4090,12 @@
     "ht": 415.0,
     "ttc": 477.15,
     "commandes": 1
+   },
+   {
+    "date": "2026-12-04",
+    "ht": 725.0,
+    "ttc": 833.57,
+    "commandes": 1
    }
   ],
   "produits": [
@@ -4162,16 +4168,16 @@
     "inscriptions": 12
    },
    {
+    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 11
+   },
+   {
     "titre": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 11
    },
    {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 11
-   },
-   {
-    "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
-    "inscriptions": 10
    },
    {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
@@ -4404,11 +4410,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T07:47-05:00",
+  "releve": "2026-12-04T08:02-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 389,
-  "sansParcours": 10,
+  "commandes": 390,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4448,9 +4454,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 112,
-    "inscriptions": 173,
-    "ht": 70460.0
+    "commandes": 113,
+    "inscriptions": 174,
+    "ht": 71185.0
    }
   ],
   "derniereVisite": [
@@ -4486,9 +4492,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 164,
-    "inscriptions": 266,
-    "ht": 109525.0
+    "commandes": 165,
+    "inscriptions": 267,
+    "ht": 110250.0
    }
   ],
   "parMois": [
@@ -4515,7 +4521,7 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 6,
+     "Direct / inconnu": 7,
      "IA (ChatGPT, etc.)": 1
     }
    }
@@ -4763,6 +4769,11 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "inscriptions": 5
+   },
+   {
     "canal": "Sites référents",
     "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 5
@@ -4821,11 +4832,6 @@
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-19***Maintenance des bâtiments - exigences réglementaires",
     "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
-    "inscriptions": 4
    },
    {
     "canal": "Direct / inconnu",
