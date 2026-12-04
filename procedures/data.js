@@ -20,6 +20,7 @@ var L={
   em:'https://app.eventmaker.io', gads:'https://ads.google.com', asana:'https://app.asana.com', basecamp:'https://launchpad.37signals.com',
   experts:'https://contech.qc.ca/pages/experts', site:'https://contech.qc.ca',
   pix:'https://admin.shopify.com/store/groupe-contech/settings/customer_events', sig:'https://www.linkedin.com/campaignmanager/accounts/557099721/signals', audLi:'https://www.linkedin.com/campaignmanager/accounts/557099721/audiences',
+  kit:'../kit/', attest:dossier('Expos contech/2026/ATTESTATIONS 2026'), photosExpos:dossier('Expos contech/2026/PHOTOS VIDÉOS'),
   insMtl:'https://montreal.expocontech.ca/registration/697b1e2e41451e597e730494', insQc:'https://quebec.expocontech.ca/registration/697b1f424b62e82cf65baec1'
 };
 
@@ -125,10 +126,70 @@ var SOPS=[
  ouvrir:[['Customer events Shopify','pix'],['LinkedIn Signals manager','sig'],['Audiences LinkedIn','audLi']],
  parts:[['Avant de commencer',['Un tag ramasse des données sur le site : **aviser Guillaume Marcoux** (données et plateformes) de ce qu’on ajoute et pourquoi.','Si on a les accès et que ça allège le travail de l’équipe, on peut le faire soi-même plutôt que d’attendre l’équipe de dev.']],
   ['Étapes',['[LinkedIn Campaign Manager](sig) › Measure › Signals manager › **Insight Tag** : noter le numéro du tag (Contech : **10080412**).','[Shopify › Settings › Customer events](pix) › **Add custom pixel** › nom clair (ex. « LinkedIn Insight Tag ») › Add pixel.','Permission : **Required**, cocher **Marketing** seulement (consentement, Loi 25).','Coller le code adapté pour Shopify (chargé à chaque page vue) › **Save** › **Connect** › confirmer.','Vérifier : le pixel apparaît « Web » actif dans la liste Customer events.','[Audiences LinkedIn](audLi) › Create audience › Retargeting › **Website** › URL qui commence par https://contech.qc.ca › 90 jours. Prêt en ±48 h.']]],
- pieges:'ajouter un tag sans aviser Guillaume ; cocher Analytics ou « Not required » (pas de consentement) ; installer le même tag deux fois.'}
+ pieges:'ajouter un tag sans aviser Guillaume ; cocher Analytics ou « Not required » (pas de consentement) ; installer le même tag deux fois.'},
+{id:'sop-16',n:'SOP-16',t:'Faire une demande au graphiste',theme:'Visuels',v:[],
+ fiche:['Obtenir un visuel juste du premier coup','Pour un visuel principal, une campagne ou une conférence Expo','Courriel ou Teams, Asana','Lita'],
+ ouvrir:[['Kit de marque','kit'],['Photos des formateurs','photos'],['Logos PNG','logos'],['05_VISUELS','visuels'],['04 - VISUELS (Expos)','visuelsExpos']],
+ parts:[
+  ['Choisir le bon graphiste',['**Alexane Ngo Hagbe** (interne) : visuels principaux, campagnes (ex. Vendredi fou), kit de marque.','**René-Claude Sénécal** (externe) : **tous** les visuels des conférences des Expos (décision de Lita). Le prévenir d’avance.','Publications et infolettres courantes : on les monte soi-même à partir des gabarits (SOP-10).']],
+  ['Écrire le brief (un seul message, une seule demande)',['Le but : ce que le visuel doit faire (ex. « faire inscrire des ingénieurs avant le 31 mars »).','Le texte **final et validé**, mot pour mot (titre complet, date, heures, UEC, salle, noms).','Les formats exacts (ex. 1080 × 1350, 1080 × 1920, 1500 × 675).','Les éléments : photos des personnes, logos officiels en PNG, lien vers le [kit de marque](kit) et un visuel de référence.','La date de remise souhaitée, en laissant au moins 2 jours ouvrables.']],
+  ['Joindre les fichiers',['Alexane : liens SharePoint.','René-Claude **n’a pas accès à SharePoint** : photos, logos et références **en pièces jointes** dans le courriel.','Trouver soi-même les fichiers ([photos](photos), [logos](logos)) pour qu’il n’ait rien à chercher.']],
+  ['Recevoir et ranger',['Vérifier : orthographe, dates, noms, logos, formats, zones sûres en 9:16.','Les corrections : une seule liste claire, dans un seul message.','Ranger la **dernière version seulement** : Formations dans [05_VISUELS](visuels) › mois ; Expos dans [04 - VISUELS](visuelsExpos) › sous-dossier du sujet.','Créer ou fermer la tâche [Asana](asana) avec le lien du fichier.']]
+ ],
+ pieges:'texte pas encore validé (il faudra tout refaire) ; plusieurs demandes dans des messages séparés ; lien SharePoint envoyé à René-Claude ; délai d’une journée.'},
+
+{id:'sop-17',n:'SOP-17',t:'Répondre à une demande (collègue ou client)',theme:'Suivi',v:[],
+ fiche:['Que chaque demande ait une réponse claire, une seule fois','Dès qu’une demande arrive (Teams, courriel, rencontre)','Outlook, Teams, Asana','Selon le sujet (voir Qui contacter)'],
+ ouvrir:[['Asana','asana']],
+ parts:[['Étapes',['Vérifier d’abord si quelqu’un a déjà répondu (fil Teams, courriel, Asana) : ne jamais répondre en double.','Si la réponse demande du travail : créer la tâche [Asana](asana) (SOP-14) et donner un délai à la personne.','En copie seulement pour information (Cc) : rien à répondre, sauf si une question vous est posée.','Une question de client relayée par un collègue : lui remettre la **réponse prête à envoyer** (« voici la réponse pour le client »).','Trouver soi-même les fichiers et les liens à joindre, et vérifier que chaque lien s’ouvre avec un compte Groupe Contex.','Ton cordial et professionnel, phrases courtes, une demande par message.','Après 17 h ou la fin de semaine : programmer l’envoi pour 8 h 30 un jour de semaine.']]],
+ pieges:'répondre deux fois ; répondre à un courriel où l’on est seulement en copie ; lien qui ne s’ouvre pas ; message envoyé le soir.'},
+
+{id:'sop-18',n:'SOP-18',t:'Faire valider un livrable',theme:'Suivi',v:[],
+ fiche:['Que rien ne sorte du marketing sans validation','Avant toute diffusion hors du marketing (direction, partenaires, public)','Courriel, Teams','Lita, puis Patrick'],
+ parts:[['Étapes',['Ordre : **Lita d’abord**, puis Patrick. Rien ne part ailleurs avant le OK de Lita.','Envoyer un livrable **fini et vérifié** (zéro coquille, liens testés), pas un brouillon.','Le message dit : ce que c’est, pourquoi, ce qu’on attend (approuver, choisir une option, commenter) et la date limite.','Prévoir les questions qu’on va vous poser et y répondre d’avance (source des chiffres, coût, ce qui change par rapport à avant).','Pour la direction : ajouter quelques lignes prêtes à copier pour qu’ils puissent relayer l’information.','Les commentaires reçus : les appliquer dans le **même** fichier (modifier sur place, jamais un nouveau fichier ni un nouvel envoi).','Noter la décision dans la tâche [Asana](asana).']]],
+ pieges:'envoyer à Patrick avant Lita ; envoyer une deuxième version dans un nouveau fichier ; chiffre sans source.'},
+
+{id:'sop-19',n:'SOP-19',t:'Ranger et partager un fichier',theme:'Suivi',v:[],
+ fiche:['Que tout le monde retrouve le bon fichier, à jour','Chaque fois qu’un fichier est créé ou reçu','SharePoint','—'],
+ ouvrir:[['05_VISUELS','visuels'],['Dossier des procédures','sop'],['Plan marketing 2026','plan']],
+ parts:[['Étapes',['Formations et marketing : Contech Bâtiment › **Marketing › 2026** (ex. [05_VISUELS](visuels) › dossier du mois).','Expos : Contech Bâtiment › **Expos contech › 2026** › dossier du sujet (communication, logistique, visuels).','Nommer « [date] - [sujet] - [format] ». Garder la dernière version seulement dans le dossier de travail.','Un fichier partagé se **modifie sur place**. Ne jamais faire « Remplacer » ni renvoyer une copie.','Partager avec le lien « Personnes de Groupe Contex », puis l’ouvrir pour vérifier qu’il mène au bon endroit.','Partenaires externes : pièce jointe ou WeTransfer, jamais un lien interne.','Ajouter le lien dans le [Plan marketing 2026](plan) quand c’est un créatif ou une publication.']]],
+ pieges:'deux versions du même fichier ; lien « personnes spécifiques » que personne ne peut ouvrir ; « Remplacer » sur un document partagé ; enregistrements de rencontres déposés sur SharePoint.'},
+
+{id:'sop-20',n:'SOP-20',t:'Attestations de présence aux conférences (Expos)',theme:'Expos',v:[],
+ fiche:['Remettre à chaque participant l’attestation de ses conférences','Après chaque Expo','Eventmaker, Excel des présences','Lyana'],
+ ouvrir:[['Dossier ATTESTATIONS 2026','attest'],['Eventmaker','em']],
+ parts:[['Étapes',['Exporter les présences par conférence depuis [Eventmaker](em) (lectures de badges à l’entrée des salles).','Monter le fichier « Présences conférences » dans le [dossier ATTESTATIONS](attest) : onglets Mode d’emploi, Résumé, À vérifier, Toutes les présences.','Signaler les cas à vérifier (scan hors de l’horaire, mauvaise salle) dans l’onglet **À vérifier**.','Lyana décide de chaque cas (ex. transférer vers la bonne conférence). Ses décisions sont notées dans les colonnes Attestation, Vérifié par et Commentaire.','L’équipe Formations (Ping, Sunny) fait les transferts dans Eventmaker.','Générer les attestations, puis envoyer un **test** à Ping et Sunny avant l’envoi.','Après leur OK : envoi final aux participants, puis noter la date dans la tâche [Asana](asana).']]],
+ pieges:'envoyer avant que les transferts soient faits ; attestation pour une conférence où la personne n’était pas ; oublier les personnes inscrites à deux conférences en même temps.'},
+
+{id:'sop-21',n:'SOP-21',t:'Capsules vidéo et reels',theme:'Visuels',v:[],
+ fiche:['Montrer les formateurs et les Expos en vidéo','Une capsule ou un reel par formation à pousser','Montage vidéo, Meta, LinkedIn','Lita pour une nouvelle série'],
+ ouvrir:[['Kit de marque','kit'],['Photos et vidéos Expos','photosExpos'],['05_VISUELS','visuels']],
+ parts:[
+  ['Reel de formation (environ 10 s)',['Format 9:16, 1080 × 1920, zones sûres : rien d’important dans les 250 px du haut ni les 340 px du bas.','Style du [kit de marque](kit) : quadrillé crème, titre complet en Neue Machina, mot-clé orange, illustration du sujet, date, heures, UEC, photo du formateur.','Faits seulement de la fiche produit et du plan de cours.']],
+  ['Capsule avec un formateur ou un visiteur',['Tourner à l’Expo, en Zoom, ou avec des questions envoyées que la personne filme elle-même.','Afficher la question à l’écran avant chaque réponse ; sous-titres à côté de la personne, jamais sur le visage.','Images de l’Expo concernée seulement ([photos et vidéos](photosExpos)), jamais d’une autre année.','Finir par un appel à l’action (s’inscrire, prochaine Expo).']],
+  ['Publier',['Exporter en SDR (pas en HDR) pour que l’orange reste exact.','Montrer la vidéo avant de la programmer.','Texte du post : remercier et nommer les personnes, taguer la personne et sa compagnie, lien UTM (SOP-03).','Ranger la vidéo dans [05_VISUELS](visuels) et la noter dans le Plan marketing 2026.']]
+ ],
+ pieges:'texte dans les zones cachées par l’application ; même musique d’une vidéo à l’autre ; photo d’une autre année ; personne pas taguée.'},
+
+{id:'sop-22',n:'SOP-22',t:'Bilan ou rapport à la direction',theme:'Suivi',v:[],
+ fiche:['Présenter les résultats et les recommandations','Après une Expo, une campagne ou en fin d’année','Word ou page de rapport, tableaux de bord','Lita, puis Patrick'],
+ parts:[['Étapes',['Structure demandée par Lita : comparaison avec l’an dernier → actions de l’année → ce qui a bien fonctionné → ce qui a moins bien fonctionné → recommandations → planification de l’année suivante.','En haut de la première page : le résultat, la cause, l’argent et la décision demandée.','Chaque chiffre a sa source et se compare à la même base que l’an dernier. Un chiffre incertain est marqué « à vérifier ».','Séparer ce qui dépend de nous et ce qui dépend du marché.','Recommandations en options : coût, effort et comment on mesure le succès.','Formations et Expos dans des sections séparées.','Validation : SOP-18.']]],
+ pieges:'chiffres pas comparables d’une année à l’autre ; mélanger Formations et Expos ; recommandations sans coût.'},
+
+{id:'sop-23',n:'SOP-23',t:'Accès aux plateformes (arrivée ou départ)',theme:'Technique',v:[],
+ fiche:['Qu’une personne puisse travailler dès son arrivée, et que rien ne reste ouvert après un départ','À l’arrivée ou au départ d’une personne au marketing','Toutes les plateformes','Lita'],
+ parts:[['Étapes',['Liste des accès du poste : SharePoint, Teams, Asana, Dialog Insight, Meta Business Suite et Ads Manager, page et Campaign Manager LinkedIn, Shopify, Eventmaker, Google Ads (compte marketing), Basecamp.','Demander les accès à Lita ; pour Shopify et les données, à Guillaume Marcoux.','À l’arrivée : lire les SOP 01 à 04, puis les tâches récurrentes de cette page.','Au départ : remettre la liste des tâches en cours (Asana à jour), les fichiers rangés (SOP-19) et les campagnes actives avec leurs dates de fin.','Faire retirer les accès personnels ; les comptes partagés de l’équipe restent.']]],
+ pieges:'campagne qui continue sans responsable ; fichiers restés dans un OneDrive personnel.'},
+
+{id:'sop-24',n:'SOP-24',t:'Demander un budget de publicité',theme:'Pubs',v:[],
+ fiche:['Avoir un budget approuvé avant de dépenser','Avant chaque nouvelle campagne ou période','Teams ou courriel','Lita'],
+ ouvrir:[['Ads Manager','ads']],
+ parts:[['Étapes',['Préparer : la période, les plateformes (Meta, LinkedIn, Google), le montant par mois et ce qu’on veut obtenir (inscriptions).','Donner le résultat de la période précédente (dépensé, inscriptions, coût par inscription) avec la source.','Envoyer à Lita et attendre son OK écrit.','Noter le montant approuvé : on ne le dépasse jamais.','Préparer la campagne suivante 7 jours avant la fin de la courante, pour qu’il y ait toujours une campagne active.']]],
+ pieges:'dépenser avant l’approbation ; laisser une période sans campagne ; dépasser le montant approuvé.'}
+
 ];
 
-var CAL=[['Chaque jour (lun.-ven.)','Coup d’œil à [Ads Manager](ads) : dépense et résultats','sop-04'],['Chaque jour (lun.-ven.)','Une publication LinkedIn (8 h 30) et Facebook (12 h), programmées d’avance','sop-02'],['Fin de semaine','Facebook seulement, programmé d’avance','sop-02'],['Lundi avant 10 h','Chiffres à jour pour la rencontre','sop-13'],['Lundi 10 h 30','Rencontre Hebdo Formations (Teams)','sop-11'],['Lundi ou mardi','Monter, tester et programmer l’Hebdo Formations — sans exception','sop-01'],['Formation annulée','Pubs en pause + fiche Shopify en brouillon','sop-04'],['Le 20 du mois','Programmer les publications du mois suivant','sop-02'],['7 jours avant la fin d’une campagne','Préparer la suivante','sop-04'],['Juin à novembre','Expos : courriels, pubs, exposants, jour J','sop-08']];
+var CAL=[['Chaque jour (lun.-ven.)','Coup d’œil à [Ads Manager](ads) : dépense et résultats','sop-04'],['Chaque jour (lun.-ven.)','Une publication LinkedIn (8 h 30) et Facebook (12 h), programmées d’avance','sop-02'],['Fin de semaine','Facebook seulement, programmé d’avance','sop-02'],['Lundi avant 10 h','Chiffres à jour pour la rencontre','sop-13'],['Lundi 10 h 30','Rencontre Hebdo Formations (Teams)','sop-11'],['Lundi ou mardi','Monter, tester et programmer l’Hebdo Formations — sans exception','sop-01'],['Formation annulée','Pubs en pause + fiche Shopify en brouillon','sop-04'],['Le 20 du mois','Programmer les publications du mois suivant','sop-02'],['7 jours avant la fin d’une campagne','Préparer la suivante','sop-04'],['Juin à novembre','Expos : courriels, pubs, exposants, jour J','sop-08'],['Après chaque Expo','Attestations des conférences','sop-20'],['Après une Expo ou en fin d’année','Bilan à la direction','sop-22'],['Avant chaque période de pubs','Budget approuvé par Lita','sop-24']];
 
 var VIGIL=['**Tests** : seulement à soi-même.','**Doublons** : ne jamais dupliquer, envoyer ou programmer deux fois.','**Horaires** : rien aux collègues le soir ni la fin de semaine ; programmer à 8 h 30 un jour de semaine.','**Budget** : jamais au-dessus du montant approuvé.','**Hamak** : ne rien toucher dans leurs campagnes Google Ads.','**Partenaires externes** : pièce jointe ou WeTransfer, jamais un lien SharePoint interne.','**Exactitude** : aucune reconnaissance (RBQ, CMMTQ, CMEQ, OAQ, OIQ) qui n’est pas sur la fiche ou le plan de cours.'];
 
