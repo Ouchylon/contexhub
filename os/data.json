@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T10:02-05:00",
+  "releve": "2026-12-04T10:32-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 10 h 17",
+  "releve": "4 déc. 2026, 10 h 32",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2459,27 +2459,27 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 209,
-     "ventes": 139240.0
+     "commandes": 203,
+     "ventes": 135510.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 76,
-      "ventes": 49660.0
+      "commandes": 73,
+      "ventes": 47987.5
      },
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 64,
-      "ventes": 44570.0
+      "commandes": 63,
+      "ventes": 43992.5
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 39,
-      "ventes": 22112.5
+      "commandes": 37,
+      "ventes": 20632.5
      },
      {
       "canal": "Sites référents",
@@ -3793,15 +3793,15 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T10:17-05:00",
+  "releve": "2026-12-04T10:32-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
    {
     "date": "2026-10-05",
-    "ht": 2235.0,
-    "ttc": 2569.7,
-    "commandes": 2
+    "ht": 1405.0,
+    "ttc": 1615.4,
+    "commandes": 1
    },
    {
     "date": "2026-10-06",
@@ -4160,10 +4160,6 @@
     "inscriptions": 12
    },
    {
-    "titre": "2026-11-20***Dommages structuraux",
-    "inscriptions": 12
-   },
-   {
     "titre": "2026-11-05***Inspection générale d’un immeuble",
     "inscriptions": 12
    },
@@ -4173,6 +4169,10 @@
    },
    {
     "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "inscriptions": 11
+   },
+   {
+    "titre": "2026-11-20***Dommages structuraux",
     "inscriptions": 11
    },
    {
@@ -4352,10 +4352,6 @@
     "inscriptions": 4
    },
    {
-    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
-    "inscriptions": 4
-   },
-   {
     "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
     "inscriptions": 3
    },
@@ -4377,6 +4373,10 @@
    },
    {
     "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 3
    },
    {
@@ -4410,10 +4410,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T10:17-05:00",
+  "releve": "2026-12-04T10:32-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 388,
+  "commandes": 387,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4430,9 +4430,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 111,
-    "inscriptions": 186,
-    "ht": 80227.5
+    "commandes": 110,
+    "inscriptions": 184,
+    "ht": 79397.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4492,17 +4492,17 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 162,
-    "inscriptions": 263,
-    "ht": 107350.0
+    "commandes": 161,
+    "inscriptions": 261,
+    "ht": 106520.0
    }
   ],
   "parMois": [
    {
     "mois": "2026-10",
     "canaux": {
-     "Direct / inconnu": 27,
      "Sites référents": 15,
+     "Direct / inconnu": 26,
      "Courriel": 6,
      "Recherche Google (SEO)": 15,
      "Meta (pub)": 1
@@ -4527,8 +4527,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4613,7 +4613,7 @@
    },
    {
     "page": "/",
-    "commandes": 69
+    "commandes": 68
    },
    {
     "page": "/collections/formations/products/2026-11-20-dommages-structuraux",
