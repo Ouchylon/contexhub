@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "3 déc. 2026, 22 h 02",
+  "releve": "3 déc. 2026, 22 h 17",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3793,7 +3793,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-03T22:02-05:00",
+  "releve": "2026-12-03T22:17-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4404,7 +4404,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-03T22:02-05:00",
+  "releve": "2026-12-03T22:17-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 389,
