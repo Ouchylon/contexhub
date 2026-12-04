@@ -294,7 +294,7 @@
     "envoyes": 19552,
     "ouverture": 27.5,
     "clic": 0.8,
-    "desabonnements": 33
+    "desabonnements": 34
    },
    {
     "date": "2026-11-30",
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T05:02-05:00",
+  "releve": "2026-12-04T05:32-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,7 +421,7 @@
     "envoyes": 19552,
     "ouverture": 27.5,
     "clic": 0.8,
-    "desabonnements": 33,
+    "desabonnements": 34,
     "vignette": null,
     "apercu": "nl/730132.html"
    },
@@ -658,7 +658,7 @@
     "envoyes": 18978,
     "ouverture": 31.5,
     "clic": 1.1,
-    "desabonnements": 23,
+    "desabonnements": 24,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2532/Nj29J4/nl20oct-banniere-inspection-generale-5nov-v4.jpg",
     "apercu": "nl/730109.html"
    },
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 5 h 17",
+  "releve": "4 déc. 2026, 5 h 32",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3793,7 +3793,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T05:17-05:00",
+  "releve": "2026-12-04T05:32-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4404,7 +4404,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T05:17-05:00",
+  "releve": "2026-12-04T05:32-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 389,
