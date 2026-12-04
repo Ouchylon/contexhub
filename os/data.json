@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T12:48-05:00",
+  "releve": "2026-12-04T13:18-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 13 h 03",
+  "releve": "4 déc. 2026, 13 h 18",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3811,16 +3811,10 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T13:02-05:00",
+  "releve": "2026-12-04T13:18-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
-   {
-    "date": "2026-10-05",
-    "ht": 1405.0,
-    "ttc": 1615.4,
-    "commandes": 1
-   },
    {
     "date": "2026-10-06",
     "ht": 4305.0,
@@ -4146,19 +4140,19 @@
     "inscriptions": 17
    },
    {
-    "titre": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 16
-   },
-   {
     "titre": "2027-05-20***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 15
    },
    {
-    "titre": "2026-11-27***Devis sur plan",
+    "titre": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
     "inscriptions": 15
    },
    {
     "titre": "2026-12-17***Mécanique des sols",
+    "inscriptions": 14
+   },
+   {
+    "titre": "2026-11-27***Devis sur plan",
     "inscriptions": 14
    },
    {
@@ -4238,10 +4232,6 @@
     "inscriptions": 9
    },
    {
-    "titre": "2026-11-06***Moyens d’évacuation, CCQ 2020",
-    "inscriptions": 9
-   },
-   {
     "titre": "2026-10-29***Coordination 3D de la conception et de la construction dans un projet BIM",
     "inscriptions": 9
    },
@@ -4263,6 +4253,10 @@
    },
    {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "inscriptions": 8
+   },
+   {
+    "titre": "2026-11-06***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 8
    },
    {
@@ -4428,10 +4422,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T13:03-05:00",
+  "releve": "2026-12-04T13:18-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 388,
+  "commandes": 387,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4466,9 +4460,9 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 23,
-    "inscriptions": 33,
-    "ht": 17750.0
+    "commandes": 22,
+    "inscriptions": 30,
+    "ht": 16345.0
    },
    {
     "canal": "Direct / inconnu",
@@ -4510,9 +4504,9 @@
    },
    {
     "canal": "Sites référents",
-    "commandes": 57,
-    "inscriptions": 94,
-    "ht": 43225.0
+    "commandes": 56,
+    "inscriptions": 91,
+    "ht": 41820.0
    },
    {
     "canal": "Direct / inconnu",
@@ -4525,10 +4519,10 @@
    {
     "mois": "2026-10",
     "canaux": {
-     "Sites référents": 15,
      "Direct / inconnu": 26,
      "Courriel": 6,
      "Recherche Google (SEO)": 15,
+     "Sites référents": 14,
      "Meta (pub)": 1
     }
    },
@@ -4552,8 +4546,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4573,7 +4567,7 @@
    {
     "canal": "Sites référents",
     "campagne": "Contech",
-    "commandes": 8
+    "commandes": 7
    },
    {
     "canal": "Courriel",
@@ -4657,10 +4651,6 @@
     "commandes": 6
    },
    {
-    "page": "/collections/formations/products/2026-11-03-quincaillerie-electrifiee-pour-l-implantation-d-un-controle-d-acces",
-    "commandes": 5
-   },
-   {
     "page": "/collections/formations/products/2026-11-27-devis-sur-plan",
     "commandes": 5
    },
@@ -4670,6 +4660,10 @@
    },
    {
     "page": "/collections/formations/products/2026-11-18-systemes-de-murs-massifs-et-parement-de-maconnerie",
+    "commandes": 5
+   },
+   {
+    "page": "/products/2027-01-19-maintenance-des-batiments-exigences-reglementaires-copy",
     "commandes": 5
    }
   ],
@@ -4695,11 +4689,6 @@
     "inscriptions": 10
    },
    {
-    "canal": "Sites référents",
-    "formation": "2026-11-27***Devis sur plan",
-    "inscriptions": 9
-   },
-   {
     "canal": "Direct / inconnu",
     "formation": "2026-12-17***Mécanique des sols",
     "inscriptions": 9
@@ -4718,6 +4707,11 @@
     "canal": "Direct / inconnu",
     "formation": "2027-03-09***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 9
+   },
+   {
+    "canal": "Sites référents",
+    "formation": "2026-11-27***Devis sur plan",
+    "inscriptions": 8
    },
    {
     "canal": "Direct / inconnu",
@@ -4788,11 +4782,6 @@
     "canal": "Direct / inconnu",
     "formation": "2027-01-19***Management humain dans la gestion de projet",
     "inscriptions": 6
-   },
-   {
-    "canal": "Sites référents",
-    "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
-    "inscriptions": 5
    },
    {
     "canal": "Direct / inconnu",
@@ -4872,6 +4861,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-11-27***Devis sur plan",
     "inscriptions": 4
    }
   ]
