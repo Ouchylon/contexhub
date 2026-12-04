@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 11 h 18",
+  "releve": "4 déc. 2026, 11 h 33",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2405,8 +2405,8 @@
     "du": "2026-11-04",
     "au": "2026-12-04",
     "total": {
-     "commandes": 310,
-     "ventes": 204075.0
+     "commandes": 311,
+     "ventes": 204800.0
     },
     "canaux": [
      {
@@ -2424,8 +2424,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 62,
-      "ventes": 32102.5
+      "commandes": 63,
+      "ventes": 32827.5
      },
      {
       "canal": "Sites référents",
@@ -2459,15 +2459,15 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 195,
-     "ventes": 131535.0
+     "commandes": 194,
+     "ventes": 131150.0
     },
     "canaux": [
      {
       "canal": "Infolettres",
       "cle": "newsletter",
-      "commandes": 70,
-      "ventes": 46152.5
+      "commandes": 68,
+      "ventes": 45042.5
      },
      {
       "canal": "Recherche (naturelle)",
@@ -2478,8 +2478,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 36,
-      "ventes": 20425.0
+      "commandes": 37,
+      "ventes": 21150.0
      },
      {
       "canal": "Sites référents",
@@ -2507,8 +2507,8 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 245,
-     "ventes": 162245.0
+     "commandes": 246,
+     "ventes": 162970.0
     },
     "canaux": [
      {
@@ -2526,8 +2526,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
-      "ventes": 23577.5
+      "commandes": 43,
+      "ventes": 24302.5
      },
      {
       "canal": "Sites référents",
@@ -3793,7 +3793,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T11:17-05:00",
+  "releve": "2026-12-04T11:32-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4093,9 +4093,9 @@
    },
    {
     "date": "2026-12-04",
-    "ht": 725.0,
-    "ttc": 833.57,
-    "commandes": 1
+    "ht": 1450.0,
+    "ttc": 1667.14,
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4164,6 +4164,10 @@
     "inscriptions": 12
    },
    {
+    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "inscriptions": 11
+   },
+   {
     "titre": "2027-02-02***Introduction à la structure de bâtiments",
     "inscriptions": 11
    },
@@ -4181,10 +4185,6 @@
    },
    {
     "titre": "2027-02-05***Mezzanines et aires communicantes, en toute conformité",
-    "inscriptions": 10
-   },
-   {
-    "titre": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 10
    },
    {
@@ -4410,11 +4410,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T11:18-05:00",
+  "releve": "2026-12-04T11:33-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 387,
-  "sansParcours": 10,
+  "commandes": 388,
+  "sansParcours": 11,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4454,9 +4454,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 111,
-    "inscriptions": 171,
-    "ht": 69010.0
+    "commandes": 112,
+    "inscriptions": 172,
+    "ht": 69735.0
    }
   ],
   "derniereVisite": [
@@ -4492,9 +4492,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 161,
-    "inscriptions": 261,
-    "ht": 106520.0
+    "commandes": 162,
+    "inscriptions": 262,
+    "ht": 107245.0
    }
   ],
   "parMois": [
@@ -4521,7 +4521,7 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 6,
+     "Direct / inconnu": 7,
      "IA (ChatGPT, etc.)": 1,
      "Recherche Google (SEO)": 1
     }
@@ -4755,6 +4755,11 @@
     "inscriptions": 6
    },
    {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "inscriptions": 6
+   },
+   {
     "canal": "Recherche Google (SEO)",
     "formation": "2027-01-14***Enveloppe du bâtiment : notions fondamentales et critères de performance",
     "inscriptions": 6
@@ -4812,11 +4817,6 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2027-06-07***Art de négocier - Niveau 1",
-    "inscriptions": 5
-   },
-   {
-    "canal": "Direct / inconnu",
-    "formation": "2026-12-09***Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
     "inscriptions": 5
    },
    {
