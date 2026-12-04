@@ -340,7 +340,7 @@
     "date": "2026-11-17",
     "nom": "Hebdo Formations – 17 nov. 2026 · Lancement hiver-printemps 2027",
     "envoyes": 19762,
-    "ouverture": 33.4,
+    "ouverture": 33.5,
     "clic": 4.3,
     "desabonnements": 32
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T14:18-05:00",
+  "releve": "2026-12-04T14:40-05:00",
   "alertes": [],
   "tous": [
    {
@@ -491,7 +491,7 @@
     "nom": "Hebdo Formations – 17 nov. 2026 · Lancement hiver-printemps 2027",
     "categorie": "Formations",
     "envoyes": 19762,
-    "ouverture": 33.4,
+    "ouverture": 33.5,
     "clic": 4.3,
     "desabonnements": 32,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2665/IGwG33/lancement-hp2027-entete-v3.gif",
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 14 h 33",
+  "releve": "4 déc. 2026, 14 h 45",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2465,8 +2465,8 @@
     "du": "2026-11-27",
     "au": "2026-12-04",
     "total": {
-     "commandes": 173,
-     "ventes": 115622.5
+     "commandes": 172,
+     "ventes": 113935.0
     },
     "canaux": [
      {
@@ -2484,8 +2484,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 19847.5
+      "commandes": 34,
+      "ventes": 18160.0
      },
      {
       "canal": "Sites référents",
@@ -3811,7 +3811,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T14:33-05:00",
+  "releve": "2026-12-04T14:45-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4422,7 +4422,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T14:33-05:00",
+  "releve": "2026-12-04T14:45-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 387,
