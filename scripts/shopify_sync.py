@@ -60,7 +60,7 @@ while url:
     url = m.group(1) if m else None
 print(len(commandes), "commandes lues")
 
-jours, produits = {}, {}
+jours, produits, par_jour = {}, {}, {}
 for c in commandes:
     if c.get("test") or c.get("cancelled_at") or c.get("financial_status") not in PAYE:
         continue
@@ -76,6 +76,52 @@ for c in commandes:
         t = (li.get("title") or "").strip()
         p = produits.setdefault(str(li.get("product_id") or t), {"titre": t, "inscriptions": 0})
         p["inscriptions"] += q
+        # Montant avant taxes de la ligne : prix x quantité restante, rabais au prorata
+        try:
+            q0 = li.get("quantity") or q
+            rab = sum(float(d.get("amount") or 0) for d in (li.get("discount_allocations") or []))
+            ht = float(li.get("price") or 0) * q - rab * (q / q0 if q0 else 1)
+        except (TypeError, ValueError):
+            ht = 0.0
+        pj = par_jour.setdefault(str(li.get("product_id") or t), {"titre": t, "id": li.get("product_id"), "jours": {}})
+        d_ = pj["jours"].setdefault(quand.date().isoformat(), [0, 0.0])
+        d_[0] += q; d_[1] += ht
+
+# Fiches produits actives : image, lien et places restantes (si l'accès « produits » est permis)
+fiches = {}
+try:
+    url = f"https://{SHOP}/admin/api/{VER}/products.json?status=active&limit=250&fields=id,title,handle,image,variants"
+    while url:
+        page, link = get(url)
+        for pr in page.get("products", []):
+            img = (pr.get("image") or {}).get("src") or ""
+            var = pr.get("variants") or []
+            rest = sum(int(v.get("inventory_quantity") or 0) for v in var if v.get("inventory_management"))
+            suivi = any(v.get("inventory_management") for v in var)
+            fiches[str(pr["id"])] = {"titre": pr.get("title") or "", "handle": pr.get("handle") or "",
+                                     "image": img, "restant": rest if suivi else None,
+                                     "prix": float((var[0].get("price") if var else 0) or 0)}
+        m = re.search(r'<([^>]+)>;\s*rel="next"', link)
+        url = m.group(1) if m else None
+    print(len(fiches), "fiches actives lues")
+except BaseException as e:  # accès refusé ou erreur réseau : on garde le reste du relevé
+    print("Fiches produits non lues :", e)
+    fiches = {}
+
+catalogue = []
+for k in set(par_jour) | set(fiches):
+    pj, fi = par_jour.get(k, {}), fiches.get(k)
+    titre = (fi or {}).get("titre") or pj.get("titre") or ""
+    m = re.match(r"(\d{4}-\d{2}-\d{2})\*+(.*)", titre)
+    if not m:
+        continue  # pas une formation datée (carte-cadeau, etc.)
+    catalogue.append({
+        "id": k, "date": m.group(1), "titre": m.group(2).strip(), "actif": bool(fi),
+        "handle": (fi or {}).get("handle", ""), "image": (fi or {}).get("image", ""),
+        "restant": (fi or {}).get("restant"), "prix": (fi or {}).get("prix"),
+        "jours": {d: [v[0], round(v[1], 2)] for d, v in sorted(pj.get("jours", {}).items())},
+    })
+catalogue.sort(key=lambda c: c["date"])
 
 now = dt.datetime.now(TZ)
 bloc = {
@@ -85,6 +131,8 @@ bloc = {
     "jours": [{"date": d, "ht": round(v["ht"], 2), "ttc": round(v["ttc"], 2), "commandes": v["commandes"]}
               for d, v in sorted(jours.items())],
     "produits": sorted(produits.values(), key=lambda p: -p["inscriptions"]),
+    "catalogue": catalogue,
+    "fiches_lues": bool(fiches),
 }
 with open(DATA, encoding="utf-8") as f:
     data = json.load(f)

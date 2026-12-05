@@ -407,6 +407,14 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 .ac-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-bottom:16px}.ac-h{font-family:var(--fh,inherit);font-size:20px;margin:0 0 10px}.ac-l{margin:0 0 10px;padding-left:18px}.ac-l li{margin:6px 0;line-height:1.45}.tl-done li::marker{content:"✓  ";color:#2f7d4f}.ac-p{margin:8px 0;line-height:1.5}.ac-dl a{display:inline-block;margin:8px 8px 0 0;background:#E8990F;color:#111;font-weight:700;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:14px}.cr-g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}.cr{display:block;text-decoration:none;color:#111;background:#F7F3ED;border:1px solid #E2DACB;border-radius:8px;padding:8px}.cr img{width:100%;height:150px;object-fit:contain;display:block}.cr span{display:block;font-size:13px;margin-top:6px}.cr:hover{border-color:#E8990F}.nw-v .tile .v{font-size:30px!important;white-space:nowrap}@media(max-width:760px){.nw-v .tile .v{font-size:22px!important}}.nw-d{margin:8px 0 4px;font-size:15px}.nw-d.up b{color:#2f7d4f}.nw-d.dn b{color:var(--red,#b9314f)}
 .nw-g{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:22px 24px;margin-top:16px}.nw-g h4{margin:0 0 10px;font-family:var(--fh,inherit);font-size:18px}.nw-g ol{margin:0;padding-left:20px}.nw-g li{margin:7px 0;line-height:1.45}.nw-s{list-style:none;margin:0;padding:0}.nw-s li{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}.nw-s .pill{font-size:11px;white-space:nowrap}.nw-s .k{flex-basis:100%;margin-left:2px}.pill.o{background:#f6e6c8;color:#7a5200}
 @media(max-width:760px){.nw-g{grid-template-columns:1fr}}
+.vd-bar0{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:14px}.vd-sum{font-size:14px;color:var(--mut)}.vd-sum b{color:var(--ink)}.vd-sum b.r{color:var(--red,#b9314f)}
+.vd-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:16px}.vd-c{padding:0;overflow:hidden;display:flex;flex-direction:column}.vd-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#ECE6DB}.vd-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}.vd-c h4{margin:2px 0 4px;font-size:17px;line-height:1.25}.vd-c h4 a,.vd-t b a{color:inherit;text-decoration:none}.vd-c h4 a:hover,.vd-t b a:hover{text-decoration:underline}
+.vd-r{display:flex;align-items:center;gap:8px}.vd-n{font:700 15px/1 Machina,Helv,sans-serif;color:#E8990F;min-width:30px}.vd-tag{font:700 10px/1 Helv,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:5px 8px;border-radius:99px;white-space:nowrap}.vd-tag.o{background:#E8990F;color:#111}.vd-tag.g{background:#dfeee4;color:#2f7d4f}.vd-tag.r{background:#f7dde3;color:#b9314f}
+.vd-nums{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 6px}.vd-q{font:700 30px/1 Machina,Helv,sans-serif}.vd-u{font-size:14px;color:var(--mut)}.vd-v{flex-basis:100%;font-size:14px;font-weight:700;color:#2f7d4f}
+.vd-bar{height:6px;border-radius:9px;background:#ECE6DB;overflow:hidden;margin-top:6px}.vd-bar i{display:block;height:100%;background:#E8990F}.vd-pl{font-size:12px;color:var(--mut)}
+.vd-l{padding:6px 18px}.vd-row{display:grid;grid-template-columns:34px 96px minmax(0,1fr) 190px 150px;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line,#e4ddd2)}.vd-row:first-child{border-top:0}.vd-row.z{opacity:.75}.vd-th{display:block;width:96px;height:60px;object-fit:cover;border-radius:6px;background:#ECE6DB}.vd-t{display:flex;flex-direction:column;gap:3px;align-items:flex-start}.vd-t b{font-size:15px;line-height:1.3}.vd-row .vd-q{font-size:22px}.vd-row .vd-nums{justify-content:flex-end;text-align:right}.vd-row .vd-v{font-size:13px}
+.vd-ph{display:flex;align-items:center;justify-content:center;background:#E8990F!important;color:#111;font:700 13px/1 Machina,Helv,sans-serif}
+@media(max-width:900px){.vd-top{grid-template-columns:1fr}.vd-row{grid-template-columns:28px 72px minmax(0,1fr);}.vd-th{width:72px;height:46px}.vd-pp{grid-column:3}.vd-row .vd-nums{grid-column:3;justify-content:flex-start;text-align:left}}
 </style>
 </head>
 <body>
@@ -506,6 +514,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     var nc=F.filter(function(x){return x.inscrits<=seuil;}).length;
     var nxt=(D.infolettres.prochains||[]).filter(function(x){return days(D.today,x.date)>=0;})[0];
     var SHr=(D.shopify||{}).releve||'';
+    html+='<section id="vedettes"><div class="sh"><h2>Formations <span class="o">en vente</span></h2><span class="k">De la plus vendue à la moins vendue · ventes Shopify en direct'+(SHr?' · relevé '+fdj(SHr)+' à '+hm(SHr):'')+'</span></div><div id="vd"></div></section>';
     html+='<section id="aujourdhui"><div class="sh"><h2>Les chiffres <span class="o">en ce moment</span></h2><span class="k">Ventes Shopify en direct'+(SHr?' · relevé '+fdj(SHr)+' à '+hm(SHr):'')+'</span></div>'+
       '<div class="tiles nw-v" id="nw-v"><div class="card tile"><span class="k">Ventes de la boutique</span><div class="s">Chargement…</div></div></div>'+
       '<div class="sh2"><h3>Formations et infolettres</h3></div><div class="tiles">';
@@ -791,9 +800,47 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     if(!window.__kitL){window.__kitL=1;addEventListener('message',function(e){if(e.data&&e.data.kitH){var f=document.getElementById('kitF');if(f)f.style.height=e.data.kitH+'px';}});}
     html+='<section id="vendredifou"><div class="sh"><h2>Vendredi fou <span class="o">2026</span></h2><span class="k">Bilan de la campagne (27 au 30 nov.) · Ventes Shopify 2026 vs 2025 · <a href="vendredi-fou/" target="_blank" rel="noopener">ouvrir en plein écran ↗</a></span></div><iframe id="vfF" src="vendredi-fou/?embed=1" title="Vendredi fou 2026" loading="lazy" style="width:100%;border:0;display:block;min-height:1400px;border-radius:10px;background:#F7F3ED"></iframe></section>';
     if(!window.__vfL){window.__vfL=1;addEventListener('message',function(e){if(e.data&&e.data.vfH){var f=document.getElementById('vfF');if(f)f.style.height=e.data.vfH+'px';}});}
-    var som='<nav class="sommaire">'+[["aujourdhui","Les chiffres"],["semaines","Ventes par semaine"],["ventes","Ventes"],["pubs","Pubs"],["reseaux","Réseaux sociaux"],["infolettres","Infolettres"],["formations","Formations"],["parcours","Parcours client"],["strategie","Stratégie"],["calendrier","Calendrier"],["actions","Actions marketing"],["plans","Plans de campagne"],["strategiers","Stratégie RS"],["plan2027","Plan 2027"],["marque","Kit de marque"],["vendredifou","Vendredi fou 2026"]]
+    var som='<nav class="sommaire">'+[["vedettes","Formations en vente"],["aujourdhui","Les chiffres"],["semaines","Ventes par semaine"],["ventes","Ventes"],["pubs","Pubs"],["reseaux","Réseaux sociaux"],["infolettres","Infolettres"],["formations","Formations"],["parcours","Parcours client"],["strategie","Stratégie"],["calendrier","Calendrier"],["actions","Actions marketing"],["plans","Plans de campagne"],["strategiers","Stratégie RS"],["plan2027","Plan 2027"],["marque","Kit de marque"],["vendredifou","Vendredi fou 2026"]]
       .filter(function(a){return html.indexOf('id="'+a[0]+'"')>=0;}).map(function(a){return '<a href="#'+a[0]+'">'+a[1]+'</a>';}).join('')+'<a href="procedures/" style="background:#E8990F;color:#111">Procédures marketing (SOP) →</a><a href="bilan/" style="background:#111;color:#F7F3ED">Bilan Expos 2026 →</a></nav>';
     document.getElementById("app").innerHTML=som+html;
+
+    (function(){var box=document.getElementById('vd');if(!box)return;
+      var SH=D.shopify||{}, CAT=SH.catalogue, DAY=864e5, today=D.today;
+      var P=function(x){return Date.parse(x+'T12:00:00Z');}, iso=function(t){return new Date(t).toISOString().slice(0,10);};
+      var FM={};(D.formations&&D.formations.items||[]).forEach(function(f){FM[f.date+'|'+f.titre.toLowerCase()]=f;});
+      if(!CAT){ /* avant le premier relevé détaillé : inscriptions seulement */
+        CAT=(SH.produits||[]).map(function(p){var m=/^(\d{4}-\d{2}-\d{2})\*+(.*)$/.exec(p.titre||'');if(!m)return null;return {id:p.titre,date:m[1],titre:m[2].trim(),actif:true,tot:p.inscriptions,jours:null};}).filter(Boolean);}
+      var st={per:'tout',d:today};
+      function calc(c){var q=0,v=0,a=st.per==='tout'?'0000':iso(P(st.d)-(st.per==='30'?29:6)*DAY);
+        if(!c.jours){return {q:st.per==='tout'?c.tot:null,v:null};}
+        Object.keys(c.jours).forEach(function(k){if(k>=a&&k<=st.d){q+=c.jours[k][0];v+=c.jours[k][1];}});return {q:q,v:v};}
+      function places(c,q){var f=FM[c.date+'|'+c.titre.toLowerCase()];if(f&&f.max)return {ins:f.inscrits,max:f.max,src:'tb'};
+        if(c.restant!=null&&c.restant>=0){var tot=calc({jours:c.jours,tot:c.tot}),qq=0;if(c.jours)Object.keys(c.jours).forEach(function(k){qq+=c.jours[k][0];});return {ins:qq,max:qq+c.restant,src:'shop'};}return null;}
+      function J(x){var n=Math.round((P(x)-P(st.d))/DAY);return n===0?'aujourd’hui':n===1?'demain':'dans '+n+' jours';}
+      function img(c,cls){return c.image?'<img class="'+cls+'" loading="lazy" alt="" src="'+esc(c.image+(c.image.indexOf('?')>0?'&':'?')+'width=480')+'">':'<div class="'+cls+' vd-ph"><span>'+esc(fd(c.date))+'</span></div>';}
+      function lien(c,h){return c.handle?'<a href="https://contech.qc.ca/products/'+esc(c.handle)+'" target="_blank" rel="noopener">'+h+'</a>':h;}
+      function draw(){
+        var L=CAT.filter(function(c){return c.actif!==false&&c.date>=st.d;}).map(function(c){var r=calc(c);return {c:c,q:r.q,v:r.v,pl:places(c)};});
+        L.sort(function(a,b){return (b.q||0)-(a.q||0)||(b.v||0)-(a.v||0)||(a.c.date<b.c.date?-1:1);});
+        var tq=L.reduce(function(s,x){return s+(x.q||0);},0), tv=L.reduce(function(s,x){return s+(x.v||0);},0), zero=L.filter(function(x){return !x.q;}).length;
+        var perLab={tout:'depuis la mise en vente',30:'dans les 30 derniers jours',7:'dans les 7 derniers jours'}[st.per];
+        function tag(x,i){var soon=Math.round((P(x.c.date)-P(st.d))/DAY)<=30, ins=x.pl?x.pl.ins:x.q;
+          if(soon&&ins!=null&&ins<=seuil)return '<span class="vd-tag r">À pousser · non confirmée</span>';
+          if(i<3&&x.q)return '<span class="vd-tag o">Vedette</span>';
+          if(ins!=null&&ins>seuil)return '<span class="vd-tag g">Confirmée</span>';return '';}
+        function bar(x){if(!x.pl)return '';var pc=Math.min(100,Math.round(100*x.pl.ins/x.pl.max));return '<div class="vd-bar" title="'+x.pl.ins+' inscrits sur '+x.pl.max+' places"><i style="width:'+pc+'%"></i></div><span class="vd-pl">'+x.pl.ins+' / '+x.pl.max+' places · '+Math.max(0,x.pl.max-x.pl.ins)+' restantes</span>';}
+        function num(x){return '<b class="vd-q">'+(x.q==null?'—':int(x.q))+'</b><span class="vd-u"> vendue'+(x.q>1?'s':'')+'</span>'+(x.v!=null?'<span class="vd-v">'+money(Math.round(x.v))+' avant taxes</span>':'');}
+        var top=L.slice(0,3), rest=L.slice(3);
+        box.innerHTML='<div class="vd-bar0"><span class="pd-seg" id="vd-p"><button type="button" data-v="tout"'+(st.per==='tout'?' class="on"':'')+'>Depuis la mise en vente</button><button type="button" data-v="30"'+(st.per==='30'?' class="on"':'')+'>30 derniers jours</button><button type="button" data-v="7"'+(st.per==='7'?' class="on"':'')+'>7 derniers jours</button></span>'+
+          '<label class="pd-d">En date du <input type="date" id="vd-d" value="'+st.d+'" max="'+today+'" min="2026-01-01"></label>'+
+          '<span class="vd-sum"><b>'+L.length+'</b> formations en vente · <b>'+int(tq)+'</b> inscriptions'+(tv?' · <b>'+money(Math.round(tv))+'</b>':'')+' '+perLab+(zero?' · <b class="r">'+zero+' sans vente</b>':'')+'</span></div>'+
+          '<div class="vd-top">'+top.map(function(x,i){return '<div class="card vd-c">'+lien(x.c,img(x.c,'vd-img'))+'<div class="vd-b"><div class="vd-r"><span class="vd-n">#'+(i+1)+'</span>'+tag(x,i)+'</div><span class="k">'+esc(fdj(x.c.date))+' · '+J(x.c.date)+'</span><h4>'+lien(x.c,esc(x.c.titre))+'</h4><div class="vd-nums">'+num(x)+'</div>'+bar(x)+'</div></div>';}).join('')+'</div>'+
+          (rest.length?'<div class="card vd-l">'+rest.map(function(x,i){return '<div class="vd-row'+(x.q?'':' z')+'"><span class="vd-n">#'+(i+4)+'</span>'+lien(x.c,img(x.c,'vd-th'))+'<div class="vd-t"><span class="k">'+esc(fdj(x.c.date))+' · '+J(x.c.date)+'</span><b>'+lien(x.c,esc(x.c.titre))+'</b>'+tag(x,i+3)+'</div><div class="vd-pp">'+bar(x)+'</div><div class="vd-nums">'+num(x)+'</div></div>';}).join('')+'</div>':'')+
+          '<p class="gnote">Inscriptions payées en ligne dans Shopify (annulations et remboursements déduits), comptées le jour de l’achat. Les places viennent du Tableau de bord A2026 quand la formation y est, sinon de l’inventaire Shopify. « À pousser » = formation dans les 30 prochains jours avec '+seuil+' inscrits ou moins. Cliquez sur une formation pour ouvrir sa fiche.</p>';
+        box.querySelectorAll('#vd-p button').forEach(function(b){b.onclick=function(){st.per=b.dataset.v;draw();};});
+        box.querySelector('#vd-d').onchange=function(e){if(e.target.value){st.d=e.target.value;draw();}};
+      }
+      draw();})();
     if(!document.querySelector('.nvf')){
       var secs=[].map.call(document.querySelectorAll('.sommaire a'),function(a){var h=a.getAttribute('href');return [h.charAt(0)==='#'?h.slice(1):h,a.textContent,h.charAt(0)!=='#'];});
       var fm=document.createElement('div');fm.className='nvf';
@@ -809,7 +856,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       var tg=function(){fm.classList.toggle('on',window.scrollY>400);var cur='';secs.forEach(function(s){var el=document.getElementById(s[0]);if(el&&el.getBoundingClientRect().top<160)cur=s[0];});
         fm.querySelectorAll('.nvf-p a[data-id]').forEach(function(a){a.classList.toggle('act',a.dataset.id===cur);});var n=secs.filter(function(s){return s[0]===cur;})[0];fc.textContent=n?n[1]:'';};
       window.addEventListener('scroll',tg,{passive:true});tg();}
-    (function(){var app=document.getElementById("app");["aujourdhui","semaines","ventes","pubs","reseaux","infolettres","formations","parcours","strategie","calendrier","actions","plans","strategiers","plan2027","marque","vendredifou"].forEach(function(id){var el=document.getElementById(id);if(el)app.appendChild(el);});})();
+    (function(){var app=document.getElementById("app");["vedettes","aujourdhui","semaines","ventes","pubs","reseaux","infolettres","formations","parcours","strategie","calendrier","actions","plans","strategiers","plan2027","marque","vendredifou"].forEach(function(id){var el=document.getElementById(id);if(el)app.appendChild(el);});})();
     (function(){
       if(window.__blog){var st=document.getElementById('strategie');if(st)st.insertAdjacentHTML('beforeend','<div class="sh2"><h3>Idées de contenu</h3></div>'+window.__blog);}
       var AIDE={
