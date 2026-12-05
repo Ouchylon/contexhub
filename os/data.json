@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 9 h 48",
+  "releve": "5 déc. 2026, 10 h 03",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2418,8 +2418,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 81,
-      "ventes": 56605.0
+      "commandes": 82,
+      "ventes": 57020.0
      },
      {
       "canal": "Sites référents",
@@ -2430,8 +2430,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 60,
-      "ventes": 30652.5
+      "commandes": 59,
+      "ventes": 30237.5
      },
      {
       "canal": "Pubs Meta",
@@ -2472,8 +2472,8 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 49,
-      "ventes": 35240.0
+      "commandes": 50,
+      "ventes": 35655.0
      },
      {
       "canal": "Infolettres",
@@ -2484,8 +2484,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 35,
-      "ventes": 18575.0
+      "commandes": 34,
+      "ventes": 18160.0
      },
      {
       "canal": "Sites référents",
@@ -2532,14 +2532,14 @@
      {
       "canal": "Recherche (naturelle)",
       "cle": "Google",
-      "commandes": 67,
-      "ventes": 45680.0
+      "commandes": 68,
+      "ventes": 46095.0
      },
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 43,
-      "ventes": 23992.5
+      "commandes": 42,
+      "ventes": 23577.5
      },
      {
       "canal": "Sites référents",
@@ -2631,15 +2631,15 @@
    },
    {
     "canal": "Infolettres",
-    "campagne": "hebdo_06_10_26",
-    "commandes": 3,
-    "ventes": 1865.0
-   },
-   {
-    "canal": "Infolettres",
     "campagne": "hebdo_20_10_26",
     "commandes": 2,
     "ventes": 1140.0
+   },
+   {
+    "canal": "Infolettres",
+    "campagne": "hebdo_06_10_26",
+    "commandes": 1,
+    "ventes": 725.0
    },
    {
     "canal": "Infolettres",
@@ -3811,15 +3811,15 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T09:48-05:00",
+  "releve": "2026-12-05T10:03-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
    {
     "date": "2026-10-06",
-    "ht": 1865.0,
-    "ttc": 2144.29,
-    "commandes": 3
+    "ht": 725.0,
+    "ttc": 833.57,
+    "commandes": 1
    },
    {
     "date": "2026-10-07",
@@ -4294,10 +4294,6 @@
     "inscriptions": 6
    },
    {
-    "titre": "2026-10-20***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
-    "inscriptions": 6
-   },
-   {
     "titre": "2027-02-24***Rapport d’expertise et témoignage au tribunal",
     "inscriptions": 5
    },
@@ -4339,6 +4335,10 @@
    },
    {
     "titre": "2026-11-09***Art de négocier - Niveau 1",
+    "inscriptions": 5
+   },
+   {
+    "titre": "2026-10-20***Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
     "inscriptions": 5
    },
    {
@@ -4394,15 +4394,15 @@
     "inscriptions": 3
    },
    {
-    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
-    "inscriptions": 3
-   },
-   {
     "titre": "2027-02-09***Art de négocier - Niveau 2",
     "inscriptions": 2
    },
    {
     "titre": "2026-10-29***Toitures : Matériaux et systèmes",
+    "inscriptions": 2
+   },
+   {
+    "titre": "2026-10-16***Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
     "inscriptions": 2
    },
    {
@@ -4428,11 +4428,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-05T09:48-05:00",
+  "releve": "2026-12-05T10:03-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 387,
-  "sansParcours": 10,
+  "commandes": 385,
+  "sansParcours": 9,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4448,15 +4448,15 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 128,
-    "inscriptions": 223,
-    "ht": 86515.0
+    "commandes": 127,
+    "inscriptions": 222,
+    "ht": 86100.0
    },
    {
     "canal": "Recherche Google (SEO)",
     "commandes": 110,
     "inscriptions": 184,
-    "ht": 79397.5
+    "ht": 79087.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -4478,9 +4478,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 110,
-    "inscriptions": 168,
-    "ht": 66985.0
+    "commandes": 109,
+    "inscriptions": 167,
+    "ht": 66570.0
    }
   ],
   "derniereVisite": [
@@ -4498,9 +4498,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 92,
-    "inscriptions": 151,
-    "ht": 57627.5
+    "commandes": 90,
+    "inscriptions": 149,
+    "ht": 56487.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4531,7 +4531,7 @@
    {
     "mois": "2026-10",
     "canaux": {
-     "Courriel": 6,
+     "Courriel": 4,
      "Recherche Google (SEO)": 15,
      "Direct / inconnu": 24,
      "Sites référents": 14,
@@ -4558,8 +4558,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4598,11 +4598,6 @@
    },
    {
     "canal": "Courriel",
-    "campagne": "hebdo_06_10_26",
-    "commandes": 3
-   },
-   {
-    "canal": "Courriel",
     "campagne": "hebdo_27_10_26",
     "commandes": 3
    },
@@ -4623,6 +4618,11 @@
    },
    {
     "canal": "Courriel",
+    "campagne": "hebdo_06_10_26",
+    "commandes": 1
+   },
+   {
+    "canal": "Courriel",
     "campagne": "hebdo_13_10_26",
     "commandes": 1
    },
@@ -4640,7 +4640,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 143
+    "commandes": 142
    },
    {
     "page": "/",
