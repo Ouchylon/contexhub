@@ -294,7 +294,7 @@
     "envoyes": 19552,
     "ouverture": 28.0,
     "clic": 0.8,
-    "desabonnements": 35
+    "desabonnements": 36
    },
    {
     "date": "2026-11-30",
@@ -302,7 +302,7 @@
     "envoyes": 19600,
     "ouverture": 25.7,
     "clic": 1.1,
-    "desabonnements": 39
+    "desabonnements": 40
    },
    {
     "date": "2026-11-27",
@@ -310,7 +310,7 @@
     "envoyes": 19630,
     "ouverture": 28.3,
     "clic": 1.8,
-    "desabonnements": 27
+    "desabonnements": 28
    },
    {
     "date": "2026-11-26",
@@ -318,7 +318,7 @@
     "envoyes": 19651,
     "ouverture": 29.6,
     "clic": 4.1,
-    "desabonnements": 28
+    "desabonnements": 29
    },
    {
     "date": "2026-11-24",
@@ -326,7 +326,7 @@
     "envoyes": 19682,
     "ouverture": 32.1,
     "clic": 3.8,
-    "desabonnements": 24
+    "desabonnements": 25
    },
    {
     "date": "2026-11-19",
@@ -334,7 +334,7 @@
     "envoyes": 19730,
     "ouverture": 32.0,
     "clic": 4.0,
-    "desabonnements": 36
+    "desabonnements": 37
    },
    {
     "date": "2026-11-17",
@@ -342,7 +342,7 @@
     "envoyes": 19762,
     "ouverture": 33.5,
     "clic": 4.3,
-    "desabonnements": 34
+    "desabonnements": 35
    },
    {
     "date": "2026-11-11",
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T09:03-05:00",
+  "releve": "2026-12-05T09:33-05:00",
   "alertes": [],
   "tous": [
    {
@@ -421,7 +421,7 @@
     "envoyes": 19552,
     "ouverture": 28.0,
     "clic": 0.8,
-    "desabonnements": 35,
+    "desabonnements": 36,
     "vignette": null,
     "apercu": "nl/730132.html"
    },
@@ -433,7 +433,7 @@
     "envoyes": 19600,
     "ouverture": 25.7,
     "clic": 1.1,
-    "desabonnements": 39,
+    "desabonnements": 40,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2742/gqIuXB/cyber-lundi-entete-anim.gif",
     "apercu": "nl/730130.html"
    },
@@ -445,7 +445,7 @@
     "envoyes": 19630,
     "ouverture": 28.3,
     "clic": 1.8,
-    "desabonnements": 27,
+    "desabonnements": 28,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
     "apercu": "nl/730129.html"
    },
@@ -457,7 +457,7 @@
     "envoyes": 19651,
     "ouverture": 29.6,
     "clic": 4.1,
-    "desabonnements": 28,
+    "desabonnements": 29,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2741/Wjkcmf/vf26-avant-gout-site-portable-v5.gif",
     "apercu": "nl/730131.html"
    },
@@ -469,7 +469,7 @@
     "envoyes": 19682,
     "ouverture": 32.1,
     "clic": 3.8,
-    "desabonnements": 24,
+    "desabonnements": 25,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2716/lfHyft/hebdo24-intro-anim-v5.gif",
     "apercu": "nl/730128.html"
    },
@@ -481,7 +481,7 @@
     "envoyes": 19730,
     "ouverture": 32.0,
     "clic": 4.0,
-    "desabonnements": 36,
+    "desabonnements": 37,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2697/dQUiXW/hebdo19-entete-anim.gif",
     "apercu": "nl/730127.html"
    },
@@ -493,7 +493,7 @@
     "envoyes": 19762,
     "ouverture": 33.5,
     "clic": 4.3,
-    "desabonnements": 34,
+    "desabonnements": 35,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2665/IGwG33/lancement-hp2027-entete-v3.gif",
     "apercu": "nl/730126.html"
    },
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 9 h 18",
+  "releve": "5 déc. 2026, 9 h 33",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3811,15 +3811,15 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T09:18-05:00",
+  "releve": "2026-12-05T09:33-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
    {
     "date": "2026-10-06",
-    "ht": 3890.0,
-    "ttc": 4472.53,
-    "commandes": 4
+    "ht": 1865.0,
+    "ttc": 2144.29,
+    "commandes": 3
    },
    {
     "date": "2026-10-07",
@@ -4214,10 +4214,6 @@
     "inscriptions": 10
    },
    {
-    "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 10
-   },
-   {
     "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
     "inscriptions": 9
    },
@@ -4235,6 +4231,10 @@
    },
    {
     "titre": "2027-05-27***Programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 9
+   },
+   {
+    "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 9
    },
    {
@@ -4334,19 +4334,11 @@
     "inscriptions": 5
    },
    {
-    "titre": "2026-11-24***Moisissures : contamination, investigation et réhabilitation",
-    "inscriptions": 5
-   },
-   {
     "titre": "2026-11-19***Gestion de la maintenance",
     "inscriptions": 5
    },
    {
     "titre": "2026-11-09***Art de négocier - Niveau 1",
-    "inscriptions": 5
-   },
-   {
-    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 5
    },
    {
@@ -4366,7 +4358,15 @@
     "inscriptions": 4
    },
    {
+    "titre": "2026-11-24***Moisissures : contamination, investigation et réhabilitation",
+    "inscriptions": 4
+   },
+   {
     "titre": "2026-11-10***Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "inscriptions": 4
+   },
+   {
+    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 4
    },
    {
@@ -4428,11 +4428,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-05T09:18-05:00",
+  "releve": "2026-12-05T09:33-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 387,
-  "sansParcours": 10,
+  "commandes": 386,
+  "sansParcours": 9,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4478,9 +4478,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 110,
-    "inscriptions": 170,
-    "ht": 68595.0
+    "commandes": 109,
+    "inscriptions": 167,
+    "ht": 66570.0
    }
   ],
   "derniereVisite": [
@@ -4522,18 +4522,18 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 160,
-    "inscriptions": 260,
-    "ht": 106105.0
+    "commandes": 159,
+    "inscriptions": 257,
+    "ht": 104080.0
    }
   ],
   "parMois": [
    {
     "mois": "2026-10",
     "canaux": {
-     "Direct / inconnu": 25,
      "Courriel": 6,
      "Recherche Google (SEO)": 15,
+     "Direct / inconnu": 24,
      "Sites référents": 14,
      "Meta (pub)": 1
     }
@@ -4796,11 +4796,6 @@
     "inscriptions": 6
    },
    {
-    "canal": "Direct / inconnu",
-    "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 5
-   },
-   {
     "canal": "Recherche Google (SEO)",
     "formation": "2026-11-20***Dommages structuraux",
     "inscriptions": 5
@@ -4856,13 +4851,13 @@
     "inscriptions": 5
    },
    {
-    "canal": "Direct / inconnu",
+    "canal": "Courriel",
     "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 4
    },
    {
-    "canal": "Courriel",
-    "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
+    "canal": "Direct / inconnu",
+    "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 4
    },
    {
@@ -4878,6 +4873,11 @@
    {
     "canal": "Sites référents",
     "formation": "2026-11-03***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Sites référents",
+    "formation": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
     "inscriptions": 4
    }
   ]
