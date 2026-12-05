@@ -416,6 +416,9 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 .vd-more{display:block;width:100%;margin:6px 0 10px;padding:11px;border:1px solid var(--line,#e4ddd2);border-radius:8px;background:#F7F3ED;font:700 14px Helv,sans-serif;cursor:pointer}.vd-more:hover{background:#ECE6DB}
 .vd-ph{display:flex;align-items:center;justify-content:center;background:#E8990F!important;color:#111;font:700 13px/1 Machina,Helv,sans-serif}
 @media(max-width:900px){.vd-top{grid-template-columns:1fr}.vd-row{grid-template-columns:28px 72px minmax(0,1fr);}.vd-th{width:72px;height:46px}.vd-pp{grid-column:3}.vd-row .vd-nums{grid-column:3;justify-content:flex-start;text-align:left}}
+.vbtn{display:inline-flex;align-items:center;gap:7px;margin-left:12px;vertical-align:middle;padding:6px 12px 6px 6px;border:1.5px solid #111;border-radius:99px;background:#fff;color:#111;font:700 13px/1 Helv,sans-serif;letter-spacing:0;cursor:pointer;transition:background .15s}.vbtn:hover{background:#E8990F}.vbtn-i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#E8990F;color:#111;font-size:10px;padding-left:2px}.vbtn:hover .vbtn-i{background:#111;color:#E8990F}.vbtn-d{font-weight:400;color:#6b655c}
+.vdlg{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(17,17,17,.78);padding:16px}.vdlg.on{display:flex}.vdlg-p{width:min(1100px,100%);background:#F7F3ED;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}.vdlg-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:700 16px Machina,Helv,sans-serif}.vdlg-x{border:0;background:#111;color:#F7F3ED;width:32px;height:32px;border-radius:50%;font-size:14px;cursor:pointer}.vdlg video{display:block;width:100%;max-height:78vh;background:#000}
+@media(max-width:760px){.vbtn{margin:8px 0 0;display:flex;width:max-content}}
 </style>
 </head>
 <body>
@@ -882,6 +885,23 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       var TT={'Revenus de':'L’argent des formations données ce mois-ci, comparé à ce qui était prévu au budget pour le mois.','Dépense pubs':'Ce que les pubs coûtent chaque jour en ce moment, toutes plateformes ensemble.','Prochaine infolettre':'Le prochain envoi prévu dans Dialog Insight.','Places à combler':'Toutes les places encore libres dans les formations à venir. « Non confirmées » = pas assez d’inscrits pour être sûres d’avoir lieu.'};
       var TS={'Revenus de':[0],'Dépense pubs':[1],'Prochaine infolettre':[2],'Places à combler':[3]},AJ=SRC.aujourdhui||[];
       document.querySelectorAll('#aujourdhui .tile > .k').forEach(function(k){Object.keys(TT).forEach(function(t){if(k.textContent.indexOf(t)===0&&!k.querySelector('.tip')){var xs=TS[t].map(function(i){return AJ[i];}).filter(Boolean);k.insertAdjacentHTML('beforeend',' '+tip(TT[t]+(xs.length?'<span class="tsrc"><b>D’où ça vient :</b><br>'+xs.map(function(x){return srcA(x)+(x.ou?' · '+esc(x.ou):'');}).join('<br>')+'</span>':'')));}});});
+    })();
+
+    /* Vidéos d'explication : un bouton ▶ à côté du titre de chaque section */
+    (function(){
+      var V={som2:['La stratégie',65],som3:['Les ventes',68],som4:['Parcours client et formations',56],som5:['Les pubs',51],som6:['Infolettres et réseaux sociaux',44],som7:['Calendrier et plans',58],som8:['Plan 2027 et kit de marque',53],hub:['Comment lire le tableau',126]};
+      var M={vedettes:'hub',aujourdhui:'hub',strategie:'som2',semaines:'som3',ventes:'som3',parcours:'som4',formations:'som4',pubs:'som5',infolettres:'som6',reseaux:'som6',calendrier:'som7',actions:'som7',plans:'som7',strategiers:'som7',plan2027:'som8',marque:'som8'};
+      var DISPO=window.__VIDS||['som2','som3','som4','som5','som6','som7','som8'];
+      Object.keys(M).forEach(function(id){var k=M[id];if(DISPO.indexOf(k)<0)return;var h=document.querySelector('#'+id+' > .sh h2');if(!h||h.querySelector('.vbtn'))return;
+        var b=document.createElement('button');b.type='button';b.className='vbtn';b.dataset.v=k;b.title='Voir la vidéo d’explication';
+        b.innerHTML='<span class="vbtn-i" aria-hidden="true">▶</span>Voir l’explication <span class="vbtn-d">'+Math.max(1,Math.round(V[k][1]/60))+' min</span>';
+        h.appendChild(b);});
+      var dlg=document.createElement('div');dlg.className='vdlg';dlg.innerHTML='<div class="vdlg-p" role="dialog" aria-modal="true"><div class="vdlg-h"><b></b><button type="button" class="vdlg-x" aria-label="Fermer">✕</button></div><video controls playsinline preload="none"></video></div>';
+      document.body.appendChild(dlg);var vid=dlg.querySelector('video'),tt=dlg.querySelector('.vdlg-h b');
+      function close(){vid.pause();dlg.classList.remove('on');}
+      document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vbtn');if(b){e.preventDefault();e.stopPropagation();var k=b.dataset.v;tt.textContent=V[k][0];vid.src='videos/'+k+'.mp4';dlg.classList.add('on');vid.play().catch(function(){});return;}
+        if(e.target===dlg||e.target.closest&&e.target.closest('.vdlg-x'))close();});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape'&&dlg.classList.contains('on'))close();});
     })();
     window.__SH=D.shopify||null;
     /* Ventes quotidiennes : fichier historique + relevé Shopify en direct (les jours récents remplacent l'historique) */
