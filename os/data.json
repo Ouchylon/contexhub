@@ -292,7 +292,7 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "envoyes": 19552,
-    "ouverture": 27.9,
+    "ouverture": 28.0,
     "clic": 0.8,
     "desabonnements": 34
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T06:03-05:00",
+  "releve": "2026-12-05T06:33-05:00",
   "alertes": [],
   "tous": [
    {
@@ -419,7 +419,7 @@
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
     "envoyes": 19552,
-    "ouverture": 27.9,
+    "ouverture": 28.0,
     "clic": 0.8,
     "desabonnements": 34,
     "vignette": null,
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 6 h 18",
+  "releve": "5 déc. 2026, 6 h 33",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2405,8 +2405,8 @@
     "du": "2026-11-05",
     "au": "2026-12-05",
     "total": {
-     "commandes": 306,
-     "ventes": 201432.5
+     "commandes": 307,
+     "ventes": 201847.5
     },
     "canaux": [
      {
@@ -2440,6 +2440,12 @@
       "ventes": 6040.0
      },
      {
+      "canal": "Google Ads (Hamak)",
+      "cle": "Google Ads",
+      "commandes": 2,
+      "ventes": 1140.0
+     },
+     {
       "canal": "IA (ChatGPT, etc.)",
       "cle": "IA",
       "commandes": 1,
@@ -2448,12 +2454,6 @@
      {
       "canal": "Réseaux sociaux (organique)",
       "cle": "Facebook",
-      "commandes": 1,
-      "ventes": 725.0
-     },
-     {
-      "canal": "Google Ads (Hamak)",
-      "cle": "Google Ads",
       "commandes": 1,
       "ventes": 725.0
      }
@@ -2465,8 +2465,8 @@
     "du": "2026-11-28",
     "au": "2026-12-05",
     "total": {
-     "commandes": 156,
-     "ventes": 104382.5
+     "commandes": 157,
+     "ventes": 104797.5
     },
     "canaux": [
      {
@@ -2500,16 +2500,16 @@
       "ventes": 5315.0
      },
      {
+      "canal": "Google Ads (Hamak)",
+      "cle": "Google Ads",
+      "commandes": 2,
+      "ventes": 1140.0
+     },
+     {
       "canal": "IA (ChatGPT, etc.)",
       "cle": "IA",
       "commandes": 1,
       "ventes": 740.0
-     },
-     {
-      "canal": "Google Ads (Hamak)",
-      "cle": "Google Ads",
-      "commandes": 1,
-      "ventes": 725.0
      }
     ]
    },
@@ -2519,8 +2519,8 @@
     "du": "2026-11-27",
     "au": "2026-12-05",
     "total": {
-     "commandes": 246,
-     "ventes": 162607.5
+     "commandes": 247,
+     "ventes": 163022.5
     },
     "canaux": [
      {
@@ -2554,16 +2554,16 @@
       "ventes": 5315.0
      },
      {
+      "canal": "Google Ads (Hamak)",
+      "cle": "Google Ads",
+      "commandes": 2,
+      "ventes": 1140.0
+     },
+     {
       "canal": "IA (ChatGPT, etc.)",
       "cle": "IA",
       "commandes": 1,
       "ventes": 740.0
-     },
-     {
-      "canal": "Google Ads (Hamak)",
-      "cle": "Google Ads",
-      "commandes": 1,
-      "ventes": 725.0
      }
     ]
    }
@@ -3811,7 +3811,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T06:18-05:00",
+  "releve": "2026-12-05T06:33-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4108,6 +4108,12 @@
     "ht": 1450.0,
     "ttc": 1667.14,
     "commandes": 2
+   },
+   {
+    "date": "2026-12-05",
+    "ht": 415.0,
+    "ttc": 477.15,
+    "commandes": 1
    }
   ],
   "produits": [
@@ -4168,6 +4174,10 @@
     "inscriptions": 13
    },
    {
+    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
+    "inscriptions": 12
+   },
+   {
     "titre": "2026-12-10***Bâtiment durable, cycle de vie et choix de matériaux",
     "inscriptions": 12
    },
@@ -4181,10 +4191,6 @@
    },
    {
     "titre": "2027-02-02***Introduction à la structure de bâtiments",
-    "inscriptions": 11
-   },
-   {
-    "titre": "2027-01-15***Moyens d’évacuation, CCQ 2020",
     "inscriptions": 11
    },
    {
@@ -4422,10 +4428,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-05T06:18-05:00",
+  "releve": "2026-12-05T06:33-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 387,
+  "commandes": 388,
   "sansParcours": 10,
   "premiereVisite": [
    {
@@ -4433,6 +4439,12 @@
     "commandes": 12,
     "inscriptions": 19,
     "ht": 9132.5
+   },
+   {
+    "canal": "Google Ads",
+    "commandes": 1,
+    "inscriptions": 1,
+    "ht": 415.0
    },
    {
     "canal": "Courriel",
@@ -4480,9 +4492,9 @@
    },
    {
     "canal": "Google Ads",
-    "commandes": 1,
-    "inscriptions": 1,
-    "ht": 725.0
+    "commandes": 2,
+    "inscriptions": 2,
+    "ht": 1140.0
    },
    {
     "canal": "Courriel",
@@ -4542,12 +4554,12 @@
      "Direct / inconnu": 6,
      "IA (ChatGPT, etc.)": 1,
      "Recherche Google (SEO)": 1,
-     "Google Ads": 1
+     "Google Ads": 2
     }
    }
   ],
-  "delaiMedianJours": 1,
-  "visitesMedianes": 2,
+  "delaiMedianJours": 1.0,
+  "visitesMedianes": 2.0,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4628,7 +4640,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 142
+    "commandes": 143
    },
    {
     "page": "/",
