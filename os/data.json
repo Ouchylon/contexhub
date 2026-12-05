@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T16:33-05:00",
+  "releve": "2026-12-05T17:03-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 16 h 48",
+  "releve": "5 déc. 2026, 17 h 03",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3805,7 +3805,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T16:48-05:00",
+  "releve": "2026-12-05T17:03-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -5111,42 +5111,6 @@
     }
    },
    {
-    "id": "15041749352818",
-    "date": "2026-12-09",
-    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "actif": true,
-    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
-    "restant": 7,
-    "prix": 725.0,
-    "jours": {
-     "2026-11-06": [
-      1,
-      725.0
-     ],
-     "2026-11-25": [
-      1,
-      0.0
-     ],
-     "2026-11-27": [
-      4,
-      1450.0
-     ],
-     "2026-11-29": [
-      2,
-      725.0
-     ],
-     "2026-11-30": [
-      2,
-      725.0
-     ],
-     "2026-12-04": [
-      1,
-      725.0
-     ]
-    }
-   },
-   {
     "id": "15023247753586",
     "date": "2026-12-09",
     "titre": "Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
@@ -5174,6 +5138,42 @@
      ],
      "2026-12-01": [
       1,
+      725.0
+     ],
+     "2026-12-04": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041749352818",
+    "date": "2026-12-09",
+    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "actif": true,
+    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 7,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-06": [
+      1,
+      725.0
+     ],
+     "2026-11-25": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1450.0
+     ],
+     "2026-11-29": [
+      2,
+      725.0
+     ],
+     "2026-11-30": [
+      2,
       725.0
      ],
      "2026-12-04": [
@@ -5211,6 +5211,38 @@
     }
    },
    {
+    "id": "15041732444530",
+    "date": "2026-12-17",
+    "titre": "Mécanique des sols",
+    "actif": true,
+    "handle": "2026-12-17-mecanique-des-sols",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
+    "restant": 1,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-02": [
+      3,
+      2025.0
+     ],
+     "2026-11-10": [
+      1,
+      725.0
+     ],
+     "2026-11-17": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-27": [
+      8,
+      2900.0
+     ]
+    }
+   },
+   {
     "id": "15041741226354",
     "date": "2026-12-17",
     "titre": "Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
@@ -5243,38 +5275,6 @@
      "2026-12-05": [
       1,
       415.0
-     ]
-    }
-   },
-   {
-    "id": "15041732444530",
-    "date": "2026-12-17",
-    "titre": "Mécanique des sols",
-    "actif": true,
-    "handle": "2026-12-17-mecanique-des-sols",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
-    "restant": 1,
-    "prix": 725.0,
-    "jours": {
-     "2026-11-02": [
-      3,
-      2025.0
-     ],
-     "2026-11-10": [
-      1,
-      725.0
-     ],
-     "2026-11-17": [
-      1,
-      725.0
-     ],
-     "2026-11-26": [
-      1,
-      725.0
-     ],
-     "2026-11-27": [
-      8,
-      2900.0
      ]
     }
    },
@@ -6439,7 +6439,7 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-05T16:48-05:00",
+  "releve": "2026-12-05T17:03-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 384,
