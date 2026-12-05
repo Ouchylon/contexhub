@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T09:33-05:00",
+  "releve": "2026-12-05T09:48-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 9 h 33",
+  "releve": "5 déc. 2026, 9 h 48",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2405,8 +2405,8 @@
     "du": "2026-11-05",
     "au": "2026-12-05",
     "total": {
-     "commandes": 306,
-     "ventes": 201122.5
+     "commandes": 307,
+     "ventes": 201537.5
     },
     "canaux": [
      {
@@ -2430,8 +2430,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 59,
-      "ventes": 30237.5
+      "commandes": 60,
+      "ventes": 30652.5
      },
      {
       "canal": "Pubs Meta",
@@ -2465,8 +2465,8 @@
     "du": "2026-11-28",
     "au": "2026-12-05",
     "total": {
-     "commandes": 156,
-     "ventes": 104057.5
+     "commandes": 157,
+     "ventes": 104472.5
     },
     "canaux": [
      {
@@ -2484,8 +2484,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 34,
-      "ventes": 18160.0
+      "commandes": 35,
+      "ventes": 18575.0
      },
      {
       "canal": "Sites référents",
@@ -2519,8 +2519,8 @@
     "du": "2026-11-27",
     "au": "2026-12-05",
     "total": {
-     "commandes": 247,
-     "ventes": 163022.5
+     "commandes": 248,
+     "ventes": 163437.5
     },
     "canaux": [
      {
@@ -2538,8 +2538,8 @@
      {
       "canal": "Direct (adresse tapée, favoris)",
       "cle": "Direct",
-      "commandes": 42,
-      "ventes": 23577.5
+      "commandes": 43,
+      "ventes": 23992.5
      },
      {
       "canal": "Sites référents",
@@ -3811,7 +3811,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T09:33-05:00",
+  "releve": "2026-12-05T09:48-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4111,9 +4111,9 @@
    },
    {
     "date": "2026-12-05",
-    "ht": 415.0,
-    "ttc": 477.15,
-    "commandes": 1
+    "ht": 830.0,
+    "ttc": 954.3,
+    "commandes": 2
    }
   ],
   "produits": [
@@ -4198,6 +4198,10 @@
     "inscriptions": 11
    },
    {
+    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "inscriptions": 10
+   },
+   {
     "titre": "2026-12-09***Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
     "inscriptions": 10
    },
@@ -4212,10 +4216,6 @@
    {
     "titre": "2026-11-26***Acoustique et insonorisation",
     "inscriptions": 10
-   },
-   {
-    "titre": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
-    "inscriptions": 9
    },
    {
     "titre": "2027-05-13***Courriels efficaces : Stratégies de gestion et outils numériques",
@@ -4428,11 +4428,11 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-05T09:33-05:00",
+  "releve": "2026-12-05T09:48-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 386,
-  "sansParcours": 9,
+  "commandes": 387,
+  "sansParcours": 10,
   "premiereVisite": [
    {
     "canal": "Meta (pub)",
@@ -4478,9 +4478,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 109,
-    "inscriptions": 167,
-    "ht": 66570.0
+    "commandes": 110,
+    "inscriptions": 168,
+    "ht": 66985.0
    }
   ],
   "derniereVisite": [
@@ -4522,9 +4522,9 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 159,
-    "inscriptions": 257,
-    "ht": 104080.0
+    "commandes": 160,
+    "inscriptions": 258,
+    "ht": 104495.0
    }
   ],
   "parMois": [
@@ -4551,7 +4551,7 @@
    {
     "mois": "2026-12",
     "canaux": {
-     "Direct / inconnu": 6,
+     "Direct / inconnu": 7,
      "IA (ChatGPT, etc.)": 1,
      "Recherche Google (SEO)": 1,
      "Google Ads": 2
