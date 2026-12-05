@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-04T19:33-05:00",
+  "releve": "2026-12-04T20:03-05:00",
   "alertes": [],
   "tous": [
    {
@@ -594,7 +594,7 @@
     "envoyes": 1137,
     "ouverture": 56.3,
     "clic": 11.7,
-    "desabonnements": 2,
+    "desabonnements": 3,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
     "apercu": "nl/730117.html",
     "capture": "../bilan/img/infolettres/2026-11-06-mtl-j6-inscrits.jpg"
@@ -632,7 +632,7 @@
     "envoyes": 19009,
     "ouverture": 31.9,
     "clic": 1.6,
-    "desabonnements": 22,
+    "desabonnements": 23,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
     "apercu": "nl/730113.html",
     "capture": "../bilan/img/infolettres/2026-11-02-mtl-j10.jpg"
@@ -645,7 +645,7 @@
     "envoyes": 19871,
     "ouverture": 33.1,
     "clic": 1.5,
-    "desabonnements": 28,
+    "desabonnements": 29,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
     "apercu": "nl/730111.html",
     "capture": "../bilan/img/infolettres/2026-10-29-mtl-j14.jpg"
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "4 déc. 2026, 19 h 48",
+  "releve": "4 déc. 2026, 20 h 03",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3811,7 +3811,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-04T19:48-05:00",
+  "releve": "2026-12-04T20:03-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4422,7 +4422,7 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-04T19:48-05:00",
+  "releve": "2026-12-04T20:03-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 387,
