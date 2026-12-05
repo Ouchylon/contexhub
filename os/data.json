@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 17 h 33",
+  "releve": "5 déc. 2026, 17 h 48",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3805,7 +3805,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T17:33-05:00",
+  "releve": "2026-12-05T17:48-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -5039,6 +5039,34 @@
     }
    },
    {
+    "id": "15023246836082",
+    "date": "2026-12-03",
+    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-11-02": [
+      2,
+      1350.0
+     ],
+     "2026-11-24": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-28": [
+      1,
+      362.5
+     ]
+    }
+   },
+   {
     "id": "15023229272434",
     "date": "2026-12-03",
     "titre": "Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
@@ -5083,30 +5111,38 @@
     }
    },
    {
-    "id": "15023246836082",
-    "date": "2026-12-03",
-    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
+    "id": "15041749352818",
+    "date": "2026-12-09",
+    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "actif": true,
+    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 7,
+    "prix": 725.0,
     "jours": {
-     "2026-11-02": [
+     "2026-11-06": [
+      1,
+      725.0
+     ],
+     "2026-11-25": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1450.0
+     ],
+     "2026-11-29": [
       2,
-      1350.0
-     ],
-     "2026-11-24": [
-      1,
       725.0
      ],
-     "2026-11-26": [
-      1,
+     "2026-11-30": [
+      2,
       725.0
      ],
-     "2026-11-28": [
+     "2026-12-04": [
       1,
-      362.5
+      725.0
      ]
     }
    },
@@ -5138,42 +5174,6 @@
      ],
      "2026-12-01": [
       1,
-      725.0
-     ],
-     "2026-12-04": [
-      1,
-      725.0
-     ]
-    }
-   },
-   {
-    "id": "15041749352818",
-    "date": "2026-12-09",
-    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "actif": true,
-    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
-    "restant": 7,
-    "prix": 725.0,
-    "jours": {
-     "2026-11-06": [
-      1,
-      725.0
-     ],
-     "2026-11-25": [
-      1,
-      0.0
-     ],
-     "2026-11-27": [
-      4,
-      1450.0
-     ],
-     "2026-11-29": [
-      2,
-      725.0
-     ],
-     "2026-11-30": [
-      2,
       725.0
      ],
      "2026-12-04": [
@@ -5331,26 +5331,6 @@
     }
    },
    {
-    "id": "15236126802290",
-    "date": "2027-01-19",
-    "titre": "Management humain dans la gestion de projet",
-    "actif": true,
-    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
-    "restant": 13,
-    "prix": 740.0,
-    "jours": {
-     "2026-11-25": [
-      1,
-      690.0
-     ],
-     "2026-11-30": [
-      8,
-      2960.0
-     ]
-    }
-   },
-   {
     "id": "15231037079922",
     "date": "2027-01-19",
     "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -5379,6 +5359,26 @@
      "2026-11-30": [
       3,
       1110.0
+     ]
+    }
+   },
+   {
+    "id": "15236126802290",
+    "date": "2027-01-19",
+    "titre": "Management humain dans la gestion de projet",
+    "actif": true,
+    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-25": [
+      1,
+      690.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
      ]
     }
    },
@@ -6439,7 +6439,7 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-05T17:33-05:00",
+  "releve": "2026-12-05T17:48-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 384,
