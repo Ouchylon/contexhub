@@ -419,6 +419,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 .vbtn{display:inline-flex;align-items:center;gap:7px;margin-left:12px;vertical-align:middle;padding:6px 12px 6px 6px;border:1.5px solid #111;border-radius:99px;background:#fff;color:#111;font:700 13px/1 Helv,sans-serif;letter-spacing:0;cursor:pointer;transition:background .15s}.vbtn:hover{background:#E8990F}.vbtn-i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#E8990F;color:#111;font-size:10px;padding-left:2px}.vbtn:hover .vbtn-i{background:#111;color:#E8990F}.vbtn-d{font-weight:400;color:#6b655c}
 .vdlg{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(17,17,17,.78);padding:16px}.vdlg.on{display:flex}.vdlg-p{width:min(1100px,100%);background:#F7F3ED;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}.vdlg-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:700 16px Machina,Helv,sans-serif}.vdlg-x{border:0;background:#111;color:#F7F3ED;width:32px;height:32px;border-radius:50%;font-size:14px;cursor:pointer}.vdlg video{display:block;width:100%;max-height:78vh;background:#000}
 @media(max-width:760px){.vbtn{margin:8px 0 0;display:flex;width:max-content}}
+.nw-vb{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px}.nw-vb .vbtn{margin-left:0}
 .vdlg-a{display:flex;gap:8px;align-items:center}.vdlg-f,.vdlg-r{border:1.5px solid #111;background:#fff;border-radius:99px;padding:7px 12px;font:700 13px Helv,sans-serif;cursor:pointer}.vdlg-f:hover,.vdlg-r:hover{background:#E8990F}.vdlg-e{display:none;gap:10px;align-items:center;justify-content:center;padding:12px;font:14px Helv,sans-serif}.vdlg.end .vdlg-e{display:flex}
 </style>
 </head>
@@ -539,7 +540,10 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     html+='<div class="card nw-g"><div class="nw-c"><h4>Comment utiliser ce tableau</h4><ol>'+
       '<li><b>Commencez ici.</b> Les ventes de la boutique en direct, comparées à 2025 à pareille date. Vert = en avance, rouge = en retard.</li>'+
       '<li><b>Allez plus loin avec le menu.</b> Les onglets juste en dessous, ou le bouton <b>Menu</b> en bas à droite, mènent à chaque section : ventes, pubs, infolettres, formations…</li>'+
-      '<li><b>Lisez les ?.</b> Chaque titre a un point d’interrogation qui explique le chiffre et donne le lien vers sa source.</li></ol></div>'+
+      '<li><b>Lisez les ?.</b> Chaque titre a un point d’interrogation qui explique le chiffre et donne le lien vers sa source.</li></ol>'+
+      '<div class="nw-vb"><button type="button" class="vbtn" data-full="som1"><span class="vbtn-i" aria-hidden="true">▶</span>Comment lire le tableau <span class="vbtn-d">2 min 30</span></button>'+
+      '<button type="button" class="vbtn" data-full="som9"><span class="vbtn-i" aria-hidden="true">▶</span>D’où viennent les chiffres <span class="vbtn-d">1 min 45</span></button>'+
+      '<button type="button" class="vbtn" data-full="som10"><span class="vbtn-i" aria-hidden="true">▶</span>Comment le tableau reste à jour <span class="vbtn-d">1 min 30</span></button></div></div>'+
       '<div class="nw-c"><h4>D’où viennent les chiffres</h4><ul class="nw-s">'+
       '<li><span class="pill g">Auto · aux 15 min</span> Ventes de la boutique (Shopify)</li>'+
       Object.keys(NOMS).filter(function(k){return FR[k];}).map(function(k){var f=FR[k];return '<li><span class="pill '+(f.mode==='auto'?'g':'o')+'">'+(f.mode==='auto'?(k==='infolettres'?'Auto · aux 30 min':'Auto · aux 15 min'):'Manuel · '+(f.quand?fd(f.quand):''))+'</span> '+esc(NOMS[k])+' <span class="k">'+esc(f.source)+'</span></li>';}).join('')+
@@ -890,9 +894,9 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 
     /* Vidéos d'explication : un bouton ▶ à côté du titre de chaque section */
     (function(){
-      var V={som1:'Comment lire le tableau',som2:'La stratégie',som3:'Les ventes',som4:'Parcours client et formations',som5:'Les pubs',som6:'Infolettres et réseaux sociaux',som7:'Calendrier et plans',som8:'Plan 2027 et kit de marque'};
+      var V={som1:'Comment lire le tableau',som2:'La stratégie',som3:'Les ventes',som4:'Parcours client et formations',som5:'Les pubs',som6:'Infolettres et réseaux sociaux',som7:'Calendrier et plans',som8:'Plan 2027 et kit de marque',som9:'D’où viennent les chiffres',som10:'Comment le tableau reste à jour'};
       /* section -> [vidéo, début, fin] : seulement le bout qui explique cette section */
-      var M={"vedettes": ["som1", 14.5, 98.4], "aujourdhui": ["som1", 97.9, 133.2], "strategie": ["som2", 18.1, 59.7], "semaines": ["som3", 14.4, 39.5], "ventes": ["som3", 39.0, 62.7], "parcours": ["som4", 11.3, 36.8], "formations": ["som4", 36.3, 51.1], "pubs": ["som5", 14.4, 45.7], "infolettres": ["som6", 7.7, 24.9], "reseaux": ["som6", 24.4, 39.0], "calendrier": ["som7", 12.0, 28.8], "actions": ["som7", 28.3, 35.2], "plans": ["som7", 34.7, 43.0], "strategiers": ["som7", 42.5, 53.3], "plan2027": ["som8", 10.9, 26.4], "marque": ["som8", 25.9, 35.8]};
+      var M={"vedettes": ["som1", 14.5, 98.4], "aujourdhui": ["som1", 97.9, 133.2], "strategie": ["som2", 18.1, 59.7], "semaines": ["som3", 14.4, 39.5], "ventes": ["som3", 39.0, 62.7], "parcours": ["som4", 11.3, 36.8], "formations": ["som4", 36.3, 51.1], "pubs": ["som5", 14.4, 45.7], "infolettres": ["som6", 7.7, 24.9], "reseaux": ["som6", 24.4, 39.0], "calendrier": ["som7", 12.0, 28.8], "actions": ["som7", 28.3, 35.2], "plans": ["som7", 34.7, 43.0], "strategiers": ["som7", 42.5, 53.3], "plan2027": ["som8", 11.6, 29.4], "marque": ["som8", 29.0, 39.9], "vendredifou": ["som8", 39.4, 54.6]};
       Object.keys(M).forEach(function(id){var m=M[id];var h=document.querySelector('#'+id+' > .sh h2');if(!h||h.querySelector('.vbtn'))return;
         var b=document.createElement('button');b.type='button';b.className='vbtn';b.dataset.s=id;b.title='Voir la vidéo d’explication de cette section';
         var d=Math.round(m[2]-m[1]);b.innerHTML='<span class="vbtn-i" aria-hidden="true">▶</span>Voir l’explication <span class="vbtn-d">'+(d<60?d+' s':Math.floor(d/60)+' min '+(d%60?String(d%60).padStart(2,'0'):''))+'</span>';
@@ -903,7 +907,8 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       function jouer(a,z){dlg.classList.remove('end');dlg.classList.add('on');var src='videos/'+cur[0]+'.mp4';fin=z;
         var go=function(){try{vid.currentTime=a;}catch(_){};vid.play().catch(function(){});};
         if(vid.getAttribute('src')!==src){vid.setAttribute('src',src);vid.addEventListener('loadedmetadata',go,{once:true});vid.load();}else go();}
-      document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vbtn');if(b){e.preventDefault();e.stopPropagation();cur=M[b.dataset.s];var h2=document.querySelector('#'+b.dataset.s+' > .sh h2');tt.textContent=(function(){if(!h2)return V[cur[0]];var c=h2.cloneNode(true);c.querySelectorAll('.vbtn,.tip').forEach(function(x){x.remove();});return c.textContent.replace(/\s+/g,' ').trim();})();jouer(cur[1],cur[2]-0.6);return;}
+      document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.vbtn');if(b&&b.dataset.full){e.preventDefault();e.stopPropagation();cur=[b.dataset.full,0,null];tt.textContent=V[b.dataset.full];jouer(0,null);return;}
+        if(b){e.preventDefault();e.stopPropagation();cur=M[b.dataset.s];var h2=document.querySelector('#'+b.dataset.s+' > .sh h2');tt.textContent=(function(){if(!h2)return V[cur[0]];var c=h2.cloneNode(true);c.querySelectorAll('.vbtn,.tip').forEach(function(x){x.remove();});return c.textContent.replace(/\s+/g,' ').trim();})();jouer(cur[1],cur[2]-0.6);return;}
         if(e.target.closest&&e.target.closest('.vdlg-r')&&cur){jouer(cur[1],cur[2]-0.6);return;}
         if(e.target.closest&&e.target.closest('.vdlg-f')&&cur){tt.textContent=V[cur[0]]+' · vidéo complète';jouer(0,null);return;}
         if(e.target===dlg||e.target.closest&&e.target.closest('.vdlg-x'))close();});
