@@ -404,7 +404,10 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 .rate.desab em{font-style:normal;font-size:11px;color:var(--mut);margin-left:4px}.ab-nl{padding:14px 16px;margin-bottom:12px}.ab-r{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.ab-r b{font:700 22px Machina,Helv,sans-serif;display:block}.ab-r span{font-size:12px;color:var(--mut)}
 @media(max-width:760px){.ab-g{grid-template-columns:1fr}}
 #actions .card{padding:20px 22px;margin-bottom:16px}.pj-g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}.pj{border:1px solid var(--line,#e4ddd2);border-radius:10px;overflow:hidden;background:var(--card,#fff)}.pj-img{display:block;width:100%;aspect-ratio:2/1;height:auto;object-fit:contain;background:#F7F3ED;cursor:zoom-in;transition:opacity .2s}.pj-img:hover{opacity:.88}.pj-top{object-fit:cover;object-position:top}.pj-wide{border-radius:6px;margin:4px 0 10px;aspect-ratio:auto;max-height:260px}.lbx .pn.pimg{width:auto;height:auto;max-width:min(1200px,100%);max-height:92vh;background:#F7F3ED;display:flex;align-items:center;justify-content:center;overflow:hidden}.lbx .pn.pimg img{width:auto;height:auto;max-width:100%;max-height:92vh;min-width:min(520px,88vw);object-fit:contain}.lbx{animation:lbf .18s ease}@keyframes lbf{from{opacity:0}to{opacity:1}}.pj-b{padding:12px 14px}.pj-t{font-size:16px;display:block}.pj-f li{margin:3px 0;line-height:1.45}
-.ac-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-bottom:16px}.ac-h{font-family:var(--fh,inherit);font-size:20px;margin:0 0 10px}.ac-l{margin:0 0 10px;padding-left:18px}.ac-l li{margin:6px 0;line-height:1.45}.tl-done li::marker{content:"✓  ";color:#2f7d4f}.ac-p{margin:8px 0;line-height:1.5}.ac-dl a{display:inline-block;margin:8px 8px 0 0;background:#E8990F;color:#111;font-weight:700;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:14px}.cr-g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}.cr{display:block;text-decoration:none;color:#111;background:#F7F3ED;border:1px solid #E2DACB;border-radius:8px;padding:8px}.cr img{width:100%;height:150px;object-fit:contain;display:block}.cr span{display:block;font-size:13px;margin-top:6px}.cr:hover{border-color:#E8990F}</style>
+.ac-grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-bottom:16px}.ac-h{font-family:var(--fh,inherit);font-size:20px;margin:0 0 10px}.ac-l{margin:0 0 10px;padding-left:18px}.ac-l li{margin:6px 0;line-height:1.45}.tl-done li::marker{content:"✓  ";color:#2f7d4f}.ac-p{margin:8px 0;line-height:1.5}.ac-dl a{display:inline-block;margin:8px 8px 0 0;background:#E8990F;color:#111;font-weight:700;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:14px}.cr-g{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}.cr{display:block;text-decoration:none;color:#111;background:#F7F3ED;border:1px solid #E2DACB;border-radius:8px;padding:8px}.cr img{width:100%;height:150px;object-fit:contain;display:block}.cr span{display:block;font-size:13px;margin-top:6px}.cr:hover{border-color:#E8990F}.nw-v .tile .v{font-size:30px!important;white-space:nowrap}@media(max-width:760px){.nw-v .tile .v{font-size:22px!important}}.nw-d{margin:8px 0 4px;font-size:15px}.nw-d.up b{color:#2f7d4f}.nw-d.dn b{color:var(--red,#b9314f)}
+.nw-g{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:22px 24px;margin-top:16px}.nw-g h4{margin:0 0 10px;font-family:var(--fh,inherit);font-size:18px}.nw-g ol{margin:0;padding-left:20px}.nw-g li{margin:7px 0;line-height:1.45}.nw-s{list-style:none;margin:0;padding:0}.nw-s li{display:flex;flex-wrap:wrap;gap:6px;align-items:baseline}.nw-s .pill{font-size:11px;white-space:nowrap}.nw-s .k{flex-basis:100%;margin-left:2px}.pill.o{background:#f6e6c8;color:#7a5200}
+@media(max-width:760px){.nw-g{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <div class="w">
@@ -502,19 +505,32 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     var places=F.reduce(function(s,x){return s+Math.max(0,x.max-x.inscrits);},0);
     var nc=F.filter(function(x){return x.inscrits<=seuil;}).length;
     var nxt=(D.infolettres.prochains||[]).filter(function(x){return days(D.today,x.date)>=0;})[0];
-    html+='<section id="aujourdhui"><div class="sh"><h2>Aujourd’<span class="o">hui</span></h2><span class="k">Vue d’ensemble</span></div><div class="tiles">';
+    var SHr=(D.shopify||{}).releve||'';
+    html+='<section id="aujourdhui"><div class="sh"><h2>Les chiffres <span class="o">en ce moment</span></h2><span class="k">Ventes Shopify en direct'+(SHr?' · relevé '+fdj(SHr)+' à '+hm(SHr):'')+'</span></div>'+
+      '<div class="tiles nw-v" id="nw-v"><div class="card tile"><span class="k">Ventes de la boutique</span><div class="s">Chargement…</div></div></div>'+
+      '<div class="sh2"><h3>Formations et infolettres</h3></div><div class="tiles">';
     if(D.ventes){var tm=D.today.slice(0,7), mi=+D.today.slice(5,7)-1, MOL=["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"];
       var revM=D.ventes.lignes.filter(function(x){return x.date.slice(0,7)===tm;}).reduce(function(s,x){return s+x.revenus;},0), budM=D.ventes.budgetMensuel[mi]||0;
       html+='<div class="card tile"><span class="k">Revenus de '+MOL[mi]+'</span><div class="v num">'+money(revM)+'</div>'+
         '<div class="s">'+(budM?Math.round(100*revM/budM)+' % du budget du mois ('+money(budM)+')':'')+' · Coûts et revenus 2026</div>'+
         '<div class="row"><span class="pill g">Relevé '+esc(D.ventes.releve)+'</span></div></div>';}
-    html+='<div class="card tile"><span class="k">Dépense pubs / jour</span><div class="v num">'+money(depTot)+'</div><div class="s">'+
-      dep.map(function(x){return '<b>'+money(x.parJour)+'</b> '+esc(x.label)+(x.depuis?' (dès le '+fd(x.depuis)+')':'');}).join('<br>')+'</div></div>';
     html+='<div class="card tile"><span class="k">Prochaine infolettre</span>'+(nxt?
       '<div class="v">'+fd(nxt.date)+'</div><div class="s"><b>'+esc(nxt.nom)+'</b><br>'+JOURS_L[d(nxt.date).getDay()]+' · '+esc(nxt.statut||"")+'</div>':'<div class="s">Aucun envoi prévu</div>')+'</div>';
     html+='<div class="card tile"><span class="k">Places à combler</span><div class="v num">'+int(places)+'</div><div class="s">'+F.length+' formations, '+
       fd(F[0].date)+' → '+fd(F[F.length-1].date)+'<br><b style="color:var(--red)">'+nc+' non confirmées</b> (≤ '+seuil+' inscrits)</div></div>';
-    html+='</div></section>';
+    var dn=((D.infolettres||{}).derniers||[])[0];
+    if(dn)html+='<div class="card tile"><span class="k">Dernière infolettre</span><div class="v num">'+pct(dn.ouverture)+'</div><div class="s">d’ouverture · <b>'+esc(dn.nom)+'</b><br>'+fd(dn.date)+' · '+int(dn.envoyes)+' envois · '+pct(dn.clic)+' de clics</div></div>';
+    html+='</div>';
+    var FR=D.fraicheur||{}, NOMS={ventes:'Revenus des formations',formations:'Formations et inscrits',pubs:'Pubs',infolettres:'Infolettres',reseaux:'Réseaux sociaux',ventesCanaux:'Ventes par canal',parcours:'Parcours client'};
+    html+='<div class="card nw-g"><div class="nw-c"><h4>Comment utiliser ce tableau</h4><ol>'+
+      '<li><b>Commencez ici.</b> Les ventes de la boutique en direct, comparées à 2025 à pareille date. Vert = en avance, rouge = en retard.</li>'+
+      '<li><b>Allez plus loin avec le menu.</b> Les onglets juste en dessous, ou le bouton <b>Menu</b> en bas à droite, mènent à chaque section : ventes, pubs, infolettres, formations…</li>'+
+      '<li><b>Lisez les ?.</b> Chaque titre a un point d’interrogation qui explique le chiffre et donne le lien vers sa source.</li></ol></div>'+
+      '<div class="nw-c"><h4>D’où viennent les chiffres</h4><ul class="nw-s">'+
+      '<li><span class="pill g">Auto · aux 15 min</span> Ventes de la boutique (Shopify)</li>'+
+      Object.keys(NOMS).filter(function(k){return FR[k];}).map(function(k){var f=FR[k];return '<li><span class="pill '+(f.mode==='auto'?'g':'o')+'">'+(f.mode==='auto'?(k==='infolettres'?'Auto · aux 30 min':'Auto · aux 15 min'):'Manuel · '+(f.quand?fd(f.quand):''))+'</span> '+esc(NOMS[k])+' <span class="k">'+esc(f.source)+'</span></li>';}).join('')+
+      '</ul></div></div>';
+    html+='</section>';
 
     /* 1a. Stratégie */
     if(D.strategie){var ST=D.strategie;
@@ -773,9 +789,9 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
     if(!window.__p27L){window.__p27L=1;addEventListener('message',function(e){if(e.data&&e.data.plan27H){var f=document.getElementById('p27F');if(f)f.style.height=e.data.plan27H+'px';}});}
     html+='<section id="marque"><div class="sh"><h2>Kit <span class="o">de marque</span></h2><span class="k">Polices, couleurs, quadrillé, gabarits · le même kit que dans le bilan</span></div><iframe id="kitF" src="kit/" title="Kit de marque" loading="lazy" style="width:100%;border:0;display:block;min-height:1200px;border-radius:10px;background:#F7F3ED"></iframe></section>';
     if(!window.__kitL){window.__kitL=1;addEventListener('message',function(e){if(e.data&&e.data.kitH){var f=document.getElementById('kitF');if(f)f.style.height=e.data.kitH+'px';}});}
-    html='<section id="vendredifou"><div class="sh"><h2>Vendredi fou <span class="o">en direct</span></h2><span class="k">Ventes Shopify 2026 vs 2025 · <a href="vendredi-fou/" target="_blank" rel="noopener">ouvrir en plein écran ↗</a></span></div><iframe id="vfF" src="vendredi-fou/?embed=1" title="Vendredi fou en direct" loading="lazy" style="width:100%;border:0;display:block;min-height:1400px;border-radius:10px;background:#F7F3ED"></iframe></section>'+html;
+    html+='<section id="vendredifou"><div class="sh"><h2>Vendredi fou <span class="o">2026</span></h2><span class="k">Bilan de la campagne (27 au 30 nov.) · Ventes Shopify 2026 vs 2025 · <a href="vendredi-fou/" target="_blank" rel="noopener">ouvrir en plein écran ↗</a></span></div><iframe id="vfF" src="vendredi-fou/?embed=1" title="Vendredi fou 2026" loading="lazy" style="width:100%;border:0;display:block;min-height:1400px;border-radius:10px;background:#F7F3ED"></iframe></section>';
     if(!window.__vfL){window.__vfL=1;addEventListener('message',function(e){if(e.data&&e.data.vfH){var f=document.getElementById('vfF');if(f)f.style.height=e.data.vfH+'px';}});}
-    var som='<nav class="sommaire">'+[["vendredifou","Vendredi fou"],["semaines","Ventes par semaine"],["aujourdhui","Aujourd’hui"],["ventes","Ventes"],["pubs","Pubs"],["reseaux","Réseaux sociaux"],["infolettres","Infolettres"],["formations","Formations"],["parcours","Parcours client"],["strategie","Stratégie"],["calendrier","Calendrier"],["actions","Actions marketing"],["plans","Plans de campagne"],["strategiers","Stratégie RS"],["plan2027","Plan 2027"],["marque","Kit de marque"]]
+    var som='<nav class="sommaire">'+[["aujourdhui","Les chiffres"],["semaines","Ventes par semaine"],["ventes","Ventes"],["pubs","Pubs"],["reseaux","Réseaux sociaux"],["infolettres","Infolettres"],["formations","Formations"],["parcours","Parcours client"],["strategie","Stratégie"],["calendrier","Calendrier"],["actions","Actions marketing"],["plans","Plans de campagne"],["strategiers","Stratégie RS"],["plan2027","Plan 2027"],["marque","Kit de marque"],["vendredifou","Vendredi fou 2026"]]
       .filter(function(a){return html.indexOf('id="'+a[0]+'"')>=0;}).map(function(a){return '<a href="#'+a[0]+'">'+a[1]+'</a>';}).join('')+'<a href="procedures/" style="background:#E8990F;color:#111">Procédures marketing (SOP) →</a><a href="bilan/" style="background:#111;color:#F7F3ED">Bilan Expos 2026 →</a></nav>';
     document.getElementById("app").innerHTML=som+html;
     if(!document.querySelector('.nvf')){
@@ -793,12 +809,12 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       var tg=function(){fm.classList.toggle('on',window.scrollY>400);var cur='';secs.forEach(function(s){var el=document.getElementById(s[0]);if(el&&el.getBoundingClientRect().top<160)cur=s[0];});
         fm.querySelectorAll('.nvf-p a[data-id]').forEach(function(a){a.classList.toggle('act',a.dataset.id===cur);});var n=secs.filter(function(s){return s[0]===cur;})[0];fc.textContent=n?n[1]:'';};
       window.addEventListener('scroll',tg,{passive:true});tg();}
-    (function(){var app=document.getElementById("app");["semaines","aujourdhui","ventes","pubs","reseaux","infolettres","formations","parcours","strategie","calendrier","actions","plans","strategiers","plan2027","marque"].forEach(function(id){var el=document.getElementById(id);if(el)app.appendChild(el);});})();
+    (function(){var app=document.getElementById("app");["aujourdhui","semaines","ventes","pubs","reseaux","infolettres","formations","parcours","strategie","calendrier","actions","plans","strategiers","plan2027","marque","vendredifou"].forEach(function(id){var el=document.getElementById(id);if(el)app.appendChild(el);});})();
     (function(){
       if(window.__blog){var st=document.getElementById('strategie');if(st)st.insertAdjacentHTML('beforeend','<div class="sh2"><h3>Idées de contenu</h3></div>'+window.__blog);}
       var AIDE={
         semaines:'Le total des ventes de la boutique chaque semaine. Si la ligne orange (2026) est au-dessus de la grise (2025), on vend plus que l’an dernier. Le 2e graphique montre d’où viennent les ventes : cliquez sur une semaine pour le détail.',
-        aujourdhui:'Les 4 chiffres à regarder en premier ce matin : ce qu’on a vendu ce mois-ci, ce que coûtent les pubs, le prochain envoi et les places encore libres.',
+        aujourdhui:'Les chiffres à regarder en premier : les ventes de la boutique en direct (cette semaine, ce mois-ci, depuis le 1er janvier) comparées à 2025, puis les formations et les infolettres.',
         ventes:'Les revenus des formations données, comparés au budget prévu. Choisissez la période avec les boutons (cette semaine, ce mois, l’année…).',
         pubs:'Combien on a dépensé en publicité et ce que ça a rapporté en vraies ventes. Vert = ça rapporte, rouge = à surveiller. Les détails sont cachés : cliquez sur « Voir… » pour les ouvrir.',
         reseaux:'Le nombre d’abonnés sur chaque réseau et les dernières publications. Cliquez sur une image pour voir la vraie publication.',
@@ -812,12 +828,40 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       function srcA(x,cls){return x.url?'<a'+(cls?' class="'+cls+'"':'')+' href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.nom)+'</a>':esc(x.nom);}
       function srcTip(id){var L=SRC[id];if(!L||!L.length)return '';return '<span class="tsrc"><b>D’où ça vient :</b><br>'+L.map(function(x){return srcA(x)+(x.ou?' · '+esc(x.ou):'');}).join('<br>')+'</span>';}
       Object.keys(AIDE).concat(Object.keys(SRC)).filter(function(v,i,a){return a.indexOf(v)===i;}).forEach(function(id){var h=document.querySelector('#'+id+' > .sh h2');if(h&&!h.querySelector('.tip'))h.insertAdjacentHTML('beforeend',' '+tip((AIDE[id]||'')+srcTip(id)));
-        var k=document.querySelector('#'+id+' > .sh .k'),L=SRC[id];if(k&&L&&L.length&&!k.querySelector('.srcl')){var pre=k.innerHTML.trim().split(' · ').filter(function(seg){var t=seg.replace(/<[^>]+>/g,'').trim();return !L.some(function(x){return x.nom.indexOf(t)===0;});}).join(' · ');k.innerHTML='Source : '+L.slice(0,2).map(function(x){return srcA(x,'srcl');}).join(' · ')+(pre?' · '+pre:'');}});
+        var k=document.querySelector('#'+id+' > .sh .k'),L=SRC[id];if(id!=='aujourdhui'&&k&&L&&L.length&&!k.querySelector('.srcl')){var pre=k.innerHTML.trim().split(' · ').filter(function(seg){var t=seg.replace(/<[^>]+>/g,'').trim();return !L.some(function(x){return x.nom.indexOf(t)===0;});}).join(' · ');k.innerHTML='Source : '+L.slice(0,2).map(function(x){return srcA(x,'srcl');}).join(' · ')+(pre?' · '+pre:'');}});
       var TT={'Revenus de':'L’argent des formations données ce mois-ci, comparé à ce qui était prévu au budget pour le mois.','Dépense pubs':'Ce que les pubs coûtent chaque jour en ce moment, toutes plateformes ensemble.','Prochaine infolettre':'Le prochain envoi prévu dans Dialog Insight.','Places à combler':'Toutes les places encore libres dans les formations à venir. « Non confirmées » = pas assez d’inscrits pour être sûres d’avoir lieu.'};
       var TS={'Revenus de':[0],'Dépense pubs':[1],'Prochaine infolettre':[2],'Places à combler':[3]},AJ=SRC.aujourdhui||[];
       document.querySelectorAll('#aujourdhui .tile > .k').forEach(function(k){Object.keys(TT).forEach(function(t){if(k.textContent.indexOf(t)===0&&!k.querySelector('.tip')){var xs=TS[t].map(function(i){return AJ[i];}).filter(Boolean);k.insertAdjacentHTML('beforeend',' '+tip(TT[t]+(xs.length?'<span class="tsrc"><b>D’où ça vient :</b><br>'+xs.map(function(x){return srcA(x)+(x.ou?' · '+esc(x.ou):'');}).join('<br>')+'</span>':'')));}});});
     })();
     window.__SH=D.shopify||null;
+    /* Ventes quotidiennes : fichier historique + relevé Shopify en direct (les jours récents remplacent l'historique) */
+    window.__ventesJ=window.__ventesJ||fetch('data/ventes-jours.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():[];}).catch(function(){return [];}).then(function(J){
+      var by={};(J||[]).forEach(function(r){by[r[0]]=[r[0],r[1],r[2]];});
+      ((window.__SH||{}).jours||[]).forEach(function(x){by[x.date]=[x.date,x.ht,x.commandes];});
+      return Object.keys(by).sort().map(function(k){return by[k];});});
+    window.__ventesJ.then(function(J){var box=document.getElementById('nw-v');if(!box||!J.length)return;
+      var by={};J.forEach(function(r){by[r[0]]={v:r[1],n:r[2]};});
+      var DAY=864e5,P=function(x){return Date.parse(x+'T12:00:00Z');},iso=function(t){return new Date(t).toISOString().slice(0,10);};
+      var last=J[J.length-1][0];
+      var sumR=function(a,b){var v=0,n=0;for(var t=P(a);t<=P(b);t+=DAY){var x=by[iso(t)]||{v:0,n:0};v+=x.v;n+=x.n;}return {v:v,n:n};};
+      var y25=function(x){return '2025'+x.slice(4);}, j364=function(x){return iso(P(x)-364*DAY);};
+      var wd=(new Date(P(last)).getUTCDay()+6)%7, lun=iso(P(last)-wd*DAY), mois=last.slice(0,8)+'01';
+      var JL=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+      function tile(lab,per,A,B,cmpTxt){var dv=A.v-B.v,pc=B.v?Math.round(100*dv/B.v):0,up=dv>=0;
+        return '<div class="card tile nw-t"><span class="k">'+lab+'</span><div class="v num">'+money(Math.round(A.v))+'</div>'+
+          '<div class="s">'+int(A.n)+' commande'+(A.n>1?'s':'')+' · '+per+'</div>'+
+          '<div class="nw-d '+(up?'up':'dn')+'"><b>'+(up?'▲ +':'▼ −')+money(Math.abs(Math.round(dv)))+'</b> '+(B.v?'('+(up?'+':'−')+Math.abs(pc)+' %) ':'')+'vs 2025</div>'+
+          '<div class="s">2025 : '+money(Math.round(B.v))+' · '+cmpTxt+'</div></div>';}
+      var sem=sumR(lun,last), semB=sumR(j364(lun),j364(last));
+      var mo=sumR(mois,last), moB=sumR(y25(mois),y25(last));
+      var an=sumR('2026-01-01',last), anB=sumR('2025-01-01',y25(last));
+      var d7=sumR(iso(P(last)-6*DAY),last), d7B=sumR(j364(iso(P(last)-6*DAY)),j364(last));
+      box.innerHTML=tile('Depuis le 1er janvier','au '+fd(last),an,anB,'même date l’an passé')+
+        tile('Ce mois-ci','du 1er au '+fd(last),mo,moB,'mêmes dates en 2025')+
+        tile('Cette semaine','lundi au '+JL[new Date(P(last)).getUTCDay()],sem,semB,'mêmes jours de la semaine en 2025')+
+        tile('7 derniers jours','du '+fd(iso(P(last)-6*DAY))+' au '+fd(last),d7,d7B,'mêmes jours de la semaine en 2025');
+      if(last.slice(0,7)==='2026-12'&&last<='2026-12-31')box.insertAdjacentHTML('afterend','<p class="gnote nw-n">Ce mois-ci : le Cyber lundi tombait le 1er déc. en 2025 (52 028 $), mais le 30 nov. en 2026. Le début de décembre 2025 est donc gonflé. Pour une comparaison juste, regardez « Cette semaine » et « 7 derniers jours », qui comparent les mêmes jours de la semaine (Cyber lundi avec Cyber lundi).</p>');
+    });
     if(D.ventesSemainesCanaux&&document.getElementById('wc-o'))(function(W){
       var G=[["Infolettres","#5B618A"],["Google Ads (Hamak)","#E8990F"],["Pubs Meta (nous)","#3F7FA0"],["Réseaux sociaux","#EF798A"],["Recherche Google, Bing…","#86A397"],["Direct","#8f8a80"],["Autres sites, non attribué","#cfc6b6"]];
       function grp(c){var k=c.toLowerCase();if(k==='newsletter'||/email|courriel/.test(k))return 0;if(k==='google ads')return 1;if(k==='meta ads')return 2;if(/facebook|instagram|linkedin|tiktok|youtube|social/.test(k))return 3;if(/^(google|bing|brave|ecosia|duckduckgo|yahoo|qwant)$/.test(k))return 4;if(k==='direct')return 5;return 6;}
@@ -886,7 +930,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 /* À pareille date : 2026 vs 2025, par jour, semaine ou mois. Données : data/ventes-jours.json ([date, ventes nettes, commandes]) */
 (function(){
   var box=document.getElementById('pd'); if(!box) return;
-  fetch('data/ventes-jours.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(J){
+  (window.__ventesJ||fetch('data/ventes-jours.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;})).then(function(J){
     if(!J||!J.length){box.innerHTML='<p class="gnote">Données quotidiennes indisponibles.</p>';return;}
     var by={}; J.forEach(function(r){by[r[0]]={v:r[1],n:r[2]};});
     var last=J[J.length-1][0], DAY=864e5;
