@@ -308,7 +308,7 @@
     "date": "2026-11-27",
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "envoyes": 19630,
-    "ouverture": 28.3,
+    "ouverture": 28.4,
     "clic": 1.8,
     "desabonnements": 28
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T15:18-05:00",
+  "releve": "2026-12-05T15:33-05:00",
   "alertes": [],
   "tous": [
    {
@@ -443,7 +443,7 @@
     "nom": "Vendredi fou – 27 nov. 2026 · −50 % sur toutes nos formations",
     "categorie": "Formations",
     "envoyes": 19630,
-    "ouverture": 28.3,
+    "ouverture": 28.4,
     "clic": 1.8,
     "desabonnements": 28,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2717/ABk8BG/vf26-corps-infolettre.png",
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 15 h 18",
+  "releve": "5 déc. 2026, 15 h 33",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3805,7 +3805,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T15:18-05:00",
+  "releve": "2026-12-05T15:33-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4413,10 +4413,2033 @@
     "titre": "2026-10-30***Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
     "inscriptions": 1
    }
-  ]
+  ],
+  "catalogue": [
+   {
+    "id": "15029453783410",
+    "date": "2026-06-09",
+    "titre": "Bâtiments, énergie et climat : comment prioriser les interventions?",
+    "actif": true,
+    "handle": "2026-06-09-batiments-energie-et-climat-comment-prioriser-les-interventions",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/architecture-1229990_1920.jpg?v=1778509491",
+    "restant": null,
+    "prix": 0.0,
+    "jours": {}
+   },
+   {
+    "id": "15041740538226",
+    "date": "2026-10-16",
+    "titre": "Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-07": [
+      2,
+      830.0
+     ]
+    }
+   },
+   {
+    "id": "15023230321010",
+    "date": "2026-10-20",
+    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-09": [
+      1,
+      675.0
+     ],
+     "2026-10-14": [
+      1,
+      725.0
+     ],
+     "2026-10-15": [
+      1,
+      725.0
+     ],
+     "2026-10-16": [
+      1,
+      725.0
+     ],
+     "2026-10-19": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041746534770",
+    "date": "2026-10-28",
+    "titre": "Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-07": [
+      1,
+      725.0
+     ],
+     "2026-10-20": [
+      1,
+      725.0
+     ],
+     "2026-10-22": [
+      1,
+      725.0
+     ],
+     "2026-10-26": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041739882866",
+    "date": "2026-10-29",
+    "titre": "Coordination 3D de la conception et de la construction dans un projet BIM",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-19": [
+      1,
+      415.0
+     ],
+     "2026-10-23": [
+      5,
+      1975.0
+     ],
+     "2026-10-26": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "15041740374386",
+    "date": "2026-10-29",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15023230484850",
+    "date": "2026-10-30",
+    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-08": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15023231205746",
+    "date": "2026-11-03",
+    "titre": "Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-14": [
+      3,
+      2125.0
+     ],
+     "2026-10-15": [
+      1,
+      725.0
+     ],
+     "2026-10-20": [
+      1,
+      725.0
+     ],
+     "2026-10-21": [
+      1,
+      725.0
+     ],
+     "2026-10-26": [
+      1,
+      725.0
+     ],
+     "2026-10-27": [
+      1,
+      675.0
+     ],
+     "2026-10-28": [
+      1,
+      725.0
+     ],
+     "2026-10-29": [
+      1,
+      725.0
+     ],
+     "2026-10-30": [
+      1,
+      725.0
+     ],
+     "2026-11-01": [
+      1,
+      725.0
+     ],
+     "2026-11-02": [
+      3,
+      2075.0
+     ]
+    }
+   },
+   {
+    "id": "15041733525874",
+    "date": "2026-11-04",
+    "titre": "Le programme fonctionnel et technique : fondement essentiel du projet",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-13": [
+      1,
+      725.0
+     ],
+     "2026-10-23": [
+      1,
+      725.0
+     ],
+     "2026-11-03": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15023231369586",
+    "date": "2026-11-05",
+    "titre": "Inspection générale d’un immeuble",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-23": [
+      1,
+      725.0
+     ],
+     "2026-10-27": [
+      1,
+      675.0
+     ],
+     "2026-10-28": [
+      1,
+      725.0
+     ],
+     "2026-10-30": [
+      1,
+      725.0
+     ],
+     "2026-11-02": [
+      2,
+      1450.0
+     ],
+     "2026-11-03": [
+      3,
+      2175.0
+     ],
+     "2026-11-04": [
+      2,
+      1450.0
+     ],
+     "2026-11-05": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041740145010",
+    "date": "2026-11-06",
+    "titre": "Moyens d’évacuation, CCQ 2020",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-27": [
+      2,
+      830.0
+     ],
+     "2026-10-28": [
+      2,
+      830.0
+     ],
+     "2026-10-29": [
+      3,
+      1245.0
+     ],
+     "2026-11-05": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15041742209394",
+    "date": "2026-11-09",
+    "titre": "Art de négocier - Niveau 1",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-14": [
+      1,
+      675.0
+     ],
+     "2026-10-20": [
+      1,
+      725.0
+     ],
+     "2026-11-02": [
+      1,
+      725.0
+     ],
+     "2026-11-04": [
+      1,
+      725.0
+     ],
+     "2026-11-08": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041741554034",
+    "date": "2026-11-10",
+    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-13": [
+      1,
+      1325.0
+     ],
+     "2026-10-14": [
+      1,
+      1325.0
+     ],
+     "2026-10-20": [
+      1,
+      1325.0
+     ],
+     "2026-11-09": [
+      1,
+      1325.0
+     ]
+    }
+   },
+   {
+    "id": "15023231500658",
+    "date": "2026-11-18",
+    "titre": "Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-08": [
+      1,
+      725.0
+     ],
+     "2026-11-11": [
+      3,
+      2175.0
+     ],
+     "2026-11-12": [
+      3,
+      2075.0
+     ],
+     "2026-11-16": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041741783410",
+    "date": "2026-11-19",
+    "titre": "Gestion de la maintenance",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-13": [
+      1,
+      725.0
+     ],
+     "2026-11-09": [
+      1,
+      725.0
+     ],
+     "2026-11-12": [
+      1,
+      725.0
+     ],
+     "2026-11-13": [
+      2,
+      1450.0
+     ]
+    }
+   },
+   {
+    "id": "15023236022642",
+    "date": "2026-11-20",
+    "titre": "Dommages structuraux",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-13": [
+      1,
+      415.0
+     ],
+     "2026-10-23": [
+      1,
+      365.0
+     ],
+     "2026-10-27": [
+      1,
+      365.0
+     ],
+     "2026-11-03": [
+      2,
+      830.0
+     ],
+     "2026-11-11": [
+      1,
+      415.0
+     ],
+     "2026-11-16": [
+      1,
+      415.0
+     ],
+     "2026-11-17": [
+      2,
+      830.0
+     ],
+     "2026-11-18": [
+      1,
+      415.0
+     ],
+     "2026-11-19": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15023239790962",
+    "date": "2026-11-24",
+    "titre": "Moisissures : contamination, investigation et réhabilitation",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-09": [
+      1,
+      675.0
+     ],
+     "2026-10-23": [
+      1,
+      675.0
+     ],
+     "2026-11-06": [
+      1,
+      725.0
+     ],
+     "2026-11-17": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041748042098",
+    "date": "2026-11-25",
+    "titre": "Courriels efficaces : Stratégies de gestion et outils numériques",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-13": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041747878258",
+    "date": "2026-11-26",
+    "titre": "Acoustique et insonorisation",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-23": [
+      1,
+      675.0
+     ],
+     "2026-11-03": [
+      1,
+      725.0
+     ],
+     "2026-11-12": [
+      2,
+      1350.0
+     ],
+     "2026-11-23": [
+      2,
+      1450.0
+     ],
+     "2026-11-24": [
+      4,
+      2900.0
+     ]
+    }
+   },
+   {
+    "id": "15023244837234",
+    "date": "2026-11-27",
+    "titre": "Devis sur plan",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-08": [
+      1,
+      415.0
+     ],
+     "2026-10-09": [
+      3,
+      1095.0
+     ],
+     "2026-10-16": [
+      1,
+      415.0
+     ],
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-11-04": [
+      2,
+      830.0
+     ],
+     "2026-11-10": [
+      1,
+      415.0
+     ],
+     "2026-11-13": [
+      1,
+      415.0
+     ],
+     "2026-11-18": [
+      1,
+      415.0
+     ],
+     "2026-11-22": [
+      1,
+      415.0
+     ],
+     "2026-11-24": [
+      1,
+      415.0
+     ],
+     "2026-11-25": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15041740472690",
+    "date": "2026-12-01",
+    "titre": "Toitures : entretien et maintenance",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-11-05": [
+      1,
+      725.0
+     ],
+     "2026-11-11": [
+      1,
+      725.0
+     ],
+     "2026-11-30": [
+      3,
+      1087.5
+     ]
+    }
+   },
+   {
+    "id": "15023229272434",
+    "date": "2026-12-03",
+    "titre": "Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
+    "actif": true,
+    "handle": "2026-12-03-chantier-administration-du-marche-et-surveillance-des-travaux",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 0,
+    "prix": 725.0,
+    "jours": {
+     "2026-10-08": [
+      1,
+      725.0
+     ],
+     "2026-10-23": [
+      1,
+      675.0
+     ],
+     "2026-11-17": [
+      1,
+      725.0
+     ],
+     "2026-11-18": [
+      1,
+      725.0
+     ],
+     "2026-11-23": [
+      1,
+      725.0
+     ],
+     "2026-11-25": [
+      1,
+      725.0
+     ],
+     "2026-11-27": [
+      3,
+      1087.5
+     ],
+     "2026-11-30": [
+      1,
+      362.5
+     ]
+    }
+   },
+   {
+    "id": "15023246836082",
+    "date": "2026-12-03",
+    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-11-02": [
+      2,
+      1350.0
+     ],
+     "2026-11-24": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-28": [
+      1,
+      362.5
+     ]
+    }
+   },
+   {
+    "id": "15041749352818",
+    "date": "2026-12-09",
+    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "actif": true,
+    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 7,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-06": [
+      1,
+      725.0
+     ],
+     "2026-11-25": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1450.0
+     ],
+     "2026-11-29": [
+      2,
+      725.0
+     ],
+     "2026-11-30": [
+      2,
+      725.0
+     ],
+     "2026-12-04": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15023247753586",
+    "date": "2026-12-09",
+    "titre": "Systèmes de murs-rideaux : conception, conformité et performance (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2026-12-09-systemes-de-murs-rideaux-conception-conformite-et-performance",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 4,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-09": [
+      1,
+      725.0
+     ],
+     "2026-11-23": [
+      1,
+      725.0
+     ],
+     "2026-11-27": [
+      3,
+      1087.5
+     ],
+     "2026-11-30": [
+      3,
+      1087.5
+     ],
+     "2026-12-01": [
+      1,
+      725.0
+     ],
+     "2026-12-04": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
+    "id": "15041741357426",
+    "date": "2026-12-10",
+    "titre": "Bâtiment durable, cycle de vie et choix de matériaux",
+    "actif": true,
+    "handle": "2026-12-10-batiment-durable-cycle-de-vie-et-choix-de-materiaux",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructionsetoperationsdurables-EXPNEW_366a076a-32bd-428e-a0f5-a7270b67d5b1.svg?v=1775588156",
+    "restant": 4,
+    "prix": 725.0,
+    "jours": {
+     "2026-10-27": [
+      2,
+      725.0
+     ],
+     "2026-11-27": [
+      4,
+      1450.0
+     ],
+     "2026-11-29": [
+      1,
+      362.5
+     ],
+     "2026-11-30": [
+      5,
+      1812.5
+     ]
+    }
+   },
+   {
+    "id": "15041732444530",
+    "date": "2026-12-17",
+    "titre": "Mécanique des sols",
+    "actif": true,
+    "handle": "2026-12-17-mecanique-des-sols",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
+    "restant": 1,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-02": [
+      3,
+      2025.0
+     ],
+     "2026-11-10": [
+      1,
+      725.0
+     ],
+     "2026-11-17": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-27": [
+      8,
+      2900.0
+     ]
+    }
+   },
+   {
+    "id": "15041741226354",
+    "date": "2026-12-17",
+    "titre": "Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
+    "actif": true,
+    "handle": "2026-12-17-toitures-gestion-des-eaux-pluviales-toits-verts-toits-bleus",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_EXP_NEW.svg?v=1775588655",
+    "restant": 12,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-11": [
+      1,
+      415.0
+     ],
+     "2026-11-24": [
+      2,
+      830.0
+     ],
+     "2026-11-30": [
+      4,
+      830.0
+     ],
+     "2026-12-02": [
+      1,
+      415.0
+     ],
+     "2026-12-03": [
+      1,
+      415.0
+     ],
+     "2026-12-05": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15239378076018",
+    "date": "2027-01-14",
+    "titre": "Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "actif": true,
+    "handle": "2027-01-14-enveloppe-du-batiment-notions-fondamentales-et-criteres-de-performance",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 0,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      12,
+      4440.0
+     ],
+     "2026-11-29": [
+      2,
+      740.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
+     ]
+    }
+   },
+   {
+    "id": "15278734082418",
+    "date": "2027-01-15",
+    "titre": "Moyens d’évacuation, CCQ 2020",
+    "actif": true,
+    "handle": "2027-01-15-moyens-d-evacuation-ccq-2020",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 10,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      5,
+      1037.5
+     ],
+     "2026-11-29": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      5,
+      1037.5
+     ],
+     "2026-12-05": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15236126802290",
+    "date": "2027-01-19",
+    "titre": "Management humain dans la gestion de projet",
+    "actif": true,
+    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-25": [
+      1,
+      690.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
+     ]
+    }
+   },
+   {
+    "id": "15231037079922",
+    "date": "2027-01-19",
+    "titre": "Maintenance des bâtiments - exigences réglementaires",
+    "actif": true,
+    "handle": "2027-01-19-maintenance-des-batiments-exigences-reglementaires-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 9,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-24": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      5,
+      1850.0
+     ],
+     "2026-11-28": [
+      2,
+      740.0
+     ],
+     "2026-11-29": [
+      2,
+      740.0
+     ],
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15236226220402",
+    "date": "2027-01-20",
+    "titre": "Partie 9: les incontournables",
+    "actif": true,
+    "handle": "2027-01-20-partie-9-les-incontournables",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 1,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-19": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      10,
+      3700.0
+     ],
+     "2026-11-30": [
+      10,
+      3700.0
+     ]
+    }
+   },
+   {
+    "id": "15230647501170",
+    "date": "2027-01-21",
+    "titre": "Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
+    "actif": true,
+    "handle": "2027-01-21-introduction-a-l-inspection-de-grands-batiments-5-etages-et-plus-ou-de-grande-surface-niveau-1-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-29": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      2,
+      740.0
+     ]
+    }
+   },
+   {
+    "id": "15231027741042",
+    "date": "2027-01-22",
+    "titre": "Infiltrations d'eau par une couverture - diagnostic, conséquences et interventions",
+    "actif": true,
+    "handle": "2027-01-22-infiltrations-deau-par-une-couverture-diagnostic-consequences-et-interventions-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 15,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      2,
+      415.0
+     ],
+     "2026-11-28": [
+      2,
+      415.0
+     ],
+     "2026-11-29": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      2,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15239379452274",
+    "date": "2027-01-27",
+    "titre": "Quincaillerie architecturale et construction des portes et des cadres – section 08",
+    "actif": true,
+    "handle": "2027-01-27-quincaillerie-architecturale-et-construction-des-portes-et-des-cadres-section-08",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 14,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      7,
+      2590.0
+     ]
+    }
+   },
+   {
+    "id": "15312809394546",
+    "date": "2027-01-29",
+    "titre": "Signalétique : intégration à l'architecture et mise en valeur du lieu",
+    "actif": true,
+    "handle": "2027-01-29-signaletique-integration-a-larchitecture-et-mise-en-valeur-du-lieu",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 19,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      2,
+      415.0
+     ]
+    }
+   },
+   {
+    "id": "15236205543794",
+    "date": "2027-02-02",
+    "titre": "Introduction à la structure de bâtiments",
+    "actif": true,
+    "handle": "2027-02-02-introduction-a-la-structure-de-batiments",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 11,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      8,
+      2960.0
+     ],
+     "2026-11-29": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      2,
+      740.0
+     ]
+    }
+   },
+   {
+    "id": "15268713169266",
+    "date": "2027-02-03",
+    "titre": "Mise aux normes des bâtiments existants",
+    "actif": true,
+    "handle": "2027-02-03-mise-aux-normes-des-batiments-existants",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 0,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-21": [
+      1,
+      740.0
+     ],
+     "2026-11-27": [
+      24,
+      8880.0
+     ]
+    }
+   },
+   {
+    "id": "15336824209778",
+    "date": "2027-02-04",
+    "titre": "Devis sur plan",
+    "actif": true,
+    "handle": "2027-02-04-devis-sur-plan",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 9,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      4,
+      830.0
+     ],
+     "2026-11-29": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      8,
+      1660.0
+     ]
+    }
+   },
+   {
+    "id": "15278731821426",
+    "date": "2027-02-05",
+    "titre": "Mezzanines et aires communicantes, en toute conformité",
+    "actif": true,
+    "handle": "2027-02-05-mezzanines-et-aires-communicantes-en-toute-conformite",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 12,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      5,
+      1037.5
+     ],
+     "2026-11-30": [
+      5,
+      1037.5
+     ]
+    }
+   },
+   {
+    "id": "15236338778482",
+    "date": "2027-02-09",
+    "titre": "Art de négocier - Niveau 2",
+    "actif": true,
+    "handle": "2027-02-09-art-de-negocier-niveau-2",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_-_EXP.svg?v=1775588656",
+    "restant": 20,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   },
+   {
+    "id": "15236231364978",
+    "date": "2027-02-10",
+    "titre": "Partie 3 du Code de construction – chapitre 1, Bâtiment (CNB-2020 QC) (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-02-10-partie-3-du-code-de-construction-chapitre-1-batiment-cnb-2020-qc-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 3,
+    "prix": 1325.0,
+    "jours": {
+     "2026-11-27": [
+      3,
+      1987.5
+     ],
+     "2026-11-29": [
+      1,
+      662.5
+     ],
+     "2026-11-30": [
+      15,
+      9937.5
+     ]
+    }
+   },
+   {
+    "id": "15231032983922",
+    "date": "2027-02-12",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": true,
+    "handle": "2027-02-12-toitures-materiaux-et-systemes-copy",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_FD_9ecc78ca-b280-4fda-81f7-d9ca5b381cf8.svg?v=1775588655",
+    "restant": 14,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      207.5
+     ],
+     "2026-11-28": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      6,
+      1245.0
+     ]
+    }
+   },
+   {
+    "id": "15236805034354",
+    "date": "2027-02-16",
+    "titre": "Bâtir des stratégies de communication selon votre profil",
+    "actif": true,
+    "handle": "2027-02-16-batir-des-strategies-de-communication-selon-votre-profil",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 18,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      4,
+      1480.0
+     ]
+    }
+   },
+   {
+    "id": "15285165130098",
+    "date": "2027-02-17",
+    "titre": "Devis – principes fondamentaux (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-02-17-devis-principes-fondamentaux-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 18,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15239211712882",
+    "date": "2027-02-18",
+    "titre": "Estimation et planification budgétaire",
+    "actif": true,
+    "handle": "2027-02-18-estimation-et-planification-budgetaire",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_-_EXC.svg?v=1775588247",
+    "restant": 0,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-17": [
+      1,
+      740.0
+     ],
+     "2026-11-21": [
+      1,
+      740.0
+     ],
+     "2026-11-27": [
+      3,
+      1110.0
+     ],
+     "2026-11-30": [
+      17,
+      6290.0
+     ]
+    }
+   },
+   {
+    "id": "15350139191666",
+    "date": "2027-02-19",
+    "titre": "Appel d’offres et soumissions : processus efficient et efficace",
+    "actif": true,
+    "handle": "2027-02-19-appel-d-offres-et-soumissions-processus-efficient-et-efficace",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Questions_juridiques_-_FD.svg?v=1775588656",
+    "restant": 17,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      4,
+      830.0
+     ]
+    }
+   },
+   {
+    "id": "15239378927986",
+    "date": "2027-02-23",
+    "titre": "Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "actif": true,
+    "handle": "2027-02-23-quincaillerie-electrifiee-pour-l-implantation-d-un-controle-d-acces",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructionsetoperationsdurables-EXPNEW.svg?v=1775587961",
+    "restant": 14,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      4,
+      1480.0
+     ],
+     "2026-11-30": [
+      4,
+      1480.0
+     ]
+    }
+   },
+   {
+    "id": "15230651859314",
+    "date": "2027-02-24",
+    "titre": "Rapport d’expertise et témoignage au tribunal",
+    "actif": true,
+    "handle": "2027-02-24-rapport-d-expertise-et-temoignage-au-tribunal",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Questions_juridiques_-_EXC.svg?v=1775588660",
+    "restant": 20,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      2,
+      740.0
+     ],
+     "2026-11-29": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      1,
+      370.0
+     ],
+     "2026-12-02": [
+      1,
+      740.0
+     ]
+    }
+   },
+   {
+    "id": "15239334101362",
+    "date": "2027-03-09",
+    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "actif": true,
+    "handle": "2027-03-09-humidite-dans-l-enveloppe-du-batiment-causes-consequences-et-prevention",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 5,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      4,
+      1480.0
+     ],
+     "2026-11-30": [
+      13,
+      4810.0
+     ]
+    }
+   },
+   {
+    "id": "15231034360178",
+    "date": "2027-03-10",
+    "titre": "Conception de couvertures performantes et durables",
+    "actif": true,
+    "handle": "2027-03-10-conception-de-couvertures-performantes-et-durables",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_EX.svg?v=1775588655",
+    "restant": 17,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      5,
+      1850.0
+     ]
+    }
+   },
+   {
+    "id": "15236218913138",
+    "date": "2027-03-11",
+    "titre": "Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-03-11-systemes-de-murs-massifs-et-parement-de-maconnerie-formation-sur-2-jours-copie",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 11,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-28": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      5,
+      1850.0
+     ]
+    }
+   },
+   {
+    "id": "15380706492786",
+    "date": "2027-03-12",
+    "titre": "La technologie drone dans le domaine de la construction",
+    "actif": true,
+    "handle": "2027-03-12-la-technologie-drone-dans-le-domaine-de-la-construction",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Virage_numerique_-_Excellence.svg?v=1776087356",
+    "restant": 22,
+    "prix": 415.0,
+    "jours": {}
+   },
+   {
+    "id": "15239296418162",
+    "date": "2027-03-16",
+    "titre": "Droit de la construction (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-03-16-droit-de-la-construction-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Questions_juridiques_-_FD.svg?v=1775588656",
+    "restant": 16,
+    "prix": 1325.0,
+    "jours": {
+     "2026-11-26": [
+      1,
+      1325.0
+     ],
+     "2026-11-27": [
+      3,
+      1987.5
+     ],
+     "2026-11-30": [
+      2,
+      1325.0
+     ]
+    }
+   },
+   {
+    "id": "15230856757618",
+    "date": "2027-03-16",
+    "titre": "Inspection générale d’un immeuble",
+    "actif": true,
+    "handle": "2027-03-16-inspection-generale-d-un-immeuble",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 4,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-19": [
+      1,
+      0.0
+     ],
+     "2026-11-20": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1480.0
+     ],
+     "2026-11-29": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      13,
+      4810.0
+     ],
+     "2026-12-01": [
+      1,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "15239230620018",
+    "date": "2027-03-17",
+    "titre": "Toitures végétalisées : de la conception à la construction (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-03-17-toitures-vegetalisees-de-la-conception-a-la-construction",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_FD.svg?v=1775588492",
+    "restant": 9,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      5,
+      1850.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
+     ]
+    }
+   },
+   {
+    "id": "15231050908018",
+    "date": "2027-03-18",
+    "titre": "Gestion de la maintenance",
+    "actif": true,
+    "handle": "2027-03-18-gestion-de-la-maintenance",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 14,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      2,
+      740.0
+     ],
+     "2026-11-28": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   },
+   {
+    "id": "15380705771890",
+    "date": "2027-03-19",
+    "titre": "Coordination 3D de la conception et de la construction dans un projet BIM",
+    "actif": true,
+    "handle": "2027-03-19-coordination-3d-de-la-conception-et-de-la-construction-dans-un-projet-bim-copie",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Virage_numerique_-_Excellence.svg?v=1776087356",
+    "restant": 22,
+    "prix": 415.0,
+    "jours": {}
+   },
+   {
+    "id": "15285153726834",
+    "date": "2027-03-23",
+    "titre": "Mécanique des sols",
+    "actif": true,
+    "handle": "2027-03-23-mecanique-des-sols",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
+    "restant": 16,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      4,
+      1480.0
+     ],
+     "2026-12-01": [
+      2,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "15236214030706",
+    "date": "2027-03-24",
+    "titre": "Dommages structuraux",
+    "actif": true,
+    "handle": "2027-03-24-dommages-structuraux",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 17,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      4,
+      830.0
+     ],
+     "2026-11-30": [
+      1,
+      207.5
+     ]
+    }
+   },
+   {
+    "id": "15239381811570",
+    "date": "2027-03-31",
+    "titre": "Analyse, conception et mise en œuvre de réparations de béton (niveau 2)",
+    "actif": true,
+    "handle": "2027-03-31-analyse-conception-et-mise-en-oeuvre-de-reparations-de-beton-niveau-2",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Thematique_Operationettechniquedubatiment700x494_fcfbe521-a997-4368-9d91-799500d7fef3.png?v=1715204562",
+    "restant": 17,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      4,
+      1480.0
+     ]
+    }
+   },
+   {
+    "id": "15239291830642",
+    "date": "2027-04-01",
+    "titre": "Gestion de projet appliquée (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-04-01-gestion-de-projet-appliquee-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 15,
+    "prix": 1325.0,
+    "jours": {
+     "2026-11-30": [
+      4,
+      2650.0
+     ],
+     "2026-12-01": [
+      3,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "15285156053362",
+    "date": "2027-04-02",
+    "titre": "La force du travail collaboratif",
+    "actif": true,
+    "handle": "2027-04-02-la-force-du-travail-collaboratif",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD_NEW.png?v=1756843038",
+    "restant": 14,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      207.5
+     ],
+     "2026-11-29": [
+      1,
+      207.5
+     ],
+     "2026-11-30": [
+      6,
+      1245.0
+     ]
+    }
+   },
+   {
+    "id": "15336831353202",
+    "date": "2027-04-06",
+    "titre": "Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-04-06-chantier-administration-du-marche-et-surveillance-des-travaux-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 19,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15239378600306",
+    "date": "2027-04-07",
+    "titre": "Enveloppe du bâtiment : notions fondamentales et critères de performance",
+    "actif": true,
+    "handle": "2027-04-07-enveloppe-du-batiment-notions-fondamentales-et-criteres-de-performance",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 21,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   },
+   {
+    "id": "15231036129650",
+    "date": "2027-04-08",
+    "titre": "Toitures : entretien et maintenance",
+    "actif": true,
+    "handle": "2027-04-08-toitures-entretien-et-maintenance",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 22,
+    "prix": 740.0,
+    "jours": {}
+   },
+   {
+    "id": "15285169946994",
+    "date": "2027-04-14",
+    "titre": "Maîtriser les projets de cuisines de la conception à l’installation",
+    "actif": true,
+    "handle": "2027-04-14-maitriser-les-projets-de-cuisines-de-la-conception-a-l-installation",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 17,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      4,
+      1480.0
+     ],
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   },
+   {
+    "id": "15239299858802",
+    "date": "2027-04-20",
+    "titre": "Mieux gérer vos priorités",
+    "actif": true,
+    "handle": "2027-04-20-mieux-gerer-vos-priorites",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 15,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      3,
+      1110.0
+     ],
+     "2026-11-30": [
+      4,
+      1480.0
+     ]
+    }
+   },
+   {
+    "id": "15239380992370",
+    "date": "2027-04-21",
+    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "actif": true,
+    "handle": "2027-04-21-redaction-de-devis-des-groupes-de-quincaillerie-mecanique-et-electrifiee-pour-l-architecture-et-l-ingenierie",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codes_et_reglementations_-_EXP.svg?v=1775588657",
+    "restant": 22,
+    "prix": 740.0,
+    "jours": {}
+   },
+   {
+    "id": "15239280918898",
+    "date": "2027-04-28",
+    "titre": "Radiographie de votre bâtiment – Formation mise à jour en fonction du Code de sécurité du Québec, Chapitre VIII, Bâtiment (CNPI 2020 modifié QC)",
+    "actif": true,
+    "handle": "2027-04-28-radiographie-de-votre-batiment-formation-mise-a-jour-en-fonction-du-code-de-securite-du-quebec-chapitre-viii-batiment-cnpi-2020-modifie-qc",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codes_et_reglementations_-_FD.png?v=1756152130",
+    "restant": 17,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      370.0
+     ],
+     "2026-11-29": [
+      1,
+      370.0
+     ],
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15239271547250",
+    "date": "2027-04-29",
+    "titre": "Mise en service – Guide pratique à l’attention des entrepreneurs (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-04-29-mise-en-service-guide-pratique-a-l-attention-des-entrepreneurs-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_EXP_NEW.svg?v=1775588655",
+    "restant": 22,
+    "prix": 740.0,
+    "jours": {}
+   },
+   {
+    "id": "15306773528946",
+    "date": "2027-05-05",
+    "titre": "Acoustique et insonorisation",
+    "actif": true,
+    "handle": "2027-05-05-acoustique-et-insonorisation",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 12,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-24": [
+      1,
+      0.0
+     ],
+     "2026-11-30": [
+      6,
+      2220.0
+     ]
+    }
+   },
+   {
+    "id": "15239310836082",
+    "date": "2027-05-12",
+    "titre": "Humidité dans l’enveloppe du bâtiment - Causes, conséquences et prévention",
+    "actif": true,
+    "handle": "2027-05-12-humidite-dans-l-enveloppe-du-batiment-causes-consequences-et-prevention",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 22,
+    "prix": 740.0,
+    "jours": {}
+   },
+   {
+    "id": "15239294419314",
+    "date": "2027-05-13",
+    "titre": "Courriels efficaces : Stratégies de gestion et outils numériques",
+    "actif": true,
+    "handle": "2027-05-13-courriels-efficaces-strategies-de-gestion-et-outils-numeriques",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 10,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-24": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      2,
+      740.0
+     ],
+     "2026-11-30": [
+      6,
+      2220.0
+     ]
+    }
+   },
+   {
+    "id": "15239264534898",
+    "date": "2027-05-14",
+    "titre": "Murs végétaux : design et intégration",
+    "actif": true,
+    "handle": "2027-05-14-murs-vegetaux-design-et-integration",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_FD.svg?v=1775588492",
+    "restant": 18,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-30": [
+      1,
+      207.5
+     ],
+     "2026-12-01": [
+      3,
+      0.0
+     ]
+    }
+   },
+   {
+    "id": "15336890138994",
+    "date": "2027-05-20",
+    "titre": "Enjeux climatiques : impact sur le patrimoine bâti, atténuation et adaptation",
+    "actif": true,
+    "handle": "2027-05-20-enjeux-climatiques-impact-sur-le-patrimoine-bati-attenuation-et-adaptation",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_EXP_NEW.png?v=1756153222",
+    "restant": 7,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      7,
+      1452.5
+     ],
+     "2026-11-30": [
+      8,
+      1660.0
+     ]
+    }
+   },
+   {
+    "id": "15230904795506",
+    "date": "2027-05-26",
+    "titre": "Moisissures : contamination, investigation et réhabilitation",
+    "actif": true,
+    "handle": "2027-05-26-moisissures-contamination-investigation-et-rehabilitation",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 15,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15306746691954",
+    "date": "2027-05-27",
+    "titre": "Programme fonctionnel et technique : fondement essentiel du projet",
+    "actif": true,
+    "handle": "2027-05-27-le-programme-fonctionnel-et-technique-fondement-essentiel-du-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Constructions_et_operations_durables_-_EXP_NEW.svg?v=1775588655",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-23": [
+      2,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1480.0
+     ],
+     "2026-11-30": [
+      3,
+      1110.0
+     ]
+    }
+   },
+   {
+    "id": "15380708262258",
+    "date": "2027-06-02",
+    "titre": "Projet BIM : se préparer et collaborer selon les standards actuels du marché public",
+    "actif": true,
+    "handle": "2027-06-02-projet-bim-se-preparer-et-collaborer-selon-les-standards-actuels-du-marche-public",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Virage_numerique_-_Excellence.svg?v=1776087356",
+    "restant": 22,
+    "prix": 740.0,
+    "jours": {}
+   },
+   {
+    "id": "15268730438002",
+    "date": "2027-06-03",
+    "titre": "Mise aux normes des bâtiments existants",
+    "actif": true,
+    "handle": "2027-06-03-mise-aux-normes-des-batiments-existants",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Codesetreglementations-FD.svg?v=1775586634",
+    "restant": 16,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      9,
+      3330.0
+     ]
+    }
+   },
+   {
+    "id": "15236633690482",
+    "date": "2027-06-07",
+    "titre": "Art de négocier - Niveau 1",
+    "actif": true,
+    "handle": "2027-06-07-art-de-negocier-niveau-1",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 12,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      2,
+      740.0
+     ],
+     "2026-11-30": [
+      6,
+      2220.0
+     ]
+    }
+   },
+   {
+    "id": "15239220167026",
+    "date": "2027-06-10",
+    "titre": "Estimation et planification budgétaire",
+    "actif": true,
+    "handle": "2027-06-10-estimation-et-planification-budgetaire",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_-_EXC.svg?v=1775588247",
+    "restant": 21,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   },
+   {
+    "id": "15285195342194",
+    "date": "2027-06-11",
+    "titre": "Cuisines institutionnelles et commerciales – principes de conception",
+    "actif": true,
+    "handle": "2027-06-11-cuisines-institutionnelles-et-commerciales-principes-de-conception",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 21,
+    "prix": 415.0,
+    "jours": {
+     "2026-11-27": [
+      1,
+      207.5
+     ]
+    }
+   },
+   {
+    "id": "15278730412402",
+    "date": "2027-06-15",
+    "titre": "Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
+    "actif": true,
+    "handle": "2027-06-15-inspection-entretien-diagnostic-et-reparation-de-beton-niveau-1",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_FD.svg?v=1775588654",
+    "restant": 19,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-27": [
+      2,
+      740.0
+     ],
+     "2026-11-30": [
+      1,
+      370.0
+     ]
+    }
+   }
+  ],
+  "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-05T15:18-05:00",
+  "releve": "2026-12-05T15:33-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 384,
