@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-05T13:48-05:00",
+  "releve": "2026-12-05T14:18-05:00",
   "alertes": [],
   "tous": [
    {
@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 14 h 03",
+  "releve": "5 déc. 2026, 14 h 18",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -2634,12 +2634,6 @@
     "campagne": "hebdo_20_10_26",
     "commandes": 2,
     "ventes": 1140.0
-   },
-   {
-    "canal": "Infolettres",
-    "campagne": "hebdo_06_10_26",
-    "commandes": 1,
-    "ventes": 725.0
    },
    {
     "canal": "Infolettres",
@@ -3811,16 +3805,10 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T14:03-05:00",
+  "releve": "2026-12-05T14:18-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
-   {
-    "date": "2026-10-06",
-    "ht": 725.0,
-    "ttc": 833.57,
-    "commandes": 1
-   },
    {
     "date": "2026-10-07",
     "ht": 1555.0,
@@ -4234,10 +4222,6 @@
     "inscriptions": 9
    },
    {
-    "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 9
-   },
-   {
     "titre": "2027-01-27***Quincaillerie architecturale et construction des portes et des cadres – section 08",
     "inscriptions": 8
    },
@@ -4255,6 +4239,10 @@
    },
    {
     "titre": "2027-02-23***Quincaillerie électrifiée pour l’implantation d’un contrôle d’accès",
+    "inscriptions": 8
+   },
+   {
+    "titre": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
     "inscriptions": 8
    },
    {
@@ -4428,10 +4416,10 @@
   ]
  },
  "parcours": {
-  "releve": "2026-12-05T14:03-05:00",
+  "releve": "2026-12-05T14:18-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 385,
+  "commandes": 384,
   "sansParcours": 9,
   "premiereVisite": [
    {
@@ -4448,9 +4436,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 127,
-    "inscriptions": 222,
-    "ht": 86100.0
+    "commandes": 126,
+    "inscriptions": 221,
+    "ht": 85375.0
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4498,9 +4486,9 @@
    },
    {
     "canal": "Courriel",
-    "commandes": 90,
-    "inscriptions": 149,
-    "ht": 56487.5
+    "commandes": 89,
+    "inscriptions": 148,
+    "ht": 55762.5
    },
    {
     "canal": "Recherche Google (SEO)",
@@ -4531,10 +4519,10 @@
    {
     "mois": "2026-10",
     "canaux": {
-     "Courriel": 4,
      "Recherche Google (SEO)": 15,
      "Direct / inconnu": 24,
      "Sites référents": 14,
+     "Courriel": 3,
      "Meta (pub)": 1
     }
    },
@@ -4558,8 +4546,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -4618,11 +4606,6 @@
    },
    {
     "canal": "Courriel",
-    "campagne": "hebdo_06_10_26",
-    "commandes": 1
-   },
-   {
-    "canal": "Courriel",
     "campagne": "hebdo_13_10_26",
     "commandes": 1
    },
@@ -4634,6 +4617,11 @@
    {
     "canal": "Courriel",
     "campagne": "hebdo_19_11_26",
+    "commandes": 1
+   },
+   {
+    "canal": "Sites référents",
+    "campagne": "vendredi_fou_2026",
     "commandes": 1
    }
   ],
@@ -4851,11 +4839,6 @@
     "inscriptions": 5
    },
    {
-    "canal": "Courriel",
-    "formation": "2026-11-18***Systèmes de murs massifs et parement de maçonnerie (Formation sur 2 jours)",
-    "inscriptions": 4
-   },
-   {
     "canal": "Direct / inconnu",
     "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 4
@@ -4878,6 +4861,11 @@
    {
     "canal": "Sites référents",
     "formation": "2026-12-03***Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-01***Toitures : entretien et maintenance",
     "inscriptions": 4
    }
   ]
