@@ -292,7 +292,7 @@
     "date": "2026-12-01",
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "envoyes": 19552,
-    "ouverture": 28.1,
+    "ouverture": 28.2,
     "clic": 0.8,
     "desabonnements": 36
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-06T06:34-05:00",
+  "releve": "2026-12-06T07:04-05:00",
   "alertes": [],
   "tous": [
    {
@@ -419,7 +419,7 @@
     "nom": "Hebdo Formations – 1er déc. 2026 · Les dernières de 2026",
     "categorie": "Formations",
     "envoyes": 19552,
-    "ouverture": 28.1,
+    "ouverture": 28.2,
     "clic": 0.8,
     "desabonnements": 36,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2774/4PCChG/hebdo01-entete-v2.png",
@@ -2406,7 +2406,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "6 déc. 2026, 6 h 49",
+  "releve": "6 déc. 2026, 7 h 04",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3820,7 +3820,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-06T06:49-05:00",
+  "releve": "2026-12-06T07:04-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4518,6 +4518,26 @@
     }
    },
    {
+    "id": "15041740374386",
+    "date": "2026-10-29",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      415.0
+     ]
+    }
+   },
+   {
     "id": "15041739882866",
     "date": "2026-10-29",
     "titre": "Coordination 3D de la conception et de la construction dans un projet BIM",
@@ -4542,26 +4562,6 @@
      "2026-10-29": [
       1,
       0.0
-     ]
-    }
-   },
-   {
-    "id": "15041740374386",
-    "date": "2026-10-29",
-    "titre": "Toitures : Matériaux et systèmes",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-10-20": [
-      1,
-      415.0
-     ],
-     "2026-10-29": [
-      1,
-      415.0
      ]
     }
    },
@@ -5054,34 +5054,6 @@
     }
    },
    {
-    "id": "15023246836082",
-    "date": "2026-12-03",
-    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-11-02": [
-      2,
-      1350.0
-     ],
-     "2026-11-24": [
-      1,
-      725.0
-     ],
-     "2026-11-26": [
-      1,
-      725.0
-     ],
-     "2026-11-28": [
-      1,
-      362.5
-     ]
-    }
-   },
-   {
     "id": "15023229272434",
     "date": "2026-12-03",
     "titre": "Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
@@ -5126,38 +5098,30 @@
     }
    },
    {
-    "id": "15041749352818",
-    "date": "2026-12-09",
-    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
-    "actif": true,
-    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
-    "restant": 7,
-    "prix": 725.0,
+    "id": "15023246836082",
+    "date": "2026-12-03",
+    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
     "jours": {
-     "2026-11-06": [
-      1,
-      725.0
-     ],
-     "2026-11-25": [
-      1,
-      0.0
-     ],
-     "2026-11-27": [
-      4,
-      1450.0
-     ],
-     "2026-11-29": [
+     "2026-11-02": [
       2,
-      725.0
+      1350.0
      ],
-     "2026-11-30": [
-      2,
-      725.0
-     ],
-     "2026-12-04": [
+     "2026-11-24": [
       1,
       725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-28": [
+      1,
+      362.5
      ]
     }
    },
@@ -5198,6 +5162,42 @@
     }
    },
    {
+    "id": "15041749352818",
+    "date": "2026-12-09",
+    "titre": "Inspection de grands bâtiments – niveau 2 : les pathologies du bâtiment et la Loi 122",
+    "actif": true,
+    "handle": "2026-09-12-inspection-de-grands-batiments-niveau-2-les-pathologies-du-batiment-et-la-loi-122",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXP.svg?v=1775588654",
+    "restant": 7,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-06": [
+      1,
+      725.0
+     ],
+     "2026-11-25": [
+      1,
+      0.0
+     ],
+     "2026-11-27": [
+      4,
+      1450.0
+     ],
+     "2026-11-29": [
+      2,
+      725.0
+     ],
+     "2026-11-30": [
+      2,
+      725.0
+     ],
+     "2026-12-04": [
+      1,
+      725.0
+     ]
+    }
+   },
+   {
     "id": "15041741357426",
     "date": "2026-12-10",
     "titre": "Bâtiment durable, cycle de vie et choix de matériaux",
@@ -5222,38 +5222,6 @@
      "2026-11-30": [
       5,
       1812.5
-     ]
-    }
-   },
-   {
-    "id": "15041732444530",
-    "date": "2026-12-17",
-    "titre": "Mécanique des sols",
-    "actif": true,
-    "handle": "2026-12-17-mecanique-des-sols",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
-    "restant": 1,
-    "prix": 725.0,
-    "jours": {
-     "2026-11-02": [
-      3,
-      2025.0
-     ],
-     "2026-11-10": [
-      1,
-      725.0
-     ],
-     "2026-11-17": [
-      1,
-      725.0
-     ],
-     "2026-11-26": [
-      1,
-      725.0
-     ],
-     "2026-11-27": [
-      8,
-      2900.0
      ]
     }
    },
@@ -5290,6 +5258,38 @@
      "2026-12-05": [
       1,
       415.0
+     ]
+    }
+   },
+   {
+    "id": "15041732444530",
+    "date": "2026-12-17",
+    "titre": "Mécanique des sols",
+    "actif": true,
+    "handle": "2026-12-17-mecanique-des-sols",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Techniques_du_batiment_EXC.svg?v=1775588654",
+    "restant": 1,
+    "prix": 725.0,
+    "jours": {
+     "2026-11-02": [
+      3,
+      2025.0
+     ],
+     "2026-11-10": [
+      1,
+      725.0
+     ],
+     "2026-11-17": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-27": [
+      8,
+      2900.0
      ]
     }
    },
@@ -5346,26 +5346,6 @@
     }
    },
    {
-    "id": "15236126802290",
-    "date": "2027-01-19",
-    "titre": "Management humain dans la gestion de projet",
-    "actif": true,
-    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
-    "restant": 13,
-    "prix": 740.0,
-    "jours": {
-     "2026-11-25": [
-      1,
-      690.0
-     ],
-     "2026-11-30": [
-      8,
-      2960.0
-     ]
-    }
-   },
-   {
     "id": "15231037079922",
     "date": "2027-01-19",
     "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -5394,6 +5374,26 @@
      "2026-11-30": [
       3,
       1110.0
+     ]
+    }
+   },
+   {
+    "id": "15236126802290",
+    "date": "2027-01-19",
+    "titre": "Management humain dans la gestion de projet",
+    "actif": true,
+    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-25": [
+      1,
+      690.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
      ]
     }
    },
@@ -6454,7 +6454,7 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-06T06:49-05:00",
+  "releve": "2026-12-06T07:04-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 384,
