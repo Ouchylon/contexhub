@@ -1,1 +1,1028 @@
-{"01": [["Intro", "Hebdo Formations : chaque semaine, sans exception"], ["Ouvrir l'onglet A2026", "Tableau de bord A2026 › onglet A2026"], ["Les 3 prochaines semaines", "Colonne Date : les 3 prochaines semaines"], ["Rayer les annulées", "ANNULÉ ou Reportée = jamais dans l'Hebdo"], ["Checker les inscrits", "5 inscrits ou moins : on confirme avant"], ["Ouvrir les campagnes", "Dialog Insight › Communications › Campagnes"], ["Dupliquer, une seule fois", "« ... » au bout de la ligne › Dupliquer"], ["Vérifier l'expéditeur", "De : Formations Contech Bâtiment"], ["Le type de communication", "Type de communication : Bulletin Formation"], ["Pièges", "Une seule fois Dupliquer · test à soi-même seulement"]], "02": [["Intro", "Monter le contenu de l'infolettre"], ["L'objet", "Le petit crayon à côté de l’objet"], ["Modifier un bloc", "Cliquer le bloc › crayon"], ["Dupliquer ou enlever", "Dupliquer un bloc · poubelle"], ["Les images", "Librairie d’images › Téléverser"], ["Les liens et l’aperçu", "Chaque bouton : lien avec UTM · Aperçu"], ["Le test", "Test › votre courriel › Envoyer"], ["Les destinataires", "Envoi › Tous les contacts"], ["Programmer", "Préparer la campagne › date et heure"], ["Pièges", "Deuxième paire d'yeux · jamais « envoyer maintenant »"]], "03": [["Intro", "Le taux d'ouverture de l'Hebdo, chaque semaine"], ["Se connecter", "Dialog Insight › Tableau de bord"], ["Trouver les Hebdo", "Communications › Campagnes › rechercher « Hebdo Formations »"], ["Coup d'œil rapide", "Colonne Ouv. : le taux de chaque envoi"], ["Ouvrir les statistiques", "« ... » au bout de la ligne › Statistiques"], ["Le taux d'ouverture", "Ouverts : le pourcentage à noter"], ["Le taux de clics", "Cliqués : combien ont cliqué un lien"], ["Le détail", "Onglet Ouvertures : ouverts vs non ouverts"], ["Pièges", "Attendre 48 h · Formations et Expos séparés"]], "04": [["Pourquoi on fait ça", "Un post par jour · Facebook à midi · le 20 : le mois suivant"], ["Le planificateur", "Meta Business Suite › Planificateur"], ["Créer une publication", "En haut à droite : Créer une publication"], ["La page Contech", "Publier sur : Contech Bâtiment"], ["Coller le texte", "Accroche · formateur · 3 ✅ · 📅 infos · lien UTM"], ["Identifier avec @", "@ + nom du formateur et de sa compagnie"], ["Ajouter le visuel", "Ajouter une photo/vidéo › visuel du mois"], ["Story désactivée", "Partager en story : désactivé"], ["Activer la date", "Programmer › Définir la date et l'heure"], ["Date et heure", "Le bouton Publier devient « Programmer »"], ["Choisir la date", "Maximum environ 29 jours d'avance"], ["Midi pile", "Facebook : 12 h 00"], ["Programmer", "Relire · Programmer · noter dans le Plan marketing"], ["Pièges à éviter", "Rien d'inventé · jamais le soir · pas 2 jours de suite"]], "05": [["Pourquoi on fait ça", "Un post LinkedIn par jour de semaine · 8 h 30"], ["La page Contech", "Page LinkedIn Contech Bâtiment · vue admin"], ["Créer", "À gauche : bouton « Créer »"], ["Commencer une publication", "Créer › Commencer une publication"], ["Au nom de Contech", "Vérifier : Contech Bâtiment en haut"], ["Coller le texte", "Même texte que Facebook · lien UTM « linkedin »"], ["Identifier avec @", "@ + formateur et sa compagnie"], ["Ajouter le visuel", "Icône image : Ajouter un média"], ["La petite horloge", "Horloge à côté de Publier = programmer"], ["Fenêtre de programmation", "Programmer la publication : date et heure"], ["La date", "Date de publication"], ["8 h 30", "LinkedIn : 8 h 30 AM"], ["Suivant", "Suivant"], ["Programmer", "Relire la date en haut · Programmer"], ["Pièges à éviter", "Lien UTM « linkedin » · noter dans le Plan marketing"]], "06": [["Intro", "Chaque publication et chaque pub = une ligne"], ["Onglet Publications RS", "Plan marketing 2026 › Publications RS"], ["Trouver la date", "Colonne Date : le jour de la publication"], ["Insérer une ligne", "Clic droit sur le numéro de ligne › Insérer"], ["Remplir la ligne", "Date · Sujet · Texte FB · Texte LinkedIn"], ["Le lien du visuel", "Lien Image : le lien SharePoint du visuel"], ["Pubs et créatifs", "Pour une pub : onglet Liens créatifs"], ["La nomenclature UTM", "Google Sheet UTM › Formations Contech 2026"], ["L'adresse de la page", "URL Website : l'adresse de la fiche"], ["Les infos UTM", "campaign · medium · source · content"], ["Copier et tester", "URL avec UTM se construit tout seul"], ["Pièges", "Jamais d'espace ni d'accent · toujours tester le lien"]], "07": [["Intro", "Chaque visuel fini va dans 05_VISUELS"], ["Le dossier 05_VISUELS", "Marketing › 2026 › 05_VISUELS"], ["Le dossier du mois", "Un dossier par mois"], ["Nommer le fichier", "AAAA-MM-JJ_Formation_format"], ["Téléverser", "Create or upload › Files upload"], ["Clic droit sur le visuel", "Clic droit sur le fichier"], ["Copier le lien", "Copy link"], ["Lien copié", "« People in Groupe Contex » : toute l'équipe y a accès"], ["Le Plan marketing", "Plan marketing 2026 › Liens créatifs"], ["Coller le lien", "Sur la ligne de la publication, Ctrl+V"], ["Pour une publication", "Publications RS › colonne Lien Image"], ["Pièges", "Jamais Supprimer ni Remplacer · bon dossier du mois"]], "08": [["Pourquoi on fait ça", "Chaque matin, lun. au ven. · 5 minutes"], ["Ads Manager", "Ads Manager › onglet Campagnes"], ["Ouvrir la période", "En haut à droite : la période affichée"], ["Choisir « Hier »", "Période : Hier (Yesterday)"], ["Checker la date", "Yesterday : la bonne journée est affichée"], ["Colonne Diffusion", "Diffusion : les campagnes en cours = « Active »"], ["Montant dépensé", "Montant dépensé : la dépense d'hier"], ["Les achats", "Résultats = achats sur le site (Website Purchase)"], ["Colonne Fin", "Fin dans 7 jours ou moins : préparer la suivante"], ["Le bouton bleu", "Bouton bleu = pause ou relance"], ["Onglet Publicités", "Onglet Ads : le détail pub par pub"], ["Lire chaque pub", "Active ou Apprentissage = OK · Refusée = à corriger"], ["Pièges à éviter", "Ne jamais augmenter le budget sans en parler · max +20 %"]], "09": [["Pourquoi on fait ça", "Toujours une campagne active · préparer 7 jours avant la fin"], ["Choisir la bonne campagne", "Cocher la dernière campagne de formations qui a bien marché"], ["Dupliquer", "Dupliquer › Campagne d'origine › Dupliquer"], ["Renommer", "« Formations [MOIS][AA] - [angle] (achat) » · objectif Ventes"], ["L'ensemble de pubs", "À gauche : cliquer sur l'ensemble de pubs"], ["Budget par jour", "Budget quotidien × nb de jours ≤ budget approuvé"], ["Dates de début et de fin", "Date de début et date de fin"], ["Les audiences", "Reciblage : ATC - 30j incluse · Purchase - 30j exclue"], ["Chaque pub", "Ouvrir chaque pub, une par une"], ["Texte et titre", "Texte = post réseaux sociaux · Titre « Formation · date » · S'inscrire"], ["Le lien", "Lien de la fiche de la nouvelle formation · visuel carré 1080"], ["Les UTM", "utm_source=facebook · utm_medium=paid_social · …_ad"], ["Publier", "Preview to publish › relire › Publish"], ["Pièges à éviter", "Pas de bouton « Appliquer le budget recommandé » · max +20 %"]], "10": [["Pourquoi on fait ça", "Obligatoire · pour chaque pub, avant de publier"], ["Multi-advertiser ads", "Multi-advertiser ads : décoché"], ["Personalized destinations", "Personalized destinations : Turned off"], ["Creative setup", "Creative setup › Edit : décocher Selling points et Products"], ["Format display options", "Carousel : Show products décoché"], ["Médias générés", "Jamais « Apply now » : aucun média généré par Meta"], ["Variantes de texte", "Apply all selling points : Off · rien de coché"], ["Enhancements", "Enhancements 0/7 et 0/4 : tout à Off"], ["Prompts and responses", "Prompts and responses : Off"], ["Interactive experiences", "Interactive experiences › Edit : tout décocher"], ["Relire puis publier", "Refaire la vérif pour chaque pub · puis Publish"], ["Pièges à éviter", "Chaque pub séparément · Meta réactive parfois en dupliquant"]], "11": [["Pourquoi on fait ça", "Le jour même de l'annulation"], ["Chercher la formation", "Barre de recherche : un mot du titre"], ["Filtrer par nom de pub", "Ad name contains : nom de la pub"], ["Les résultats", "Seulement les campagnes qui contiennent cette formation"], ["Niveau campagne", "Bouton bleu = campagne active"], ["Onglet Ensembles de pubs", "Onglet Ensembles de pubs"], ["Niveau ensemble de pubs", "Même bouton bleu, au niveau de l'ensemble"], ["Onglet Publicités", "Onglet Publicités : les pubs de la formation"], ["Niveau pub", "Pause : bouton bleu de chaque pub active"], ["Pièges à éviter", "Ensemble partagé = pauser seulement les pubs · puis Shopify"]], "12": [["Pourquoi on fait ça", "Règle : reciblage (visiteurs 90 jours) et boost seulement"], ["Les groupes", "Onglet Campaigns = groupes de campagnes"], ["Le bon groupe", "Ouvrir le groupe de la période"], ["Créer", "Bouton Create à gauche"], ["Nouvelle campagne", "Ad set or ads : la campagne dans le groupe"], ["Voir les réglages", "Edit : ouvrir les réglages d'une campagne"], ["L'audience", "Audiences › visiteurs du site, 90 jours"], ["Budget à vie", "Budget à vie · min = déjà dépensé + 10 $ / jour restant"], ["Les UTM", "utm_source=linkedin · utm_medium=paid_social"], ["Les pubs", "Manage ads : les pubs de la campagne et leur lien"], ["Changer un visuel", "Create new ad(s) › Add media › Upload › Select"], ["Pauser l'ancienne", "Statut de l'ancienne pub › Paused"], ["Pièges à éviter", "Pas d'audience froide · budget à vie : pause, pas de baisse"]], "13": [["Pourquoi on fait ça", "Le jour même · après les pubs en pause"], ["Trouver la fiche", "Produits › la fiche avec la bonne date"], ["Checker la date", "Titre : AAAA-MM-JJ***Titre"], ["Le statut", "À droite : Statut"], ["Les choix", "Actif · Brouillon · Non répertorié"], ["Brouillon, puis Enregistrer", "Brouillon › Enregistrer (barre du haut)"], ["Pièges à éviter", "Jamais Supprimer ni Archiver"], ["Et les inscrits?", "Places vendues = gens à aviser"]], "14": [["Pourquoi on fait ça", "Une fiche par séance · à chaque nouvelle date"], ["Partir d'une fiche existante", "Ouvrir une fiche de la même formation"], ["Le format du titre", "AAAA-MM-JJ***Titre de la formation"], ["Plus d'actions", "En haut à droite : Plus d'actions"], ["Le menu", "Dupliquer le produit : le premier choix"], ["Dupliquer", "Dupliquer le produit"], ["Nouveau titre", "Ex. 2027-01-15***Murs-rideaux"], ["Description", "Description copiée du plan de cours"], ["Image et niveau", "Garder la pastille de niveau (Fondamentaux, Expertise…)"], ["Le prix", "Prix de la séance"], ["Inventaire = places", "Inventaire = nombre maximum de participants"], ["Statut Brouillon", "Brouillon tant que Lyana n'a pas validé · puis Actif"], ["Pièges à éviter", "Inventaire de la copie · date du titre · tags start-date"]], "15": [["Intro", "Les ventes de la semaine, du jour et du mois"], ["Ouvrir Analytics", "Shopify › Analytics"], ["Choisir 7 jours", "Période › Last › Last 7 days › Apply"], ["Les ventes de la semaine", "Total sales : le montant de la semaine"], ["Jour par jour", "Le graphique : un point par jour"], ["Ce qui se vend", "Total sales by product : les formations qui vendent"], ["D'où viennent les ventes", "Reports › Performance by marketing channel"], ["Le rapport des ventes", "Reports › Total sales over time"], ["Chaque jour", "Le tableau : une ligne par jour"], ["Passer au mois", "Dimensions › Day › Month"], ["Mois par mois", "Chaque mois, comparé à l’an passé"], ["Pièges", "Ne pas cliquer « Save as » · noter la période"]], "16": [["Intro", "Chaque lundi, avant 10 h"], ["Les commandes Shopify", "Shopify › Orders"], ["Les ventes récentes", "Colonne Date : les plus récentes en haut"], ["Choisir 7 jours", "Période › Last 7 days"], ["Le total de la semaine", "Orders = nombre de commandes sur 7 jours"], ["Les places restantes", "Products › colonne Inventory"], ["Repérer les formations à pousser", "En rouge : il reste peu de places"], ["Les pubs Meta", "Ads Manager › sélecteur de période"], ["7 derniers jours", "Last 7 days"], ["Le tableau à jour", "Le tableau affiche maintenant 7 jours"], ["Dépense et achats", "Amount spent + Results = coût par achat"], ["Les chiffres de l'infolettre", "Dialog Insight › Statistiques : livrés, ouverts, cliqués"], ["Le Suivi hebdo", "Suivi hebdo Marketing (SharePoint)"], ["Formations et Expos séparés", "Une section Formations, une section Expos"], ["Pièges", "Vérifier deux fois · dire quand un chiffre est douteux"]], "17": [["Intro", "Pixel, site, formulaire = demande Basecamp"], ["Le bon compte", "Compte Événements Les Affaires"], ["Le bon projet", "Support et Amélioration continue › Demandes / Requests"], ["Le tableau des demandes", "Triage = nouvelles demandes"], ["Ajouter une carte", "+ Add a card"], ["Le formulaire", "Ajout dans Triage"], ["Titre et description", "Page · problème · résultat attendu"], ["Assigner", "Jean-Sébastien Marceau et Axel"], ["Joindre une capture", "Trombone = joindre une capture d'écran"], ["Enregistrer", "Relire, puis Save card"], ["Pièges", "Pas dans Eventmaker · toujours le lien de la page"]], "18": [["Intro", "Chaque demande reçue = une tâche Asana"], ["Ouvrir Mes tâches", "Menu de gauche › My tasks"], ["Lire sa liste", "Dates en rouge = en retard"], ["Cocher une tâche finie", "Le petit crochet = tâche terminée"], ["Le projet de l'équipe", "Projet d'équipe en vue Liste"], ["Calendrier du projet", "Calendar : les échéances de l'équipe"], ["Créer une tâche", "Create › Task"], ["Titre et responsable", "Un titre clair qui commence par un verbe"], ["L'échéance", "Icône calendrier = date d'échéance"], ["Mentionner quelqu'un", "@ + prénom = la personne reçoit un avis"], ["Créer la tâche", "Relire, puis Create task"], ["Commenter", "Commentaire court : ce qui est fait + le lien"], ["Marquer comme terminée", "Mark complete quand c'est vérifié"], ["Pièges", "Pas de @ pour rien · pas de tâche sans date"]], "19": [["Intro", "Recibler sur LinkedIn les gens qui visitent nos formations, en dix minutes, sans l'équipe de dev"], ["C'est quoi le tag", "Un p'tit bout de code de LinkedIn sur contech.qc.ca"], ["Le reciblage", "Montrer nos pubs LinkedIn aux gens déjà venus sur nos formations"], ["On avise Guillaume", "Directeur, données et plateformes du Groupe Contex"], ["Prenez l'initiative", "Faites-le, puis avisez Guillaume : quoi et pourquoi"], ["Trouver le tag", "Campaign Manager › Measure › Signals manager › Insight Tag"], ["Le code du tag", "I will install the tag myself : on garde le numéro 10080412"], ["Customer events", "Shopify › Settings › Customer events › Add custom pixel"], ["Nommer le pixel", "« LinkedIn Insight Tag » › Add pixel"], ["Permission : marketing", "Required › Marketing seulement (Loi 25)"], ["Coller le code", "Coller le code adapté pour Shopify › Save"], ["Connecter", "Connect › confirmer : Pixel connected"], ["Vérifier et créer l'audience", "contech.qc.ca, puis Audiences › Retargeting › Website (90 jours)"], ["Résultat", "Tag actif, audience prête dans ±48 h, Guillaume avisé"]]}
+{
+ "01": [
+  [
+   "Intro",
+   "Hebdo Formations : chaque semaine, sans exception"
+  ],
+  [
+   "Ouvrir l'onglet A2026",
+   "Tableau de bord A2026 › onglet A2026"
+  ],
+  [
+   "Les 3 prochaines semaines",
+   "Colonne Date : les 3 prochaines semaines"
+  ],
+  [
+   "Rayer les annulées",
+   "ANNULÉ ou Reportée = jamais dans l'Hebdo"
+  ],
+  [
+   "Checker les inscrits",
+   "5 inscrits ou moins : on confirme avant"
+  ],
+  [
+   "Ouvrir les campagnes",
+   "Dialog Insight › Communications › Campagnes"
+  ],
+  [
+   "Dupliquer, une seule fois",
+   "« ... » au bout de la ligne › Dupliquer"
+  ],
+  [
+   "Vérifier l'expéditeur",
+   "De : Formations Contech Bâtiment"
+  ],
+  [
+   "Le type de communication",
+   "Type de communication : Bulletin Formation"
+  ],
+  [
+   "Pièges",
+   "Une seule fois Dupliquer · test à soi-même seulement"
+  ]
+ ],
+ "02": [
+  [
+   "Intro",
+   "Monter le contenu de l'infolettre"
+  ],
+  [
+   "L'objet",
+   "Le petit crayon à côté de l’objet"
+  ],
+  [
+   "Modifier un bloc",
+   "Cliquer le bloc › crayon"
+  ],
+  [
+   "Dupliquer ou enlever",
+   "Dupliquer un bloc · poubelle"
+  ],
+  [
+   "Les images",
+   "Librairie d’images › Téléverser"
+  ],
+  [
+   "Les liens et l’aperçu",
+   "Chaque bouton : lien avec UTM · Aperçu"
+  ],
+  [
+   "Le test",
+   "Test › votre courriel › Envoyer"
+  ],
+  [
+   "Les destinataires",
+   "Envoi › Tous les contacts"
+  ],
+  [
+   "Programmer",
+   "Préparer la campagne › date et heure"
+  ],
+  [
+   "Pièges",
+   "Deuxième paire d'yeux · jamais « envoyer maintenant »"
+  ]
+ ],
+ "03": [
+  [
+   "Intro",
+   "Le taux d'ouverture de l'Hebdo, chaque semaine"
+  ],
+  [
+   "Se connecter",
+   "Dialog Insight › Tableau de bord"
+  ],
+  [
+   "Trouver les Hebdo",
+   "Communications › Campagnes › rechercher « Hebdo Formations »"
+  ],
+  [
+   "Coup d'œil rapide",
+   "Colonne Ouv. : le taux de chaque envoi"
+  ],
+  [
+   "Ouvrir les statistiques",
+   "« ... » au bout de la ligne › Statistiques"
+  ],
+  [
+   "Le taux d'ouverture",
+   "Ouverts : le pourcentage à noter"
+  ],
+  [
+   "Le taux de clics",
+   "Cliqués : combien ont cliqué un lien"
+  ],
+  [
+   "Le détail",
+   "Onglet Ouvertures : ouverts vs non ouverts"
+  ],
+  [
+   "Pièges",
+   "Attendre 48 h · Formations et Expos séparés"
+  ]
+ ],
+ "04": [
+  [
+   "Pourquoi on fait ça",
+   "Un post par jour · Facebook à midi · le 20 : le mois suivant"
+  ],
+  [
+   "Le planificateur",
+   "Meta Business Suite › Planificateur"
+  ],
+  [
+   "Créer une publication",
+   "En haut à droite : Créer une publication"
+  ],
+  [
+   "La page Contech",
+   "Publier sur : Contech Bâtiment"
+  ],
+  [
+   "Coller le texte",
+   "Accroche · formateur · 3 ✅ · 📅 infos · lien UTM"
+  ],
+  [
+   "Identifier avec @",
+   "@ + nom du formateur et de sa compagnie"
+  ],
+  [
+   "Ajouter le visuel",
+   "Ajouter une photo/vidéo › visuel du mois"
+  ],
+  [
+   "Story désactivée",
+   "Partager en story : désactivé"
+  ],
+  [
+   "Activer la date",
+   "Programmer › Définir la date et l'heure"
+  ],
+  [
+   "Date et heure",
+   "Le bouton Publier devient « Programmer »"
+  ],
+  [
+   "Choisir la date",
+   "Maximum environ 29 jours d'avance"
+  ],
+  [
+   "Midi pile",
+   "Facebook : 12 h 00"
+  ],
+  [
+   "Programmer",
+   "Relire · Programmer · noter dans le Plan marketing"
+  ],
+  [
+   "Pièges à éviter",
+   "Rien d'inventé · jamais le soir · pas 2 jours de suite"
+  ]
+ ],
+ "05": [
+  [
+   "Pourquoi on fait ça",
+   "Un post LinkedIn par jour de semaine · 8 h 30"
+  ],
+  [
+   "La page Contech",
+   "Page LinkedIn Contech Bâtiment · vue admin"
+  ],
+  [
+   "Créer",
+   "À gauche : bouton « Créer »"
+  ],
+  [
+   "Commencer une publication",
+   "Créer › Commencer une publication"
+  ],
+  [
+   "Au nom de Contech",
+   "Vérifier : Contech Bâtiment en haut"
+  ],
+  [
+   "Coller le texte",
+   "Même texte que Facebook · lien UTM « linkedin »"
+  ],
+  [
+   "Identifier avec @",
+   "@ + formateur et sa compagnie"
+  ],
+  [
+   "Ajouter le visuel",
+   "Icône image : Ajouter un média"
+  ],
+  [
+   "La petite horloge",
+   "Horloge à côté de Publier = programmer"
+  ],
+  [
+   "Fenêtre de programmation",
+   "Programmer la publication : date et heure"
+  ],
+  [
+   "La date",
+   "Date de publication"
+  ],
+  [
+   "8 h 30",
+   "LinkedIn : 8 h 30 AM"
+  ],
+  [
+   "Suivant",
+   "Suivant"
+  ],
+  [
+   "Programmer",
+   "Relire la date en haut · Programmer"
+  ],
+  [
+   "Pièges à éviter",
+   "Lien UTM « linkedin » · noter dans le Plan marketing"
+  ]
+ ],
+ "06": [
+  [
+   "Intro",
+   "Chaque publication et chaque pub = une ligne"
+  ],
+  [
+   "Onglet Publications RS",
+   "Plan marketing 2026 › Publications RS"
+  ],
+  [
+   "Trouver la date",
+   "Colonne Date : le jour de la publication"
+  ],
+  [
+   "Insérer une ligne",
+   "Clic droit sur le numéro de ligne › Insérer"
+  ],
+  [
+   "Remplir la ligne",
+   "Date · Sujet · Texte FB · Texte LinkedIn"
+  ],
+  [
+   "Le lien du visuel",
+   "Lien Image : le lien SharePoint du visuel"
+  ],
+  [
+   "Pubs et créatifs",
+   "Pour une pub : onglet Liens créatifs"
+  ],
+  [
+   "La nomenclature UTM",
+   "Google Sheet UTM › Formations Contech 2026"
+  ],
+  [
+   "L'adresse de la page",
+   "URL Website : l'adresse de la fiche"
+  ],
+  [
+   "Les infos UTM",
+   "campaign · medium · source · content"
+  ],
+  [
+   "Copier et tester",
+   "URL avec UTM se construit tout seul"
+  ],
+  [
+   "Pièges",
+   "Jamais d'espace ni d'accent · toujours tester le lien"
+  ]
+ ],
+ "07": [
+  [
+   "Intro",
+   "Chaque visuel fini va dans 05_VISUELS"
+  ],
+  [
+   "Le dossier 05_VISUELS",
+   "Marketing › 2026 › 05_VISUELS"
+  ],
+  [
+   "Le dossier du mois",
+   "Un dossier par mois"
+  ],
+  [
+   "Nommer le fichier",
+   "AAAA-MM-JJ_Formation_format"
+  ],
+  [
+   "Téléverser",
+   "Create or upload › Files upload"
+  ],
+  [
+   "Clic droit sur le visuel",
+   "Clic droit sur le fichier"
+  ],
+  [
+   "Copier le lien",
+   "Copy link"
+  ],
+  [
+   "Lien copié",
+   "« People in Groupe Contex » : toute l'équipe y a accès"
+  ],
+  [
+   "Le Plan marketing",
+   "Plan marketing 2026 › Liens créatifs"
+  ],
+  [
+   "Coller le lien",
+   "Sur la ligne de la publication, Ctrl+V"
+  ],
+  [
+   "Pour une publication",
+   "Publications RS › colonne Lien Image"
+  ],
+  [
+   "Pièges",
+   "Jamais Supprimer ni Remplacer · bon dossier du mois"
+  ]
+ ],
+ "08": [
+  [
+   "Pourquoi on fait ça",
+   "Chaque matin, lun. au ven. · 5 minutes"
+  ],
+  [
+   "Ads Manager",
+   "Ads Manager › onglet Campagnes"
+  ],
+  [
+   "Ouvrir la période",
+   "En haut à droite : la période affichée"
+  ],
+  [
+   "Choisir « Hier »",
+   "Période : Hier (Yesterday)"
+  ],
+  [
+   "Checker la date",
+   "Yesterday : la bonne journée est affichée"
+  ],
+  [
+   "Colonne Diffusion",
+   "Diffusion : les campagnes en cours = « Active »"
+  ],
+  [
+   "Montant dépensé",
+   "Montant dépensé : la dépense d'hier"
+  ],
+  [
+   "Les achats",
+   "Résultats = achats sur le site (Website Purchase)"
+  ],
+  [
+   "Colonne Fin",
+   "Fin dans 7 jours ou moins : préparer la suivante"
+  ],
+  [
+   "Le bouton bleu",
+   "Bouton bleu = pause ou relance"
+  ],
+  [
+   "Onglet Publicités",
+   "Onglet Ads : le détail pub par pub"
+  ],
+  [
+   "Lire chaque pub",
+   "Active ou Apprentissage = OK · Refusée = à corriger"
+  ],
+  [
+   "Pièges à éviter",
+   "Ne jamais augmenter le budget sans en parler · max +20 %"
+  ]
+ ],
+ "09": [
+  [
+   "Pourquoi on fait ça",
+   "Toujours une campagne active · préparer 7 jours avant la fin"
+  ],
+  [
+   "Choisir la bonne campagne",
+   "Cocher la dernière campagne de formations qui a bien marché"
+  ],
+  [
+   "Dupliquer",
+   "Dupliquer › Campagne d'origine › Dupliquer"
+  ],
+  [
+   "Renommer",
+   "« Formations [MOIS][AA] - [angle] (achat) » · objectif Ventes"
+  ],
+  [
+   "L'ensemble de pubs",
+   "À gauche : cliquer sur l'ensemble de pubs"
+  ],
+  [
+   "Budget par jour",
+   "Budget quotidien × nb de jours ≤ budget approuvé"
+  ],
+  [
+   "Dates de début et de fin",
+   "Date de début et date de fin"
+  ],
+  [
+   "Les audiences",
+   "Reciblage : ATC - 30j incluse · Purchase - 30j exclue"
+  ],
+  [
+   "Chaque pub",
+   "Ouvrir chaque pub, une par une"
+  ],
+  [
+   "Texte et titre",
+   "Texte = post réseaux sociaux · Titre « Formation · date » · S'inscrire"
+  ],
+  [
+   "Le lien",
+   "Lien de la fiche de la nouvelle formation · visuel carré 1080"
+  ],
+  [
+   "Les UTM",
+   "utm_source=facebook · utm_medium=paid_social · …_ad"
+  ],
+  [
+   "Publier",
+   "Preview to publish › relire › Publish"
+  ],
+  [
+   "Pièges à éviter",
+   "Pas de bouton « Appliquer le budget recommandé » · max +20 %"
+  ]
+ ],
+ "10": [
+  [
+   "Pourquoi on fait ça",
+   "Obligatoire · pour chaque pub, avant de publier"
+  ],
+  [
+   "Multi-advertiser ads",
+   "Multi-advertiser ads : décoché"
+  ],
+  [
+   "Personalized destinations",
+   "Personalized destinations : Turned off"
+  ],
+  [
+   "Creative setup",
+   "Creative setup › Edit : décocher Selling points et Products"
+  ],
+  [
+   "Format display options",
+   "Carousel : Show products décoché"
+  ],
+  [
+   "Médias générés",
+   "Jamais « Apply now » : aucun média généré par Meta"
+  ],
+  [
+   "Variantes de texte",
+   "Apply all selling points : Off · rien de coché"
+  ],
+  [
+   "Enhancements",
+   "Enhancements 0/7 et 0/4 : tout à Off"
+  ],
+  [
+   "Prompts and responses",
+   "Prompts and responses : Off"
+  ],
+  [
+   "Interactive experiences",
+   "Interactive experiences › Edit : tout décocher"
+  ],
+  [
+   "Relire puis publier",
+   "Refaire la vérif pour chaque pub · puis Publish"
+  ],
+  [
+   "Pièges à éviter",
+   "Chaque pub séparément · Meta réactive parfois en dupliquant"
+  ]
+ ],
+ "11": [
+  [
+   "Pourquoi on fait ça",
+   "Le jour même de l'annulation"
+  ],
+  [
+   "Chercher la formation",
+   "Barre de recherche : un mot du titre"
+  ],
+  [
+   "Filtrer par nom de pub",
+   "Ad name contains : nom de la pub"
+  ],
+  [
+   "Les résultats",
+   "Seulement les campagnes qui contiennent cette formation"
+  ],
+  [
+   "Niveau campagne",
+   "Bouton bleu = campagne active"
+  ],
+  [
+   "Onglet Ensembles de pubs",
+   "Onglet Ensembles de pubs"
+  ],
+  [
+   "Niveau ensemble de pubs",
+   "Même bouton bleu, au niveau de l'ensemble"
+  ],
+  [
+   "Onglet Publicités",
+   "Onglet Publicités : les pubs de la formation"
+  ],
+  [
+   "Niveau pub",
+   "Pause : bouton bleu de chaque pub active"
+  ],
+  [
+   "Pièges à éviter",
+   "Ensemble partagé = pauser seulement les pubs · puis Shopify"
+  ]
+ ],
+ "12": [
+  [
+   "Pourquoi on fait ça",
+   "Règle : reciblage (visiteurs 90 jours) et boost seulement"
+  ],
+  [
+   "Les groupes",
+   "Onglet Campaigns = groupes de campagnes"
+  ],
+  [
+   "Le bon groupe",
+   "Ouvrir le groupe de la période"
+  ],
+  [
+   "Créer",
+   "Bouton Create à gauche"
+  ],
+  [
+   "Nouvelle campagne",
+   "Ad set or ads : la campagne dans le groupe"
+  ],
+  [
+   "Voir les réglages",
+   "Edit : ouvrir les réglages d'une campagne"
+  ],
+  [
+   "L'audience",
+   "Audiences › visiteurs du site, 90 jours"
+  ],
+  [
+   "Budget à vie",
+   "Budget à vie · min = déjà dépensé + 10 $ / jour restant"
+  ],
+  [
+   "Les UTM",
+   "utm_source=linkedin · utm_medium=paid_social"
+  ],
+  [
+   "Les pubs",
+   "Manage ads : les pubs de la campagne et leur lien"
+  ],
+  [
+   "Changer un visuel",
+   "Create new ad(s) › Add media › Upload › Select"
+  ],
+  [
+   "Pauser l'ancienne",
+   "Statut de l'ancienne pub › Paused"
+  ],
+  [
+   "Pièges à éviter",
+   "Pas d'audience froide · budget à vie : pause, pas de baisse"
+  ]
+ ],
+ "13": [
+  [
+   "Pourquoi on fait ça",
+   "Le jour même · après les pubs en pause"
+  ],
+  [
+   "Trouver la fiche",
+   "Produits › la fiche avec la bonne date"
+  ],
+  [
+   "Checker la date",
+   "Titre : AAAA-MM-JJ***Titre"
+  ],
+  [
+   "Le statut",
+   "À droite : Statut"
+  ],
+  [
+   "Les choix",
+   "Actif · Brouillon · Non répertorié"
+  ],
+  [
+   "Brouillon, puis Enregistrer",
+   "Brouillon › Enregistrer (barre du haut)"
+  ],
+  [
+   "Pièges à éviter",
+   "Jamais Supprimer ni Archiver"
+  ],
+  [
+   "Et les inscrits?",
+   "Places vendues = gens à aviser"
+  ]
+ ],
+ "14": [
+  [
+   "Pourquoi on fait ça",
+   "Une fiche par séance · à chaque nouvelle date"
+  ],
+  [
+   "Partir d'une fiche existante",
+   "Ouvrir une fiche de la même formation"
+  ],
+  [
+   "Le format du titre",
+   "AAAA-MM-JJ***Titre de la formation"
+  ],
+  [
+   "Plus d'actions",
+   "En haut à droite : Plus d'actions"
+  ],
+  [
+   "Le menu",
+   "Dupliquer le produit : le premier choix"
+  ],
+  [
+   "Dupliquer",
+   "Dupliquer le produit"
+  ],
+  [
+   "Nouveau titre",
+   "Ex. 2027-01-15***Murs-rideaux"
+  ],
+  [
+   "Description",
+   "Description copiée du plan de cours"
+  ],
+  [
+   "Image et niveau",
+   "Garder la pastille de niveau (Fondamentaux, Expertise…)"
+  ],
+  [
+   "Le prix",
+   "Prix de la séance"
+  ],
+  [
+   "Inventaire = places",
+   "Inventaire = nombre maximum de participants"
+  ],
+  [
+   "Statut Brouillon",
+   "Brouillon tant que Lyana n'a pas validé · puis Actif"
+  ],
+  [
+   "Pièges à éviter",
+   "Inventaire de la copie · date du titre · tags start-date"
+  ]
+ ],
+ "15": [
+  [
+   "Intro",
+   "Les ventes de la semaine, du jour et du mois"
+  ],
+  [
+   "Ouvrir Analytics",
+   "Shopify › Analytics"
+  ],
+  [
+   "Choisir 7 jours",
+   "Période › Last › Last 7 days › Apply"
+  ],
+  [
+   "Les ventes de la semaine",
+   "Total sales : le montant de la semaine"
+  ],
+  [
+   "Jour par jour",
+   "Le graphique : un point par jour"
+  ],
+  [
+   "Ce qui se vend",
+   "Total sales by product : les formations qui vendent"
+  ],
+  [
+   "D'où viennent les ventes",
+   "Reports › Performance by marketing channel"
+  ],
+  [
+   "Le rapport des ventes",
+   "Reports › Total sales over time"
+  ],
+  [
+   "Chaque jour",
+   "Le tableau : une ligne par jour"
+  ],
+  [
+   "Passer au mois",
+   "Dimensions › Day › Month"
+  ],
+  [
+   "Mois par mois",
+   "Chaque mois, comparé à l’an passé"
+  ],
+  [
+   "Pièges",
+   "Ne pas cliquer « Save as » · noter la période"
+  ]
+ ],
+ "16": [
+  [
+   "Intro",
+   "Chaque lundi, avant 10 h"
+  ],
+  [
+   "Les commandes Shopify",
+   "Shopify › Orders"
+  ],
+  [
+   "Les ventes récentes",
+   "Colonne Date : les plus récentes en haut"
+  ],
+  [
+   "Choisir 7 jours",
+   "Période › Last 7 days"
+  ],
+  [
+   "Le total de la semaine",
+   "Orders = nombre de commandes sur 7 jours"
+  ],
+  [
+   "Les places restantes",
+   "Products › colonne Inventory"
+  ],
+  [
+   "Repérer les formations à pousser",
+   "En rouge : il reste peu de places"
+  ],
+  [
+   "Les pubs Meta",
+   "Ads Manager › sélecteur de période"
+  ],
+  [
+   "7 derniers jours",
+   "Last 7 days"
+  ],
+  [
+   "Le tableau à jour",
+   "Le tableau affiche maintenant 7 jours"
+  ],
+  [
+   "Dépense et achats",
+   "Amount spent + Results = coût par achat"
+  ],
+  [
+   "Les chiffres de l'infolettre",
+   "Dialog Insight › Statistiques : livrés, ouverts, cliqués"
+  ],
+  [
+   "Le Suivi hebdo",
+   "Suivi hebdo Marketing (SharePoint)"
+  ],
+  [
+   "Formations et Expos séparés",
+   "Une section Formations, une section Expos"
+  ],
+  [
+   "Pièges",
+   "Vérifier deux fois · dire quand un chiffre est douteux"
+  ]
+ ],
+ "17": [
+  [
+   "Intro",
+   "Pixel, site, formulaire = demande Basecamp"
+  ],
+  [
+   "Le bon compte",
+   "Compte Événements Les Affaires"
+  ],
+  [
+   "Le bon projet",
+   "Support et Amélioration continue › Demandes / Requests"
+  ],
+  [
+   "Le tableau des demandes",
+   "Triage = nouvelles demandes"
+  ],
+  [
+   "Ajouter une carte",
+   "+ Add a card"
+  ],
+  [
+   "Le formulaire",
+   "Ajout dans Triage"
+  ],
+  [
+   "Titre et description",
+   "Page · problème · résultat attendu"
+  ],
+  [
+   "Assigner",
+   "Jean-Sébastien Marceau et Axel"
+  ],
+  [
+   "Joindre une capture",
+   "Trombone = joindre une capture d'écran"
+  ],
+  [
+   "Enregistrer",
+   "Relire, puis Save card"
+  ],
+  [
+   "Pièges",
+   "Pas dans Eventmaker · toujours le lien de la page"
+  ]
+ ],
+ "18": [
+  [
+   "Intro",
+   "Chaque demande reçue = une tâche Asana"
+  ],
+  [
+   "Ouvrir Mes tâches",
+   "Menu de gauche › My tasks"
+  ],
+  [
+   "Lire sa liste",
+   "Dates en rouge = en retard"
+  ],
+  [
+   "Cocher une tâche finie",
+   "Le petit crochet = tâche terminée"
+  ],
+  [
+   "Le projet de l'équipe",
+   "Projet d'équipe en vue Liste"
+  ],
+  [
+   "Calendrier du projet",
+   "Calendar : les échéances de l'équipe"
+  ],
+  [
+   "Créer une tâche",
+   "Create › Task"
+  ],
+  [
+   "Titre et responsable",
+   "Un titre clair qui commence par un verbe"
+  ],
+  [
+   "L'échéance",
+   "Icône calendrier = date d'échéance"
+  ],
+  [
+   "Mentionner quelqu'un",
+   "@ + prénom = la personne reçoit un avis"
+  ],
+  [
+   "Créer la tâche",
+   "Relire, puis Create task"
+  ],
+  [
+   "Commenter",
+   "Commentaire court : ce qui est fait + le lien"
+  ],
+  [
+   "Marquer comme terminée",
+   "Mark complete quand c'est vérifié"
+  ],
+  [
+   "Pièges",
+   "Pas de @ pour rien · pas de tâche sans date"
+  ]
+ ],
+ "19": [
+  [
+   "Intro",
+   "Recibler sur LinkedIn les gens qui visitent nos formations, en dix minutes, sans l'équipe de dev"
+  ],
+  [
+   "C'est quoi le tag",
+   "Un p'tit bout de code de LinkedIn sur contech.qc.ca"
+  ],
+  [
+   "Le reciblage",
+   "Montrer nos pubs LinkedIn aux gens déjà venus sur nos formations"
+  ],
+  [
+   "On avise Guillaume",
+   "Directeur, données et plateformes du Groupe Contex"
+  ],
+  [
+   "Prenez l'initiative",
+   "Faites-le, puis avisez Guillaume : quoi et pourquoi"
+  ],
+  [
+   "Trouver le tag",
+   "Campaign Manager › Measure › Signals manager › Insight Tag"
+  ],
+  [
+   "Le code du tag",
+   "I will install the tag myself : on garde le numéro 10080412"
+  ],
+  [
+   "Customer events",
+   "Shopify › Settings › Customer events › Add custom pixel"
+  ],
+  [
+   "Nommer le pixel",
+   "« LinkedIn Insight Tag » › Add pixel"
+  ],
+  [
+   "Permission : marketing",
+   "Required › Marketing seulement (Loi 25)"
+  ],
+  [
+   "Coller le code",
+   "Coller le code adapté pour Shopify › Save"
+  ],
+  [
+   "Connecter",
+   "Connect › confirmer : Pixel connected"
+  ],
+  [
+   "Vérifier et créer l'audience",
+   "contech.qc.ca, puis Audiences › Retargeting › Website (90 jours)"
+  ],
+  [
+   "Résultat",
+   "Tag actif, audience prête dans ±48 h, Guillaume avisé"
+  ]
+ ],
+ "s01": [
+  [
+   "Intro",
+   "Context Hub"
+  ],
+  [
+   "Formations en vente",
+   "En arrivant, la première affaire que vous voyez, c'est les formations"
+  ],
+  [
+   "La liste au complet",
+   "Plus bas, c'est la même affaire, jusqu'à celles qui ont pas"
+  ],
+  [
+   "Choisir la période",
+   "En haut, vous pouvez changer la période."
+  ],
+  [
+   "Prendre des décisions",
+   "Pis là, c'est là que les chiffres aident à prendre des décisions."
+  ],
+  [
+   "Les chiffres en ce moment",
+   "Ensuite, les chiffres en ce moment."
+  ],
+  [
+   "Formations et infolettres",
+   "En dessous, les formations pis les infolettres."
+  ],
+  [
+   "D’où viennent les chiffres",
+   "Pis ici, d'où viennent les chiffres."
+  ],
+  [
+   "Se promener dans le tableau",
+   "Pour aller ailleurs, vous avez les onglets en haut, ou"
+  ]
+ ],
+ "s02": [
+  [
+   "Intro",
+   "Onglet Stratégie"
+  ],
+  [
+   "Stratégie",
+   "Ce que disent les chiffres"
+  ],
+  [
+   "Un constat par carte",
+   "Le chiffre, puis ce qu'on en fait"
+  ],
+  [
+   "La source en haut",
+   "Shopify, Google Ads, tableau de bord"
+  ],
+  [
+   "Les autres constats",
+   "Un à la fois, dans l'ordre"
+  ],
+  [
+   "Tests à lancer",
+   "Petits essais, résultat mesuré"
+  ]
+ ]
+}
