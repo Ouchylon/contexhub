@@ -2406,7 +2406,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "6 déc. 2026, 11 h 49",
+  "releve": "6 déc. 2026, 12 h 04",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3820,16 +3820,10 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-06T11:49-05:00",
+  "releve": "2026-12-06T12:04-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
-   {
-    "date": "2026-10-07",
-    "ht": 725.0,
-    "ttc": 833.57,
-    "commandes": 1
-   },
    {
     "date": "2026-10-08",
     "ht": 2280.0,
@@ -4369,10 +4363,6 @@
     "inscriptions": 4
    },
    {
-    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 4
-   },
-   {
     "titre": "2027-01-21***Introduction à l’inspection de grands bâtiments (5 étages et plus ou de grande surface) - Niveau 1",
     "inscriptions": 3
    },
@@ -4394,6 +4384,10 @@
    },
    {
     "titre": "2026-11-04***Le programme fonctionnel et technique : fondement essentiel du projet",
+    "inscriptions": 3
+   },
+   {
+    "titre": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
     "inscriptions": 3
    },
    {
@@ -4479,10 +4473,6 @@
     "restant": null,
     "prix": null,
     "jours": {
-     "2026-10-07": [
-      1,
-      725.0
-     ],
      "2026-10-20": [
       1,
       725.0
@@ -4494,6 +4484,26 @@
      "2026-10-26": [
       1,
       725.0
+     ]
+    }
+   },
+   {
+    "id": "15041740374386",
+    "date": "2026-10-29",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      415.0
      ]
     }
    },
@@ -4522,26 +4532,6 @@
      "2026-10-29": [
       1,
       0.0
-     ]
-    }
-   },
-   {
-    "id": "15041740374386",
-    "date": "2026-10-29",
-    "titre": "Toitures : Matériaux et systèmes",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-10-20": [
-      1,
-      415.0
-     ],
-     "2026-10-29": [
-      1,
-      415.0
      ]
     }
    },
@@ -6434,10 +6424,10 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-06T11:49-05:00",
+  "releve": "2026-12-06T12:04-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
-  "commandes": 383,
+  "commandes": 382,
   "sansParcours": 9,
   "premiereVisite": [
    {
@@ -6460,9 +6450,9 @@
    },
    {
     "canal": "Recherche Google (SEO)",
-    "commandes": 109,
-    "inscriptions": 182,
-    "ht": 78257.5
+    "commandes": 108,
+    "inscriptions": 181,
+    "ht": 77532.5
    },
    {
     "canal": "IA (ChatGPT, etc.)",
@@ -6528,16 +6518,16 @@
    },
    {
     "canal": "Direct / inconnu",
-    "commandes": 160,
-    "inscriptions": 258,
-    "ht": 104495.0
+    "commandes": 159,
+    "inscriptions": 257,
+    "ht": 103770.0
    }
   ],
   "parMois": [
    {
     "mois": "2026-10",
     "canaux": {
-     "Direct / inconnu": 24,
+     "Direct / inconnu": 23,
      "Sites référents": 14,
      "Recherche Google (SEO)": 14,
      "Courriel": 3,
@@ -6564,8 +6554,8 @@
     }
    }
   ],
-  "delaiMedianJours": 1.0,
-  "visitesMedianes": 2.0,
+  "delaiMedianJours": 1,
+  "visitesMedianes": 2,
   "campagnes": [
    {
     "canal": "Courriel",
@@ -6646,7 +6636,7 @@
   "pagesArrivee": [
    {
     "page": "/collections/formations",
-    "commandes": 141
+    "commandes": 140
    },
    {
     "page": "/",
@@ -6858,11 +6848,6 @@
    },
    {
     "canal": "Direct / inconnu",
-    "formation": "2026-10-28***Inspection, entretien, diagnostic et réparation de béton (niveau 1)",
-    "inscriptions": 4
-   },
-   {
-    "canal": "Direct / inconnu",
     "formation": "2026-12-03***Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
     "inscriptions": 4
    },
@@ -6884,6 +6869,11 @@
    {
     "canal": "Direct / inconnu",
     "formation": "2026-12-01***Toitures : entretien et maintenance",
+    "inscriptions": 4
+   },
+   {
+    "canal": "Direct / inconnu",
+    "formation": "2026-12-17***Toitures: Gestion des eaux pluviales (toits verts/toits bleus)",
     "inscriptions": 4
    }
   ]
