@@ -36,6 +36,7 @@ header.top img{height:42px;display:block;margin-bottom:22px}
 .chip.on{background:var(--k);color:#fff;border-color:var(--k)}
 .sh{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin:44px 0 14px;padding-top:16px;border-top:2px solid rgba(232,153,15,.55)}
 /* vidéothèque */
+.sh2{margin-top:30px}.sh2 p{margin:6px 0 0}
 .vg{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
 .vc{background:var(--ca);border:1px solid var(--li);border-radius:10px;overflow:hidden;cursor:pointer;text-align:left;padding:0;font:inherit;color:inherit;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s}
 .vc:hover,.vc:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(17,17,17,.10);outline:none}
@@ -161,6 +162,8 @@ body.emb{background:transparent}body.emb .w{padding:0 0 10px}body.emb #videos .s
 <section id="videos">
   <div class="sh"><h2>Vidéos <span class="o">explicatives</span></h2></div>
   <div class="vg" id="vg"></div>
+  <div class="sh sh2"><h2>Le <span class="o">Context Hub</span></h2><p class="k">Le système d’opération marketing : comment lire le tableau, d’où viennent les chiffres et comment il reste à jour.</p></div>
+  <div class="vg" id="vg2"></div>
 </section>
 
 <section id="calendrier">
@@ -211,20 +214,22 @@ function mmss(s){s=Math.round(s);return Math.floor(s/60)+':'+String(s%60).padSta
 var store={get:function(k){try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 var done=store.get('proc-done')||{}, seen=store.get('proc-vus')||{};
 var CH={}, ORDER=[];
+function lab(nn){return /^s/.test(nn)?'SOM '+(+nn.slice(1)):'VIDÉO '+nn;}
 $('b-guide').href=L.guide; $('b-dos').href=L.vdossier; $('vlink').href=L.vdossier;
 
 var VBASE='https://groupecontex.sharepoint.com/sites/GroupeContex/Shared%20Documents/Contech%20B%C3%A2timent/Marketing/2026/00_PROC%C3%89DURES%20%28SOP%29/Vid%C3%A9os/';
-function vurl(nn){return VBASE+encodeURIComponent(nn+' - '+CH[nn].titre+'.mp4').replace(/'/g,'%27');}
+function vurl(nn){if(CH[nn].fichier)return VBASE+encodeURIComponent(CH[nn].fichier).replace(/'/g,'%27');return VBASE+encodeURIComponent(nn+' - '+CH[nn].titre+'.mp4').replace(/'/g,'%27');}
 function sopOf(nn){for(var i=0;i<SOPS.length;i++)if(SOPS[i].v.indexOf(nn)>=0)return SOPS[i];return null;}
 function card(nn,small){
-  var v=CH[nn];return '<button type="button" class="vc" data-v="'+nn+'" aria-label="Regarder la vidéo '+nn+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><video class="pv" muted loop playsinline preload="none" poster="p/'+nn+'.jpg" data-src="a/'+nn+'.mp4" aria-hidden="true"></video><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">VIDÉO '+nn+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
+  var v=CH[nn];return '<button type="button" class="vc" data-v="'+nn+'" aria-label="Regarder la vidéo '+lab(nn)+' : '+esc(v.titre)+'"><div class="th"><img src="p/'+nn+'.jpg" alt="" loading="lazy"><video class="pv" muted loop playsinline preload="none" poster="p/'+nn+'.jpg" data-src="a/'+nn+'.mp4" aria-hidden="true"></video><span class="du">'+mmss(v.total)+'</span><span class="pl"></span></div><div class="vb"><span class="nn">'+lab(nn)+'</span><span class="tt">'+esc(v.titre)+'</span>'+(small?'':'<span class="so">'+esc(v.sop)+'</span>')+'</div></button>';
 }
 
 function render(CHd){
   CH=CHd; ORDER=Object.keys(CH).sort();
   var tot0=0;var tot=ORDER.reduce(function(a,k){return a+CH[k].total;},0);
   
-  $('vg').innerHTML=ORDER.map(function(k){return card(k);}).join('');
+  $('vg').innerHTML=ORDER.filter(function(k){return !/^s/.test(k);}).map(function(k){return card(k);}).join('');
+  $('vg2').innerHTML=ORDER.filter(function(k){return /^s/.test(k);}).map(function(k){return card(k);}).join('');
   $('cal').innerHTML=CAL.map(function(r){var s=SOPS.filter(function(x){return x.id===r[2];})[0];return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+md(r[1])+'</td><td><a class="sl" href="#'+r[2]+'">'+esc(s?s.n:'')+' ↓</a></td></tr>';}).join('');
   $('vig').innerHTML=VIGIL.map(function(t){return '<li>'+md(t)+'</li>';}).join('');
   $('ct').innerHTML=CONTACTS.map(function(r){return '<tr><td><b>'+esc(r[0])+'</b></td><td>'+esc(r[1])+'</td><td>'+esc(r[2])+'</td></tr>';}).join('');
@@ -248,7 +253,7 @@ function render(CHd){
   document.querySelectorAll('[data-e]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#e-'+b.dataset.e,'_blank','noopener');return;}MODE='img';ouvre(b.dataset.e);});});
   document.querySelectorAll('[data-v]').forEach(function(b){b.addEventListener('click',function(){if(EMB){window.open('./#v-'+b.dataset.v,'_blank','noopener');return;}MODE='vid';ouvre(b.dataset.v);});});
   document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c);});filtre();});});
-  var m=location.hash.match(/^#([ve])-(\d\d)$/);if(m&&CH[m[2]]){MODE=m[1]==='e'?'img':'vid';ouvre(m[2]);}
+  var m=location.hash.match(/^#([ve])-(s?\d\d)$/);if(m&&CH[m[2]]){MODE=m[1]==='e'?'img':'vid';ouvre(m[2]);}
   haut();
 }
 function apercus(){var vs=[].slice.call(document.querySelectorAll('video.pv'));if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
@@ -273,7 +278,7 @@ $('q').addEventListener('input',filtre);
 var dlg=$('dlg'),vid=$('vid'),cur=null;
 function ouvre(nn,t){
   cur=nn;var v=CH[nn],s=sopOf(nn);
-  $('pnn').textContent='VIDÉO '+nn+' · '+v.sop;$('ptt').textContent=v.titre;
+  $('pnn').textContent=lab(nn)+' · '+v.sop;$('ptt').textContent=v.titre;
   $('psop').href='#'+(s?s.id:'procedures');
   vid.poster='p/'+nn+'.jpg';$('verr').classList.add('hide');vid.src=vurl(nn);
   var E=ET[nn]||[];$('chap').innerHTML='<div class="k" style="padding:6px 16px 4px">Les étapes</div>'+E.map(function(e,i){return '<button type="button" data-i="'+i+'"><i>'+(i?i:'·')+'</i><span>'+esc(i?e[0]:'Pourquoi on fait ça')+'</span></button>';}).join('');
