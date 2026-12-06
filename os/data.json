@@ -364,7 +364,7 @@
     "date": "2026-11-10",
     "nom": "Expo MTL 10 nov. 2026 (J-2) - Entrepreneurs",
     "envoyes": 3298,
-    "ouverture": 34.4,
+    "ouverture": 34.5,
     "clic": 1.5,
     "desabonnements": 5
    },
@@ -410,7 +410,7 @@
    }
   ],
   "source": "Dialog Insight (API, relevé automatique)",
-  "releve": "2026-12-06T11:49-05:00",
+  "releve": "2026-12-06T12:19-05:00",
   "alertes": [],
   "tous": [
    {
@@ -553,7 +553,7 @@
     "nom": "Expo MTL 10 nov. 2026 (J-2) - Entrepreneurs",
     "categorie": "Expos",
     "envoyes": 3298,
-    "ouverture": 34.4,
+    "ouverture": 34.5,
     "clic": 1.5,
     "desabonnements": 5,
     "vignette": "https://cdn.ofsys.com/T/OFSYS/H/C256/2456/E9aYDi/expos-contech-2026-mtl-600x240.jpg",
@@ -2406,7 +2406,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "6 déc. 2026, 12 h 04",
+  "releve": "6 déc. 2026, 12 h 19",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3820,7 +3820,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-06T12:04-05:00",
+  "releve": "2026-12-06T12:19-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4488,26 +4488,6 @@
     }
    },
    {
-    "id": "15041740374386",
-    "date": "2026-10-29",
-    "titre": "Toitures : Matériaux et systèmes",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-10-20": [
-      1,
-      415.0
-     ],
-     "2026-10-29": [
-      1,
-      415.0
-     ]
-    }
-   },
-   {
     "id": "15041739882866",
     "date": "2026-10-29",
     "titre": "Coordination 3D de la conception et de la construction dans un projet BIM",
@@ -4532,6 +4512,26 @@
      "2026-10-29": [
       1,
       0.0
+     ]
+    }
+   },
+   {
+    "id": "15041740374386",
+    "date": "2026-10-29",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      415.0
      ]
     }
    },
@@ -5024,34 +5024,6 @@
     }
    },
    {
-    "id": "15023246836082",
-    "date": "2026-12-03",
-    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-11-02": [
-      2,
-      1350.0
-     ],
-     "2026-11-24": [
-      1,
-      725.0
-     ],
-     "2026-11-26": [
-      1,
-      725.0
-     ],
-     "2026-11-28": [
-      1,
-      362.5
-     ]
-    }
-   },
-   {
     "id": "15023229272434",
     "date": "2026-12-03",
     "titre": "Chantier : administration du marché et surveillance des travaux (formation sur 2 jours)",
@@ -5090,6 +5062,34 @@
       1087.5
      ],
      "2026-11-30": [
+      1,
+      362.5
+     ]
+    }
+   },
+   {
+    "id": "15023246836082",
+    "date": "2026-12-03",
+    "titre": "Rédaction de devis des groupes de quincaillerie mécanique et électrifiée pour l’architecture et l’ingénierie",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-11-02": [
+      2,
+      1350.0
+     ],
+     "2026-11-24": [
+      1,
+      725.0
+     ],
+     "2026-11-26": [
+      1,
+      725.0
+     ],
+     "2026-11-28": [
       1,
       362.5
      ]
@@ -5316,6 +5316,26 @@
     }
    },
    {
+    "id": "15236126802290",
+    "date": "2027-01-19",
+    "titre": "Management humain dans la gestion de projet",
+    "actif": true,
+    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-25": [
+      1,
+      690.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
+     ]
+    }
+   },
+   {
     "id": "15231037079922",
     "date": "2027-01-19",
     "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -5344,26 +5364,6 @@
      "2026-11-30": [
       3,
       1110.0
-     ]
-    }
-   },
-   {
-    "id": "15236126802290",
-    "date": "2027-01-19",
-    "titre": "Management humain dans la gestion de projet",
-    "actif": true,
-    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
-    "restant": 13,
-    "prix": 740.0,
-    "jours": {
-     "2026-11-25": [
-      1,
-      690.0
-     ],
-     "2026-11-30": [
-      8,
-      2960.0
      ]
     }
    },
@@ -5839,30 +5839,6 @@
     "jours": {}
    },
    {
-    "id": "15239296418162",
-    "date": "2027-03-16",
-    "titre": "Droit de la construction (Formation sur 2 jours)",
-    "actif": true,
-    "handle": "2027-03-16-droit-de-la-construction-formation-sur-2-jours",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Questions_juridiques_-_FD.svg?v=1775588656",
-    "restant": 16,
-    "prix": 1325.0,
-    "jours": {
-     "2026-11-26": [
-      1,
-      1325.0
-     ],
-     "2026-11-27": [
-      3,
-      1987.5
-     ],
-     "2026-11-30": [
-      2,
-      1325.0
-     ]
-    }
-   },
-   {
     "id": "15230856757618",
     "date": "2027-03-16",
     "titre": "Inspection générale d’un immeuble",
@@ -5895,6 +5871,30 @@
      "2026-12-01": [
       1,
       0.0
+     ]
+    }
+   },
+   {
+    "id": "15239296418162",
+    "date": "2027-03-16",
+    "titre": "Droit de la construction (Formation sur 2 jours)",
+    "actif": true,
+    "handle": "2027-03-16-droit-de-la-construction-formation-sur-2-jours",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Questions_juridiques_-_FD.svg?v=1775588656",
+    "restant": 16,
+    "prix": 1325.0,
+    "jours": {
+     "2026-11-26": [
+      1,
+      1325.0
+     ],
+     "2026-11-27": [
+      3,
+      1987.5
+     ],
+     "2026-11-30": [
+      2,
+      1325.0
      ]
     }
    },
@@ -6424,7 +6424,7 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-06T12:04-05:00",
+  "releve": "2026-12-06T12:19-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 382,
