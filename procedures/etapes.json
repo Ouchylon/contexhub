@@ -961,6 +961,248 @@
    "Tag actif, audience prête dans ±48 h, Guillaume avisé"
   ]
  ],
+ "s02": [
+  [
+   "Intro",
+   "Onglet Stratégie"
+  ],
+  [
+   "Stratégie",
+   "Ce que disent les chiffres"
+  ],
+  [
+   "Un constat par carte",
+   "Le chiffre, puis ce qu'on en fait"
+  ],
+  [
+   "La source en haut",
+   "Shopify, Google Ads, tableau de bord"
+  ],
+  [
+   "Les autres constats",
+   "Un à la fois, dans l'ordre"
+  ],
+  [
+   "Tests à lancer",
+   "Petits essais, résultat mesuré"
+  ]
+ ],
+ "s03": [
+  [
+   "Intro",
+   "Onglets Ventes"
+  ],
+  [
+   "Ventes par semaine",
+   "2026 vs 2025 à pareille date"
+  ],
+  [
+   "Le total de l'année",
+   "En avance ou en retard sur 2025"
+  ],
+  [
+   "Le graphique",
+   "Cliquez une colonne pour choisir la date"
+  ],
+  [
+   "Ventes formations",
+   "Revenus, budget, profit"
+  ],
+  [
+   "Choisir la période",
+   "Semaine, mois ou année"
+  ],
+  [
+   "Réel vs budget",
+   "Mois par mois"
+  ]
+ ],
+ "s04": [
+  [
+   "Intro",
+   "Onglets Parcours et Formations"
+  ],
+  [
+   "Parcours client",
+   "D'où viennent les acheteurs"
+  ],
+  [
+   "Par canal",
+   "Commandes et revenus par source"
+  ],
+  [
+   "Première ou dernière visite",
+   "Basculer la vue"
+  ],
+  [
+   "Formations à venir",
+   "Inscrits sur le maximum"
+  ],
+  [
+   "Confirmée ou pas",
+   "Plus de 5 inscrits = confirmée"
+  ]
+ ],
+ "s05": [
+  [
+   "Intro",
+   "Onglet Pubs en cours"
+  ],
+  [
+   "Pubs en cours",
+   "Meta Ads et Google Ads"
+  ],
+  [
+   "Budget marketing 2026",
+   "Prévu, dépensé, ce qui reste"
+  ],
+  [
+   "Le détail des dépenses",
+   "Ouvrir pour voir chaque poste"
+  ],
+  [
+   "Résultats pubs Meta",
+   "Ventes Shopify sur 30 et 7 jours"
+  ]
+ ],
+ "s06": [
+  [
+   "Intro",
+   "Onglets Infolettres et Réseaux"
+  ],
+  [
+   "Infolettres",
+   "Ventes liées aux envois"
+  ],
+  [
+   "Abonnés",
+   "Ouverture et désabonnements"
+  ],
+  [
+   "Réseaux sociaux",
+   "Abonnés Facebook et LinkedIn"
+  ],
+  [
+   "Dernières publications",
+   "Cliquez une image pour l'ouvrir"
+  ]
+ ],
+ "s07": [
+  [
+   "Intro",
+   "Onglets Calendrier et Plans"
+  ],
+  [
+   "Calendrier",
+   "Pubs, infolettres et formations"
+  ],
+  [
+   "La légende",
+   "Programmé, à venir, non confirmé"
+  ],
+  [
+   "Actions marketing",
+   "Ce qui est fait, semaine par semaine"
+  ],
+  [
+   "Plans de campagne",
+   "Vendredi fou, saison 2027, IA"
+  ],
+  [
+   "Stratégie réseaux sociaux",
+   "Concurrents, Instagram, plan 90 jours"
+  ]
+ ],
+ "s08": [
+  [
+   "Intro",
+   "Onglets Plan 2027 et Kit"
+  ],
+  [
+   "Plan 2027",
+   "Formations mois par mois"
+  ],
+  [
+   "Les règles du plan",
+   "Ce qu’on garde toute l’année"
+  ],
+  [
+   "Kit de marque",
+   "Polices, couleurs, gabarits"
+  ],
+  [
+   "Vendredi fou 2026",
+   "Bilan de la campagne, tout en bas"
+  ]
+ ],
+ "s09": [
+  [
+   "Intro",
+   "Alright. Là j'vous montre d'où viennent les chiffres du Context Hub, pis comment les checker vous-mêmes, direc"
+  ],
+  [
+   "Les ventes dans Shopify",
+   "Les ventes, ça vient de Shopify."
+  ],
+  [
+   "Les commandes",
+   "Si un chiffre vous semble bizarre, allez dans Commandes pis filtrez par date."
+  ],
+  [
+   "Les infolettres",
+   "Les infolettres, ça vient de Dialog Insight."
+  ],
+  [
+   "Les pubs Meta",
+   "Les pubs Meta, c'est dans Ads Manager : le"
+  ],
+  [
+   "Google Ads",
+   "Google Ads, c'est Hamak qui gère les campagnes, mais"
+  ],
+  [
+   "Revenus, budget et inscrits",
+   "Les revenus des formations pis le budget, ça vient du fichier de Ping sur"
+  ],
+  [
+   "Le lien vers la source",
+   "Pis partout dans le hub, le petit point d'interrogation vous donne le lien direct vers la source."
+  ]
+ ],
+ "s10": [
+  [
+   "Intro",
+   "Bon. Là j'vous montre comment le Context Hub se met à jour tout seul, pis ce qui reste à faire à la main."
+  ],
+  [
+   "Auto ou manuel",
+   "En gros, y'a deux sortes"
+  ],
+  [
+   "Le relevé automatique",
+   "Les auto, c'est un petit robot qui roule"
+  ],
+  [
+   "Shopify en lecture seule",
+   "Côté Shopify, j'ai setup une app en lecture seulement."
+  ],
+  [
+   "Dialog Insight",
+   "Même affaire pour Dialog Insight, avec une clé API."
+  ],
+  [
+   "Les relevés manuels",
+   "Les trucs manuels, c'est les pubs, les réseaux sociaux pis les"
+  ],
+  [
+   "L'heure du relevé",
+   "Pour savoir si c'est à jour, vous regardez"
+  ],
+  [
+   "Si un chiffre bouge plus",
+   "Si y'a un chiffre qui bouge plus, c'est probablement une clé API qui a expiré."
+  ]
+ ],
  "s01": [
   [
    "Intro",
@@ -997,32 +1239,6 @@
   [
    "Se promener dans le tableau",
    "Pour aller ailleurs, vous avez les onglets en haut, ou"
-  ]
- ],
- "s02": [
-  [
-   "Intro",
-   "Onglet Stratégie"
-  ],
-  [
-   "Stratégie",
-   "Ce que disent les chiffres"
-  ],
-  [
-   "Un constat par carte",
-   "Le chiffre, puis ce qu'on en fait"
-  ],
-  [
-   "La source en haut",
-   "Shopify, Google Ads, tableau de bord"
-  ],
-  [
-   "Les autres constats",
-   "Un à la fois, dans l'ordre"
-  ],
-  [
-   "Tests à lancer",
-   "Petits essais, résultat mesuré"
   ]
  ]
 }

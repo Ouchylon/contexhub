@@ -1056,6 +1056,302 @@
    ]
   ]
  },
+ "s02": {
+  "titre": "Stratégie",
+  "sop": "SOP-27",
+  "total": 57.8,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    18.4,
+    "Étape 1 · Stratégie"
+   ],
+   [
+    24.8,
+    "Étape 2 · Un constat par carte"
+   ],
+   [
+    31.1,
+    "Étape 3 · La source en haut"
+   ],
+   [
+    39.8,
+    "Étape 4 · Les autres constats"
+   ],
+   [
+    45.6,
+    "Étape 5 · Tests à lancer"
+   ]
+  ],
+  "fichier": "SOM 2 - Système d'opération marketing - Stratégie.mp4"
+ },
+ "s03": {
+  "titre": "Ventes",
+  "sop": "SOP-27",
+  "total": 58.0,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    14.7,
+    "Étape 1 · Ventes par semaine"
+   ],
+   [
+    21.6,
+    "Étape 2 · Le total de l'année"
+   ],
+   [
+    27.7,
+    "Étape 3 · Le graphique"
+   ],
+   [
+    34.1,
+    "Étape 4 · Ventes formations"
+   ],
+   [
+    41.0,
+    "Étape 5 · Choisir la période"
+   ],
+   [
+    46.9,
+    "Étape 6 · Réel vs budget"
+   ]
+  ],
+  "fichier": "SOM 3 - Système d'opération marketing - Ventes.mp4"
+ },
+ "s04": {
+  "titre": "Parcours client et formations",
+  "sop": "SOP-27",
+  "total": 49.5,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    11.6,
+    "Étape 1 · Parcours client"
+   ],
+   [
+    18.9,
+    "Étape 2 · Par canal"
+   ],
+   [
+    25.9,
+    "Étape 3 · Première ou dernière visite"
+   ],
+   [
+    32.3,
+    "Étape 4 · Formations à venir"
+   ],
+   [
+    37.6,
+    "Étape 5 · Confirmée ou pas"
+   ]
+  ],
+  "fichier": "SOM 4 - Système d'opération marketing - Parcours client et formations.mp4"
+ },
+ "s05": {
+  "titre": "Pubs",
+  "sop": "SOP-27",
+  "total": 44.5,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    14.7,
+    "Étape 1 · Pubs en cours"
+   ],
+   [
+    21.0,
+    "Étape 2 · Budget marketing 2026"
+   ],
+   [
+    26.6,
+    "Étape 3 · Le détail des dépenses"
+   ],
+   [
+    30.8,
+    "Étape 4 · Résultats pubs Meta"
+   ]
+  ],
+  "fichier": "SOM 5 - Système d'opération marketing - Pubs.mp4"
+ },
+ "s06": {
+  "titre": "Infolettres et réseaux sociaux",
+  "sop": "SOP-27",
+  "total": 37.5,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    8.0,
+    "Étape 1 · Infolettres"
+   ],
+   [
+    14.8,
+    "Étape 2 · Abonnés"
+   ],
+   [
+    21.2,
+    "Étape 3 · Réseaux sociaux"
+   ],
+   [
+    26.2,
+    "Étape 4 · Dernières publications"
+   ]
+  ],
+  "fichier": "SOM 6 - Système d'opération marketing - Infolettres et réseaux sociaux.mp4"
+ },
+ "s07": {
+  "titre": "Calendrier et plans",
+  "sop": "SOP-27",
+  "total": 51.3,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    12.3,
+    "Étape 1 · Calendrier"
+   ],
+   [
+    19.6,
+    "Étape 2 · La légende"
+   ],
+   [
+    26.0,
+    "Étape 3 · Actions marketing"
+   ],
+   [
+    30.7,
+    "Étape 4 · Plans de campagne"
+   ],
+   [
+    37.0,
+    "Étape 5 · Stratégie réseaux sociaux"
+   ]
+  ],
+  "fichier": "SOM 7 - Système d'opération marketing - Calendrier et plans.mp4"
+ },
+ "s08": {
+  "titre": "Plan 2027 et kit de marque",
+  "sop": "SOP-27",
+  "total": 49.0,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    11.9,
+    "Étape 1 · Plan 2027"
+   ],
+   [
+    18.7,
+    "Étape 2 · Les règles du plan"
+   ],
+   [
+    24.7,
+    "Étape 3 · Kit de marque"
+   ],
+   [
+    31.8,
+    "Étape 4 · Vendredi fou 2026"
+   ]
+  ],
+  "fichier": "SOM 8 - Système d'opération marketing - Plan 2027 et kit de marque.mp4"
+ },
+ "s09": {
+  "titre": "D'où viennent les chiffres",
+  "sop": "SOP-27",
+  "total": 70.8,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    11.5,
+    "Étape 1 · Les ventes dans Shopify"
+   ],
+   [
+    20.4,
+    "Étape 2 · Les commandes"
+   ],
+   [
+    27.4,
+    "Étape 3 · Les infolettres"
+   ],
+   [
+    34.2,
+    "Étape 4 · Les pubs Meta"
+   ],
+   [
+    42.8,
+    "Étape 5 · Google Ads"
+   ],
+   [
+    47.7,
+    "Étape 6 · Revenus, budget et inscrits"
+   ],
+   [
+    56.1,
+    "Étape 7 · Le lien vers la source"
+   ]
+  ],
+  "fichier": "SOM 9 - Système d'opération marketing - D'où viennent les chiffres.mp4"
+ },
+ "s10": {
+  "titre": "Comment le tableau reste à jour",
+  "sop": "SOP-27",
+  "total": 71.3,
+  "ch": [
+   [
+    0.0,
+    "Étape 0 · Intro"
+   ],
+   [
+    13.7,
+    "Étape 1 · Auto ou manuel"
+   ],
+   [
+    18.8,
+    "Étape 2 · Le relevé automatique"
+   ],
+   [
+    30.7,
+    "Étape 3 · Shopify en lecture seule"
+   ],
+   [
+    37.3,
+    "Étape 4 · Dialog Insight"
+   ],
+   [
+    44.0,
+    "Étape 5 · Les relevés manuels"
+   ],
+   [
+    53.1,
+    "Étape 6 · L'heure du relevé"
+   ],
+   [
+    57.5,
+    "Étape 7 · Si un chiffre bouge plus"
+   ]
+  ],
+  "fichier": "SOM 10 - Système d'opération marketing - Comment le tableau reste à jour.mp4"
+ },
  "s01": {
   "titre": "Comment lire le tableau",
   "sop": "SOP-27",
@@ -1099,37 +1395,5 @@
    ]
   ],
   "fichier": "SOM 1 - Système d'opération marketing - Comment lire le tableau.mp4"
- },
- "s02": {
-  "titre": "Stratégie",
-  "sop": "SOP-27",
-  "total": 57.8,
-  "ch": [
-   [
-    0.0,
-    "Étape 0 · Intro"
-   ],
-   [
-    18.4,
-    "Étape 1 · Stratégie"
-   ],
-   [
-    24.8,
-    "Étape 2 · Un constat par carte"
-   ],
-   [
-    31.1,
-    "Étape 3 · La source en haut"
-   ],
-   [
-    39.8,
-    "Étape 4 · Les autres constats"
-   ],
-   [
-    45.6,
-    "Étape 5 · Tests à lancer"
-   ]
-  ],
-  "fichier": "SOM 2 - Système d'opération marketing - Stratégie.mp4"
  }
 }
