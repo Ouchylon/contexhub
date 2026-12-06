@@ -420,6 +420,7 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
 .vdlg{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(17,17,17,.78);padding:16px}.vdlg.on{display:flex}.vdlg-p{width:min(1100px,100%);background:#F7F3ED;border-radius:12px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.4)}.vdlg-h{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font:700 16px Machina,Helv,sans-serif}.vdlg-x{border:0;background:#111;color:#F7F3ED;width:32px;height:32px;border-radius:50%;font-size:14px;cursor:pointer}.vdlg video{display:block;width:100%;max-height:78vh;background:#000}
 @media(max-width:760px){.vbtn{margin:8px 0 0;display:flex;width:max-content}}
 .nw-vb{display:flex;flex-direction:column;align-items:flex-start;gap:8px;margin-top:14px}.nw-vb .vbtn{margin-left:0}
+.nw-all{margin-top:14px}.nw-all summary{cursor:pointer;font-weight:700;font-size:13px;color:#E8990F;list-style:none}.nw-all summary::-webkit-details-marker{display:none}.nw-all summary::before{content:'+ '}.nw-all[open] summary::before{content:'− '}.nw-all .nw-vb{margin-top:10px}
 .vdlg-a{display:flex;gap:8px;align-items:center}.vdlg-f,.vdlg-r{border:1.5px solid #111;background:#fff;border-radius:99px;padding:7px 12px;font:700 13px Helv,sans-serif;cursor:pointer}.vdlg-f:hover,.vdlg-r:hover{background:#E8990F}.vdlg-e{display:none;gap:10px;align-items:center;justify-content:center;padding:12px;font:14px Helv,sans-serif}.vdlg.end .vdlg-e{display:flex}
 </style>
 </head>
@@ -543,7 +544,10 @@ i.a{background:#E8990F}i.b{background:#8f8a80}.ws-c{position:relative}.ws-s{widt
       '<li><b>Lisez les ?.</b> Chaque titre a un point d’interrogation qui explique le chiffre et donne le lien vers sa source.</li></ol>'+
       '<div class="nw-vb"><button type="button" class="vbtn" data-full="som1"><span class="vbtn-i" aria-hidden="true">▶</span>Comment lire le tableau <span class="vbtn-d">2 min 30</span></button>'+
       '<button type="button" class="vbtn" data-full="som9"><span class="vbtn-i" aria-hidden="true">▶</span>D’où viennent les chiffres <span class="vbtn-d">1 min 45</span></button>'+
-      '<button type="button" class="vbtn" data-full="som10"><span class="vbtn-i" aria-hidden="true">▶</span>Comment le tableau reste à jour <span class="vbtn-d">1 min 30</span></button></div></div>'+
+      '<button type="button" class="vbtn" data-full="som10"><span class="vbtn-i" aria-hidden="true">▶</span>Comment le tableau reste à jour <span class="vbtn-d">1 min 25</span></button></div>'+
+      '<details class="nw-all"><summary>Toutes les vidéos (10)</summary><div class="nw-vb">'+
+      [['som1','1 · Comment lire le tableau','2 min 30'],['som2','2 · La stratégie','1 min'],['som3','3 · Les ventes','1 min'],['som4','4 · Parcours client et formations','55 s'],['som5','5 · Les pubs','50 s'],['som6','6 · Infolettres et réseaux sociaux','45 s'],['som7','7 · Calendrier et plans','1 min'],['som8','8 · Plan 2027 et kit de marque','1 min'],['som9','9 · D’où viennent les chiffres','1 min 45'],['som10','10 · Comment le tableau reste à jour','1 min 25']].map(function(v){return '<button type="button" class="vbtn" data-full="'+v[0]+'"><span class="vbtn-i" aria-hidden="true">▶</span>'+v[1]+' <span class="vbtn-d">'+v[2]+'</span></button>';}).join('')+
+      '</div></details></div>'+
       '<div class="nw-c"><h4>D’où viennent les chiffres</h4><ul class="nw-s">'+
       '<li><span class="pill g">Auto · aux 15 min</span> Ventes de la boutique (Shopify)</li>'+
       Object.keys(NOMS).filter(function(k){return FR[k];}).map(function(k){var f=FR[k];return '<li><span class="pill '+(f.mode==='auto'?'g':'o')+'">'+(f.mode==='auto'?(k==='infolettres'?'Auto · aux 30 min':'Auto · aux 15 min'):'Manuel · '+(f.quand?fd(f.quand):''))+'</span> '+esc(NOMS[k])+' <span class="k">'+esc(f.source)+'</span></li>';}).join('')+
