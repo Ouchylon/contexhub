@@ -176,10 +176,10 @@
      "Dernières places DÉC26 – QC construction + reciblage (40 $/jour)",
      "Reciblage paniers DÉC26 (ATC 30 j, sans les acheteurs 30 j) (20 $/jour)"
     ],
-    "pubs": "4 pubs par ensemble : Inspection niv. 2 (9 déc.), Murs-rideaux (9 et 16 déc.), Bâtiment durable (10 déc.), Eaux pluviales (17 déc.). Relevé du 3 déc., 14 h 55 (1er au 3 déc.) : 61,53 $ dépensés, 20 visites de la page, 1 panier, 1 achat selon Meta (Bâtiment durable, 477 $). La campagne dépense moins que son budget (61 $ sur environ 150 $ prévus) : normal pendant l'apprentissage, l'audience de reciblage est petite.",
+    "pubs": "4 pubs par ensemble : Inspection niv. 2 (9 déc.), Murs-rideaux (9 et 16 déc.), Bâtiment durable (10 déc.), Eaux pluviales (17 déc.). Relevé du 5 déc., 21 h (1er au 5 déc.) : 194,17 $ dépensés, 5 379 personnes rejointes (fréquence 3,35), 163 clics, 113 visites de la page, 10 paniers, 2 achats selon Meta (954,30 $). La campagne dépense encore moins que son budget (194 $ sur environ 300 $ prévus) : normal pendant l'apprentissage, l'audience de reciblage est petite. La fréquence monte (3,35 en 5 jours) : surveiller la fatigue des pubs de reciblage.",
     "utm": "utm_campaign=formations_dec26",
     "calendrier": "Décembre",
-    "note": "60 $/jour du 1er au 16 déc. = environ 930 $, sous le plafond de 1 000 $ pour décembre (Lita, 27 nov.). À faire : arrêter chaque pub le soir de son cours (Inspection et Murs-rideaux le 9 déc., Bâtiment durable le 10 déc.). Jamais plus de +20 % de budget d'un coup.",
+    "note": "60 $/jour du 1er au 16 déc. = environ 930 $, sous le plafond de 1 000 $ pour décembre (Lita, 27 nov.). À faire : arrêter chaque pub le soir de son cours (Inspection et Murs-rideaux le 9 déc., Bâtiment durable le 10 déc.), voir la vidéo 11 « Formation annulée - pubs en pause » (même manipulation). Jamais plus de +20 % de budget d'un coup.",
     "budgetJour": 60
    }
   ],
@@ -1704,7 +1704,7 @@
   },
   "pubs": {
    "mode": "manuel",
-   "quand": "2026-12-03T14:55",
+   "quand": "2026-12-05T21:15",
    "source": "Meta Ads Manager · Google Ads · LinkedIn Campaign Manager"
   },
   "infolettres": {
@@ -1957,17 +1957,17 @@
   ]
  },
  "googleAds": {
-  "releve": "30 nov. 2026, 10 h",
-  "periode": "31 oct. au 29 nov. 2026 (30 jours)",
+  "releve": "5 déc. 2026, 21 h",
+  "periode": "5 nov. au 4 déc. 2026 (30 jours)",
   "source": "Google Ads, compte Contech Bâtiment (relevé dans l'interface)",
   "geree": "Hamak",
   "conversion": "Achat formation",
   "totaux": {
-   "impressions": 22801,
-   "clics": 984,
-   "cout": 2038.8,
-   "conversions": 24,
-   "valeur": 12203.5
+   "impressions": 25801,
+   "clics": 1061,
+   "cout": 2400.63,
+   "conversions": 52,
+   "valeur": 33262.5
   },
   "campagnes": [
    {
@@ -1975,46 +1975,46 @@
     "code": "SPE_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Diffusion limitée (volume de recherche)",
-    "budget": "105 $/j en moyenne (budget partagé de 210 $/j)",
-    "impressions": 1483,
-    "clics": 272,
-    "cout": 1182.43,
-    "conversions": 8.17,
-    "valeur": 6301.67
+    "budget": "6,50 $/j en moyenne (budget partagé réduit le 3-4 déc.)",
+    "impressions": 1639,
+    "clics": 260,
+    "cout": 1273.58,
+    "conversions": 9.5,
+    "valeur": 7497.5
    },
    {
     "nom": "Générique (formation bâtiment)",
     "code": "Generique_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Diffusion limitée (volume de recherche)",
-    "budget": "105 $/j en moyenne (budget partagé de 210 $/j)",
-    "impressions": 1162,
-    "clics": 123,
-    "cout": 387.36,
-    "conversions": 1.33,
-    "valeur": 863.33
+    "budget": "6,50 $/j en moyenne (budget partagé réduit le 3-4 déc.)",
+    "impressions": 1413,
+    "clics": 142,
+    "cout": 574.47,
+    "conversions": 4.0,
+    "valeur": 2790.0
    },
    {
     "nom": "Marque (Contech Bâtiment)",
     "code": "Brand_NA_FR_SRCH_LGEN_GG_CTX_HAMAK",
     "type": "Recherche",
     "statut": "Éligible",
-    "budget": "47 $/j",
-    "impressions": 486,
-    "clics": 182,
-    "cout": 112.03,
-    "conversions": 13.5,
-    "valeur": 5037.5
+    "budget": "2 $/j (réduit le 3 déc.)",
+    "impressions": 598,
+    "clics": 224,
+    "cout": 144.45,
+    "conversions": 36.5,
+    "valeur": 21495.0
    },
    {
     "nom": "Display (bannières)",
     "code": "Display_NA_FR_DISP_LGEN_GG_CTX_HAMAK",
     "type": "Display",
-    "statut": "Éligible · certaines annonces refusées",
-    "budget": "41 $/j",
-    "impressions": 14804,
-    "clics": 341,
-    "cout": 335.67,
+    "statut": "En veille depuis le 2 déc. · certaines annonces refusées",
+    "budget": "10 $/j",
+    "impressions": 16431,
+    "clics": 346,
+    "cout": 380.64,
     "conversions": 0,
     "valeur": 0
    },
@@ -2022,14 +2022,14 @@
     "nom": "Demand Gen (nouvelle)",
     "code": "Demand-Gen_QC_FR_DGEN_LGEN_GG_CTX_HAMAK",
     "type": "Demand Gen",
-    "statut": "Éligible (apprentissage)",
+    "statut": "En veille",
     "budget": "7 $/j",
-    "impressions": 4866,
-    "clics": 66,
-    "cout": 21.3,
-    "conversions": 1,
-    "valeur": 1,
-    "conversion": "vue d'un produit, pas un achat"
+    "impressions": 5720,
+    "clics": 89,
+    "cout": 27.48,
+    "conversions": 2,
+    "valeur": 1480.0,
+    "conversion": "2 achats + 17 vues de produit (Google Shopping)"
    }
   ],
   "annonces": [
@@ -2298,7 +2298,7 @@
     "conversions": 0
    }
   ],
-  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte. Campagnes : relevé du 30 nov. Annonces, mots-clés et termes de recherche : relevé du 25 nov. (26 oct. au 24 nov.).",
+  "note": "Conversions « Achat formation » telles que comptées par Google Ads (fractions = attribution partagée entre plusieurs clics). À comparer aux ventes Shopify, jamais à additionner aux conversions Meta. Les annonces de recherche ont 15 titres et 4 descriptions que Google combine : l'aperçu montre la combinaison affichée dans le compte. Campagnes : relevé du 5 déc. (5 nov. au 4 déc., Vendredi fou inclus). Annonces, mots-clés et termes de recherche : relevé du 25 nov. (26 oct. au 24 nov.).",
   "roi": {
    "source": "Ventes : Shopify, rapport « Performance par canal marketing » (dernier clic non direct, canal Google Ads), ventes nettes avant taxes. Dépense : compte Google Ads. Marge : fichier Coûts et revenus 2026 (profit ÷ revenus des formations 2026). Attention : une partie des clics Google arrive dans Shopify comme « Recherche naturelle », donc les ventes Google sont probablement sous-comptées.",
    "marge": 0.73,
@@ -2333,17 +2333,17 @@
    ]
   },
   "analyse": {
-   "note": "Conversions par campagne et mot-clé telles que comptées par Google (30 jours). À confirmer avec les ventes Shopify par campagne quand l'accès aux commandes sera branché.",
+   "note": "Relevé du 5 déc. (30 jours, Vendredi fou et Cyber lundi inclus). Conversions telles que comptées par Google, à comparer aux ventes Shopify.",
    "fonctionne": [
+    {
+     "quoi": "Recherches sur le nom Contech (campagne Marque)",
+     "chiffre": "3,96 $ par achat",
+     "detail": "144 $ pour 36,5 achats pendant le Vendredi fou : des gens qui cherchaient déjà Contech après l'infolettre. Ça protège le nom, mais ces ventes seraient en bonne partie venues quand même."
+    },
     {
      "quoi": "Estimation en construction",
      "chiffre": "37,63 $ par conversion",
      "detail": "38 clics, 1 conversion : le meilleur coût du compte."
-    },
-    {
-     "quoi": "Recherches sur le nom Contech (campagne Marque)",
-     "chiffre": "30,35 $ par conversion",
-     "detail": "91 $ pour 3 conversions. Ces gens cherchaient déjà Contech : ça protège le nom plus que ça n'amène de nouveaux clients."
     },
     {
      "quoi": "« formation continue oiq »",
@@ -2358,9 +2358,24 @@
    ],
    "optimiser": [
     {
+     "quoi": "Budgets coupés par Hamak (2 au 4 déc.)",
+     "chiffre": "15 $/jour pour tout le compte",
+     "detail": "Display mis en veille le 2 déc., budgets de recherche et de marque réduits les 3 et 4 déc. (avant : environ 300 $/jour). À confirmer avec Hamak : volontaire pour la fin d'année ?"
+    },
+    {
      "quoi": "Bannières Display",
-     "chiffre": "152,95 $ · 0 conversion",
-     "detail": "164 clics, aucune vente. Certaines bannières sont refusées par Google."
+     "chiffre": "380,64 $ · 0 achat",
+     "detail": "346 clics en 30 jours, aucune vente, certaines bannières refusées. En veille depuis le 2 déc. : à garder éteint."
+    },
+    {
+     "quoi": "Écart Google vs ventes réelles",
+     "chiffre": "52 achats Google · 2 commandes Shopify",
+     "detail": "Google compte 52 achats (33 263 $) en 30 jours, Shopify en attribue 2 (1 140 $) au canal Google Ads. Une partie des clics Google arrive dans Shopify comme « Recherche naturelle » : demander à Hamak d'ajouter des UTM à toutes les annonces pour mesurer le vrai résultat."
+    },
+    {
+     "quoi": "Ajout au panier et paiement non suivis",
+     "chiffre": "0 · 0",
+     "detail": "Les objectifs « Ajout au panier » et « Paiement initié » n'ont pas d'action principale : Google optimise seulement sur l'achat, avec peu de données."
     },
     {
      "quoi": "« formation batiment » (Générique)",
@@ -2386,11 +2401,6 @@
      "quoi": "BIM",
      "chiffre": "44,32 $ · 0 conversion",
      "detail": "15 clics : volume faible."
-    },
-    {
-     "quoi": "Écart Google vs ventes réelles",
-     "chiffre": "à vérifier",
-     "detail": "Google compte plus d'achats que Shopify n'en attribue à Google. Mais Shopify ne reconnaît pas encore tous les clics Google (une partie tombe dans « Recherche naturelle ») : l'écart réel n'est pas connu tant que ce suivi n'est pas réglé."
     }
    ]
   }
@@ -2717,6 +2727,11 @@
     "titre": "3 articles pour la recherche Google",
     "texte": "Code de construction, Exploitation et inspection, Enveloppe du bâtiment, chacun relié à sa formation.",
     "mesure": "Clics Google et ventes venues des articles"
+   },
+   {
+    "titre": "Notre propre campagne Google (à côté de Hamak)",
+    "texte": "Une campagne Recherche gérée à l'interne sur les noms des formations à venir et sur « formation continue OIQ / OAQ » (les mots qui vendent le moins cher), avec des liens UTM. 15 $/jour pendant 4 semaines en janvier, budget à faire approuver par Lita.",
+    "mesure": "Coût par vente Shopify, comparé aux campagnes Hamak"
    }
   ]
  },
