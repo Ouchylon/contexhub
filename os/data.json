@@ -2396,7 +2396,7 @@
   }
  },
  "ventesCanaux": {
-  "releve": "5 déc. 2026, 19 h 33",
+  "releve": "5 déc. 2026, 19 h 49",
   "source": "Shopify (API, parcours des commandes) : ventes nettes avant taxes, attribuées au dernier clic qui n'est pas une visite directe. Mis à jour automatiquement.",
   "periodes": [
    {
@@ -3805,7 +3805,7 @@
   ]
  },
  "shopify": {
-  "releve": "2026-12-05T19:33-05:00",
+  "releve": "2026-12-05T19:49-05:00",
   "source": "Shopify (API, lecture seule)",
   "note": "Commandes payées, annulations et remboursements déduits. HT = avant taxes.",
   "jours": [
@@ -4503,26 +4503,6 @@
     }
    },
    {
-    "id": "15041740374386",
-    "date": "2026-10-29",
-    "titre": "Toitures : Matériaux et systèmes",
-    "actif": false,
-    "handle": "",
-    "image": "",
-    "restant": null,
-    "prix": null,
-    "jours": {
-     "2026-10-20": [
-      1,
-      415.0
-     ],
-     "2026-10-29": [
-      1,
-      415.0
-     ]
-    }
-   },
-   {
     "id": "15041739882866",
     "date": "2026-10-29",
     "titre": "Coordination 3D de la conception et de la construction dans un projet BIM",
@@ -4547,6 +4527,26 @@
      "2026-10-29": [
       1,
       0.0
+     ]
+    }
+   },
+   {
+    "id": "15041740374386",
+    "date": "2026-10-29",
+    "titre": "Toitures : Matériaux et systèmes",
+    "actif": false,
+    "handle": "",
+    "image": "",
+    "restant": null,
+    "prix": null,
+    "jours": {
+     "2026-10-20": [
+      1,
+      415.0
+     ],
+     "2026-10-29": [
+      1,
+      415.0
      ]
     }
    },
@@ -5331,26 +5331,6 @@
     }
    },
    {
-    "id": "15236126802290",
-    "date": "2027-01-19",
-    "titre": "Management humain dans la gestion de projet",
-    "actif": true,
-    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
-    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
-    "restant": 13,
-    "prix": 740.0,
-    "jours": {
-     "2026-11-25": [
-      1,
-      690.0
-     ],
-     "2026-11-30": [
-      8,
-      2960.0
-     ]
-    }
-   },
-   {
     "id": "15231037079922",
     "date": "2027-01-19",
     "titre": "Maintenance des bâtiments - exigences réglementaires",
@@ -5379,6 +5359,26 @@
      "2026-11-30": [
       3,
       1110.0
+     ]
+    }
+   },
+   {
+    "id": "15236126802290",
+    "date": "2027-01-19",
+    "titre": "Management humain dans la gestion de projet",
+    "actif": true,
+    "handle": "2027-01-19-management-humain-dans-la-gestion-de-projet",
+    "image": "https://cdn.shopify.com/s/files/1/0497/6911/9905/files/Gestion_3.0_FD.svg?v=1775588656",
+    "restant": 13,
+    "prix": 740.0,
+    "jours": {
+     "2026-11-25": [
+      1,
+      690.0
+     ],
+     "2026-11-30": [
+      8,
+      2960.0
      ]
     }
    },
@@ -6439,7 +6439,7 @@
   "fiches_lues": true
  },
  "parcours": {
-  "releve": "2026-12-05T19:33-05:00",
+  "releve": "2026-12-05T19:49-05:00",
   "source": "Shopify (parcours client des commandes, lecture seule)",
   "depuis": "2026-01-01",
   "commandes": 384,
